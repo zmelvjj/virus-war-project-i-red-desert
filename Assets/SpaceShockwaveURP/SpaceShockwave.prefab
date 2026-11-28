@@ -104,9 +104,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceShockwaveURP.SpaceShockwave
   duration: 1.1
-  diameter: 27.5
-  distortionPixels: 22
-  waveWidth: 0.12
-  edgeLight: 0.025
+  diameter: 25
+  distortionPixels: 80
+  waveWidth: 0.15
+  edgeLight: 0.5
   loop: 0
   destroyOnFinish: 1
