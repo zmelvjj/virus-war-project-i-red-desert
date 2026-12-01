@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb753e0424e014941b974868ea1d6f97, type: 3}
   m_Name: lv5
   m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
-  monsterName: lv2
+  monsterName: lv5
   baseHp: 80
   minimumRewardDNA: 32
   maximumRewardDNA: 38

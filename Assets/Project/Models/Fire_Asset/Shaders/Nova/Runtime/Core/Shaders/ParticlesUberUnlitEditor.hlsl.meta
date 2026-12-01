@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 3b4c1d0aa50083b4eaabc9f27a05c2c7
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326856
+  packageName: Fire 001
+  packageVersion: 1.0
+  assetPath: Assets/N2Studio/Shaders/Nova/Runtime/Core/Shaders/ParticlesUberUnlitEditor.hlsl
+  uploadId: 783724
