@@ -89,6 +89,6 @@
     },
     "dotnet.backgroundAnalysis.analyzerDiagnosticsScope": "openFiles",
     "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "openFiles",
-    "csharp.referencesCodeLens.enabled": false,
-    "csharp.testsCodeLens.enabled": false
+    "dotnet.codeLens.enableReferencesCodeLens": false,
+    "dotnet.codeLens.enableTestsCodeLens": false
 }
