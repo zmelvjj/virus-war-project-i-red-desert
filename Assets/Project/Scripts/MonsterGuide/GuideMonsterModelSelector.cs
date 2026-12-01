@@ -51,7 +51,7 @@ public sealed class GuideMonsterModelSelector : MonoBehaviour
             var definition = monsterDefinitions[i];
             if (definition == null || definition.ModelPrefab == null)
             {
-                Debug.LogError(
+                Debug.LogWarning(
                     $"[GuideMonsterModelSelector] 인덱스 {i}의 MonsterDefinition 또는 Model Prefab이 지정되지 않았습니다.",
                     this);
                 continue;
