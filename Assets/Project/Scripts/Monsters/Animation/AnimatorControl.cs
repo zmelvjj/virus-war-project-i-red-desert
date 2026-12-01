@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Collections;
 
 public class AnimatorControl : MonoBehaviour
 {
@@ -22,14 +23,14 @@ public class AnimatorControl : MonoBehaviour
 
         foreach (GameObject item in rigidObjects)
         {
-            if (!OwnsObject(item)) continue;
+            if(item == null) continue;
             
             item.AddComponent<Rigidbody>();
         }
 
         foreach (GameObject item in animeObjects)
         {
-            if (!OwnsObject(item) || item.GetComponent<Animator>() == null) continue;
+            if(item == null || item.GetComponent<Animator>() == null) continue;
             
             item.GetComponent<Animator>().enabled = false;
         }
@@ -39,7 +40,7 @@ public class AnimatorControl : MonoBehaviour
     {
         foreach (GameObject item in animeObjects)
         {
-            if (!OwnsObject(item) || item.GetComponent<Animator>() == null) continue;
+            if(item == null || item.GetComponent<Animator>() == null) continue;
 
             Animator anime = item.GetComponent<Animator>();
             
@@ -54,7 +55,7 @@ public class AnimatorControl : MonoBehaviour
     {
         foreach (GameObject item in animeObjects)
         {
-            if (!OwnsObject(item) || item.GetComponent<Animator>() == null) continue;
+            if(item == null || item.GetComponent<Animator>() == null) continue;
             
             item.GetComponent<Animator>().enabled = false;
         }
@@ -65,5 +66,49 @@ public class AnimatorControl : MonoBehaviour
         Destroy(gameObject);
     }
 
-    bool OwnsObject(GameObject item) => item != null && item.transform.IsChildOf(transform);
+    public void GetSink()
+    {
+        foreach (GameObject item in rigidObjects)
+        {
+            if(item == null) continue;
+            
+            Rigidbody rigid = item.GetComponent<Rigidbody>();
+
+            if(rigid != null)
+            {
+                Destroy(rigid);
+            }
+        }
+
+        foreach (GameObject item in rigidObjects)
+        {
+            if(item == null) continue;
+            
+            Collider collider = item.GetComponent<Collider>();
+
+            if (collider != null)
+            {
+                Destroy(collider);
+            }
+        }
+
+        StartCoroutine(Sink());
+    }
+
+    IEnumerator Sink()
+    {
+        float clock = 1.2f;
+        Vector3 pos = transform.position;
+
+        while(clock > 0f)
+        {
+            pos.y = Mathf.Lerp(-0.9f, 1.235f, clock / 1.2f);
+            transform.position = pos;
+            clock -= Time.deltaTime;
+
+            yield return null;
+        }
+
+        Dest();
+    }
 }
