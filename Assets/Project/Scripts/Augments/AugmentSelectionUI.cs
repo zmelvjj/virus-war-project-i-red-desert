@@ -37,7 +37,8 @@ public sealed class AugmentSelectionUI : MonoBehaviour
             rect.pivot = new Vector2(0.5f, 0.5f);
             rect.sizeDelta = size;
             rect.anchoredPosition3D = Vector3.zero;
-            card.Initialize(definition, Select);
+            var offeredLevel = AugmentManager.Instance.GetLevel(definition.AugmentType) + 1;
+            card.Initialize(definition, offeredLevel, Select);
             m_Cards.Add(card);
         }
 

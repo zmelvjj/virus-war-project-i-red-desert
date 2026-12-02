@@ -9,8 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f1deb154b88bc54e85abac5362add4a, type: 3}
-  m_Name: AugmentDefinition
-  m_EditorClassIdentifier: Assembly-CSharp::AugmentDefinition
-  augmentType: 0
-  cardUIPrefab: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 46c4df587318ce240b67a6ddf53750b5, type: 3}
+  m_Name: NodeInfo_5be1253309c04469a9a05b1c401624c4
+  m_EditorClassIdentifier: Assembly-CSharp::NodeInfo
+  mainText: 
+  font: {fileID: 0}
+  description: 
+  statName: 
+  valueText: 
