@@ -17,7 +17,7 @@ MonoBehaviour:
   minimumRewardDNA: 90
   maximumRewardDNA: 110
   traits: 03000000
-  modelPrefab: {fileID: 3829766441677795099, guid: 6be75bdf82facc14c99119c0cae1a218, type: 3}
+  modelPrefab: {fileID: 1086494103478180200, guid: 849b3a2b51eb87e45a2d8f55ae4b1892, type: 3}
   scaleCorrection: {x: 1, y: 1, z: 1}
   rotationSpeed: 100
   movementType: 1
@@ -40,4 +40,6 @@ MonoBehaviour:
   - barrier_chipped
   - barrier
   - bubble
+  - Vaccine7_Single
+  - Vaccine7_Single2
   diameter: 1

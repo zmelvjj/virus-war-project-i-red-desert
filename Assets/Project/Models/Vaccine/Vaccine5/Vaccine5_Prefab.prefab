@@ -258,7 +258,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7605851609967375327}
-  m_LocalEulerAnglesHint: {x: 46.259766, y: 180, z: 180}
+  m_LocalEulerAnglesHint: {x: -41.055183, y: 0, z: 0}
 --- !u!33 &2046349300684763522
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -712,6 +712,8 @@ MonoBehaviour:
   rigidObjects: []
   animeObjects:
   - {fileID: 2592913665590193964}
+  scripts: []
+  particle: {fileID: 7163306667731552565}
 --- !u!1 &3126909582413214005
 GameObject:
   m_ObjectHideFlags: 0
@@ -840,6 +842,8 @@ MonoBehaviour:
   - {fileID: 2120807652491772550}
   animeObjects:
   - {fileID: 2592913665590193964}
+  scripts: []
+  particle: {fileID: 0}
 --- !u!199 &7532896179582069395
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -5731,7 +5735,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6281791424393804926
 Transform:
   m_ObjectHideFlags: 0
@@ -5746,7 +5750,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7605851609967375327}
-  m_LocalEulerAnglesHint: {x: -89.98021, y: -1.403342e-14, z: 0}
+  m_LocalEulerAnglesHint: {x: -89.98021, y: 6.206558e-13, z: 0}
 --- !u!33 &2578061518866802185
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -5838,7 +5842,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 7605851609967375327}
-  m_LocalEulerAnglesHint: {x: 89.98, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 235.00008, z: 0}
 --- !u!33 &5076852629223353273
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -5937,7 +5941,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1593424500923118332
 Transform:
   m_ObjectHideFlags: 0
@@ -6048,9 +6052,9 @@ ParticleSystem:
   ringBufferMode: 0
   ringBufferLoopRange: {x: 0, y: 1}
   emitterVelocityMode: 1
-  looping: 1
+  looping: 0
   prewarm: 0
-  playOnAwake: 1
+  playOnAwake: 0
   useUnscaledTime: 0
   autoRandomSeed: 1
   startDelay:

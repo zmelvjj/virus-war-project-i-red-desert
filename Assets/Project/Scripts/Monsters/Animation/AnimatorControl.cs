@@ -7,6 +7,8 @@ public class AnimatorControl : MonoBehaviour
     [SerializeField] private Animator anime;
     [SerializeField] private List<GameObject> rigidObjects = new List<GameObject>();
     [SerializeField] private List<GameObject> animeObjects = new List<GameObject>();
+    [SerializeField] private List<MonoBehaviour> scripts = new List<MonoBehaviour>();
+    [SerializeField] private ParticleSystem particle;
 
     void Awake()
     {
@@ -34,6 +36,13 @@ public class AnimatorControl : MonoBehaviour
             
             item.GetComponent<Animator>().enabled = false;
         }
+
+        foreach (MonoBehaviour item in scripts)
+        {
+            if(item == null) continue;
+            
+            item.enabled = false;
+        }
     }
 
     public void AnimeOn()
@@ -59,6 +68,11 @@ public class AnimatorControl : MonoBehaviour
             
             item.GetComponent<Animator>().enabled = false;
         }
+    }
+
+    public void StartParticle()
+    {
+        if(particle != null) particle.Play();
     }
 
     public void Dest()

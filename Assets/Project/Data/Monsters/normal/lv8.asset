@@ -17,7 +17,7 @@ MonoBehaviour:
   minimumRewardDNA: 180
   maximumRewardDNA: 220
   traits: 04000000
-  modelPrefab: {fileID: 3829766441677795099, guid: 6be75bdf82facc14c99119c0cae1a218, type: 3}
+  modelPrefab: {fileID: 8844743557850719892, guid: 5e315c8788c84254e88bdd9fa2eea6f6, type: 3}
   scaleCorrection: {x: 1, y: 1, z: 1}
   rotationSpeed: 100
   movementType: 1
