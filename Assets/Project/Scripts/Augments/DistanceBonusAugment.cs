@@ -4,6 +4,10 @@ using UnityEngine;
 public sealed class DistanceBonusAugment : MonoBehaviour
 {
     [SerializeField] PlayerRangeController player;
+    [SerializeField] RangeDamageDealer rangeVisual;
+    [SerializeField] Texture2D nearBandTexture;
+    [SerializeField] Texture2D middleBandTexture;
+    [SerializeField] Texture2D farBandTexture;
     [SerializeField, Min(0.1f)] float switchInterval = 4.5f;
     [SerializeField] Vector2 nearBand = new(0.15f, 0.40f);
     [SerializeField] Vector2 middleBand = new(0.40f, 0.65f);
@@ -52,13 +56,25 @@ public sealed class DistanceBonusAugment : MonoBehaviour
 
     void Update()
     {
-        if (!GameFlowManager.IsCombatActive || Level == 0 || GameFlowManager.CombatTime < m_NextSwitch)
+        if (!GameFlowManager.IsCombatActive || Level == 0)
+        {
+            if (ActiveBand >= 0 && !GameFlowManager.IsPaused)
+                ResetRun();
+            return;
+        }
+
+        if (GameFlowManager.CombatTime < m_NextSwitch)
             return;
 
         ActiveBand = ActiveBand < 0
             ? Random.Range(0, 3)
             : (ActiveBand + Random.Range(1, 3)) % 3;
         m_NextSwitch = GameFlowManager.CombatTime + switchInterval;
+        if (rangeVisual != null)
+        {
+            var texture = ActiveBand == 0 ? nearBandTexture : ActiveBand == 1 ? middleBandTexture : farBandTexture;
+            rangeVisual.SetDistanceBandTexture(texture);
+        }
     }
 
     public int ApplyReward(int reward, Vector3 deathPosition)
@@ -92,6 +108,8 @@ public sealed class DistanceBonusAugment : MonoBehaviour
 
     void ResetRun()
     {
+        if (ActiveBand >= 0 && rangeVisual != null)
+            rangeVisual.SetDistanceBandTexture(null);
         ActiveBand = -1;
         m_NextSwitch = 0f;
     }

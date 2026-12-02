@@ -4,6 +4,8 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider), typeof(Renderer))]
 public class RangeDamageDealer : MonoBehaviour
 {
+    static readonly int s_BaseMap = Shader.PropertyToID("_BaseMap");
+
     [SerializeField] Material hitMaterial;
     [SerializeField, Min(0.01f)] float projectileSpeed = 10f;
     [SerializeField] Color normalRangeColor = Color.red;
@@ -13,6 +15,8 @@ public class RangeDamageDealer : MonoBehaviour
     BoxCollider m_RangeCollider;
     Renderer m_RangeRenderer;
     MaterialPropertyBlock m_RangePropertyBlock;
+    Texture m_OriginalRangeTexture;
+    Texture m_DistanceBandTexture;
     readonly List<AttackPulse> m_Pulses = new();
     readonly Collider[] m_OverlapResults = new Collider[32];
     readonly HashSet<MonsterEntity> m_PotentialTargets = new();
@@ -26,6 +30,7 @@ public class RangeDamageDealer : MonoBehaviour
         m_RangeCollider = GetComponent<BoxCollider>();
         m_RangeRenderer = GetComponent<Renderer>();
         m_RangePropertyBlock = new MaterialPropertyBlock();
+        m_OriginalRangeTexture = m_RangeRenderer.sharedMaterial.GetTexture(s_BaseMap);
         SetRangeColor(false, true);
     }
 
@@ -227,6 +232,15 @@ public class RangeDamageDealer : MonoBehaviour
         }
     }
 
+    public void SetDistanceBandTexture(Texture texture)
+    {
+        if (m_DistanceBandTexture == texture)
+            return;
+
+        m_DistanceBandTexture = texture;
+        SetRangeColor(m_IsComboColor, true);
+    }
+
     void SetRangeColor(bool comboTriggered, bool force = false)
     {
         if (!force && m_IsComboColor == comboTriggered)
@@ -234,7 +248,12 @@ public class RangeDamageDealer : MonoBehaviour
 
         m_IsComboColor = comboTriggered;
         var color = comboTriggered ? comboRangeColor : normalRangeColor;
+        if (!comboTriggered && m_DistanceBandTexture != null)
+            color = new Color(1f, 1f, 1f, color.a);
+
         m_RangeRenderer.GetPropertyBlock(m_RangePropertyBlock);
+        var texture = m_DistanceBandTexture != null ? m_DistanceBandTexture : m_OriginalRangeTexture;
+        m_RangePropertyBlock.SetTexture(s_BaseMap, texture != null ? texture : Texture2D.whiteTexture);
         m_RangePropertyBlock.SetColor("_BaseColor", color);
         m_RangePropertyBlock.SetColor("_Color", color);
         m_RangeRenderer.SetPropertyBlock(m_RangePropertyBlock);

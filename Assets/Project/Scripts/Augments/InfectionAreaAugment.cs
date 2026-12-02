@@ -103,7 +103,9 @@ public sealed class InfectionAreaAugment : MonoBehaviour
             var center = player.transform.position;
             center.y = arenaSpawner.transform.position.y + groundOffset;
             areaVisual.position = center;
-            areaVisual.localScale = new Vector3(radius, 1f, radius);
+            var scale = areaVisual.localScale;
+            scale.x = scale.z = radius * 2f;
+            areaVisual.localScale = scale;
             areaVisual.gameObject.SetActive(radius > 0f);
         }
     }

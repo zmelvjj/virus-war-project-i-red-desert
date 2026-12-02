@@ -9,7 +9,6 @@ public sealed class PauseMenuController : MonoBehaviour
     [SerializeField] GameObject settingsRoot;
     [SerializeField] UnityEngine.UI.Button continueButton;
     [SerializeField] UnityEngine.UI.Button settingsButton;
-    [SerializeField] UnityEngine.UI.Button quitButton;
 
     GameFlowManager m_GameFlowManager;
     PauseMenuPage m_CurrentPage;
@@ -26,7 +25,6 @@ public sealed class PauseMenuController : MonoBehaviour
         m_GameFlowManager.OnPauseChanged += HandlePauseChanged;
         continueButton.onClick.AddListener(HandleContinueClicked);
         settingsButton.onClick.AddListener(HandleSettingsClicked);
-        quitButton.onClick.AddListener(HandleQuitClicked);
         HandlePauseChanged(GameFlowManager.IsPaused);
     }
 
@@ -59,7 +57,6 @@ public sealed class PauseMenuController : MonoBehaviour
 
         continueButton.onClick.RemoveListener(HandleContinueClicked);
         settingsButton.onClick.RemoveListener(HandleSettingsClicked);
-        quitButton.onClick.RemoveListener(HandleQuitClicked);
     }
 
     void HandlePauseChanged(bool paused)
@@ -93,14 +90,5 @@ public sealed class PauseMenuController : MonoBehaviour
         ShowSettings();
     }
 
-    void HandleQuitClicked()
-    {
-        m_GameFlowManager.ResumeGame();
-
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
-    }
+    public void ReturnToTitle() => GameSceneManager.LoadTitle();
 }

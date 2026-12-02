@@ -1,12 +1,19 @@
-using System.Collections.Generic;
+using System;
 using TMPro;
 using UnityEngine;
 
 [DisallowMultipleComponent]
 public sealed class MouthPatternUI : MonoBehaviour
 {
-    [SerializeField] RectTransform stepRow;
-    [SerializeField] UnityEngine.UI.Image stepPrefab;
+    [Serializable]
+    struct Step
+    {
+        public GameObject root;
+        public UnityEngine.UI.Image background;
+        public TMP_Text label;
+    }
+
+    [SerializeField] Step[] steps;
     [SerializeField] TMP_Text remainingText;
     [SerializeField] UnityEngine.UI.Image remainingFill;
     [SerializeField] Color upcomingColor = new(0.18f, 0.20f, 0.25f, 1f);
@@ -14,24 +21,17 @@ public sealed class MouthPatternUI : MonoBehaviour
     [SerializeField] Color completedColor = new(0.12f, 0.52f, 0.25f, 1f);
 
     static readonly string[] s_Labels = { "Small", "Medium", "Large" };
-    readonly List<(UnityEngine.UI.Image Background, TMP_Text Label)> m_Steps = new();
     int m_Count;
 
     public void Show(int[] pattern, int count, float timeLimit)
     {
         m_Count = count;
-        while (m_Steps.Count < count)
+        for (var i = 0; i < steps.Length; i++)
         {
-            var element = Instantiate(stepPrefab, stepRow);
-            m_Steps.Add((element, element.GetComponentInChildren<TMP_Text>(true)));
-        }
-
-        for (var i = 0; i < m_Steps.Count; i++)
-        {
-            var step = m_Steps[i];
-            step.Background.gameObject.SetActive(i < count);
+            var step = steps[i];
             if (i < count)
-                step.Label.text = s_Labels[pattern[i]];
+                step.label.text = s_Labels[pattern[i]];
+            step.root.SetActive(i < count);
         }
 
         SetProgress(0);
@@ -43,7 +43,7 @@ public sealed class MouthPatternUI : MonoBehaviour
     {
         for (var i = 0; i < m_Count; i++)
         {
-            m_Steps[i].Background.color = i < currentIndex
+            steps[i].background.color = i < currentIndex
                 ? completedColor
                 : i == currentIndex ? currentColor : upcomingColor;
         }

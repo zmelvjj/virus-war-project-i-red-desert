@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AugmentDefinition
   augmentType: 2
   cardUIPrefab: {fileID: 1960515849562359045, guid: eb71ae4c490f3ad42bae7c0134bb7464, type: 3}
+  level1CardImage: {fileID: 21300000, guid: a851b120793aa084596e61a3a03912f3, type: 3}
+  level2CardImage: {fileID: 21300000, guid: 1b572d5758e5fed4493383877bbc9a16, type: 3}
+  level3CardImage: {fileID: 687086909, guid: a314def5d6e41314b95cab090f0ca723, type: 3}
