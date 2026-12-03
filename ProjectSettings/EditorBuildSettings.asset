@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/GuideScene.unity
+    guid: 5b07448eb9b03e54c8ed9a26e9c330e2
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 2e1a5e88e83498f4aa297da9912ec5f7, type: 2}
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
