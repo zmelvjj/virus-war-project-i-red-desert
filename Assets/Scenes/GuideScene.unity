@@ -423,7 +423,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1844f52d5c4d7b741930f270be28b20a, type: 2}
   - {fileID: 11400000, guid: 40f37a87b29db414f86a141e833795ae, type: 2}
   - {fileID: 11400000, guid: e3e908a126d174a4ab84cecefa97e18a, type: 2}
-  - {fileID: 11400000, guid: e3e908a126d174a4ab84cecefa97e18a, type: 2}
+  - {fileID: 11400000, guid: 98ecf1a0b9af9c34d8d528d0f8f76edc, type: 2}
   - {fileID: 11400000, guid: c94e31a9d74d01f4a9653b116563fe3c, type: 2}
   - {fileID: 11400000, guid: c1a0c413659685249855bb66534ce141, type: 2}
   - {fileID: 11400000, guid: c94e31a9d74d01f4a9653b116563fe3c, type: 2}
@@ -459,6 +459,7 @@ GameObject:
   - component: {fileID: 323029242}
   - component: {fileID: 323029241}
   - component: {fileID: 323029240}
+  - component: {fileID: 323029243}
   m_Layer: 5
   m_Name: exit_Button
   m_TagString: Untagged
@@ -529,7 +530,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 323029241}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 323029243}
+        m_TargetAssemblyTypeName: GuideExit, Assembly-CSharp
+        m_MethodName: Exit
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &323029241
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -568,6 +581,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 323029238}
   m_CullTransparentMesh: 1
+--- !u!114 &323029243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 323029238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eee63cd7e99c4e41b59ecdfb8155aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &334559483
 GameObject:
   m_ObjectHideFlags: 0
@@ -3436,7 +3461,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uD2B9\uC131 \uBAA9\uB85D\n\uBA38\uC2DC\uAE7D\uC774\n\uC800\uC2DC\uAE7D\uC774"
+  m_text: "\uD2B9\uC131 \uBAA9\uB85D\n-"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
   m_sharedMaterial: {fileID: -1573974531566831170, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
@@ -3975,7 +4000,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a851b120793aa084596e61a3a03912f3, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1ed816cbbaf8a844d818bbf20a1aec9a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4252,7 +4277,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "DNA \uD68D\uB4DD\uB7C9\n10~13\uAC1C"
+  m_text: "DNA \uD68D\uB4DD\uB7C9\n-\uAC1C"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
   m_sharedMaterial: {fileID: -1573974531566831170, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
@@ -4974,7 +4999,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uCCB4\uB825\n100"
+  m_text: "\uCCB4\uB825\n-"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
   m_sharedMaterial: {fileID: -1573974531566831170, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}

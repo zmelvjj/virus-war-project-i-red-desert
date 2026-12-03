@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb753e0424e014941b974868ea1d6f97, type: 3}
+  m_Name: lv7_single
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
+  monsterName: lv7_single
+  baseHp: 180
+  minimumRewardDNA: 45
+  maximumRewardDNA: 55
+  traits: 03000000
+  modelPrefab: {fileID: 6414548391274914357, guid: 14738f784ae5a954d80ab3e08a7540cd, type: 3}
+  scaleCorrection: {x: 1, y: 1, z: 1}
+  rotationSpeed: 100
+  movementType: 1
+  navMeshSpeed: 3.5
+  navMeshAngularSpeed: 120
+  navMeshAvoidanceQuality: 4
+  navMeshAvoidancePriority: 50
+  stuckCheckInterval: 0.75
+  stuckDuration: 4
+  stuckMinimumMovement: 0.1
+  repathCooldown: 3
+  blockedMovementRatio: 0.15
+  blockedArrivalDuration: 1
+  isRotated: 1
+  rotationPointPaths:
+  - Capsule
+  - body
+  - barrier_damagedOutline
+  - barrier_damaged
+  - barrier_chipped
+  - barrier
+  - bubble
+  - Vaccine7_Single
+  - Vaccine7_Single2
+  diameter: 1

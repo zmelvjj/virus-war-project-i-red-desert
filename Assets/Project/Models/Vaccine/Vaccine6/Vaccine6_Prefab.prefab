@@ -554,6 +554,7 @@ MonoBehaviour:
   animeObjects: []
   scripts:
   - {fileID: 9126064390386565659}
+  particle: {fileID: 0}
 --- !u!114 &3419653549746865830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -593,7 +594,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: e3fa3d362a3d9c541a096ae9457be755, type: 2}
+  - {fileID: 2100000, guid: acf09ca3567249c408f4ce2dc33820a9, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
