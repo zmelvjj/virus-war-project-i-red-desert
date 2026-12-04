@@ -17,11 +17,17 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
     [SerializeField] TextMeshProUGUI statNameText;
     [SerializeField] TextMeshProUGUI valueText;
     [SerializeField] Vector2 pointerOffset = new(18f, -18f);
+    [SerializeField] Color lockedColor = new Color32(0x9C, 0xA3, 0xAF, 255);
+    [SerializeField] Color closedColor = new Color32(0xE5, 0xA9, 0x3D, 255);
+    [SerializeField] Color purchasableColor = new Color32(0x4C, 0xAF, 0x70, 255);
+    [SerializeField] Color insufficientDnaColor = new Color32(0xEF, 0x53, 0x50, 255);
+    [SerializeField] Color unlockedColor = new Color32(0x62, 0xB5, 0xE5, 255);
 
     RectTransform m_RectTransform;
     Canvas m_Canvas;
     SkillTreeManager m_Manager;
     string m_CurrentNodeGuid;
+    Color m_NormalDnaCostColor;
 
     public void Initialize(
         GameObject panelObject,
@@ -47,6 +53,7 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
     {
         m_RectTransform = (RectTransform)transform;
         m_Canvas = GetComponentInParent<Canvas>();
+        m_NormalDnaCostColor = dnaCostText.color;
         panel.SetActive(false);
     }
 
@@ -68,11 +75,10 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
         SkillTreeNodeUI.NodePointerExited -= HandleNodePointerExited;
 
         if (m_Manager != null)
-            m_Manager.OnNodeUnlocked -= HandleNodeUnlocked;
+            m_Manager.PresentationChanged -= RefreshStatus;
 
         m_Manager = null;
-        m_CurrentNodeGuid = null;
-        panel.SetActive(false);
+        Hide();
     }
 
     void Update()
@@ -84,11 +90,14 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
     void HandleNodePointerEntered(string nodeGuid)
     {
         AttachManager();
-        if (m_Manager == null || !m_Manager.TryGetNodeData(nodeGuid, out var nodeData))
+        if (m_Manager == null
+            || !m_Manager.IsVisible(nodeGuid)
+            || !m_Manager.TryGetNodeData(nodeGuid, out var nodeData))
             return;
 
         m_CurrentNodeGuid = nodeGuid;
-        Refresh(nodeData);
+        PopulateInfo(nodeData);
+        RefreshStatus();
         panel.SetActive(true);
 
         if (Mouse.current != null)
@@ -97,17 +106,14 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
 
     void HandleNodePointerExited(string nodeGuid)
     {
-        if (nodeGuid != m_CurrentNodeGuid)
-            return;
-
-        m_CurrentNodeGuid = null;
-        panel.SetActive(false);
+        if (nodeGuid == m_CurrentNodeGuid)
+            Hide();
     }
 
-    void HandleNodeUnlocked(SkillNodeData nodeData)
+    void Hide()
     {
-        if (nodeData.Guid == m_CurrentNodeGuid)
-            Refresh(nodeData);
+        m_CurrentNodeGuid = null;
+        panel.SetActive(false);
     }
 
     void AttachManager()
@@ -116,22 +122,48 @@ public sealed class SkillTreeInfoUI : MonoBehaviour
             return;
 
         if (m_Manager != null)
-            m_Manager.OnNodeUnlocked -= HandleNodeUnlocked;
+            m_Manager.PresentationChanged -= RefreshStatus;
 
         m_Manager = SkillTreeManager.Instance;
-        m_Manager.OnNodeUnlocked += HandleNodeUnlocked;
+        m_Manager.PresentationChanged += RefreshStatus;
     }
 
-    void Refresh(SkillNodeData nodeData)
+    void PopulateInfo(SkillNodeData nodeData)
     {
         var info = nodeData.NodeInfo;
         ApplyFont(info.Font);
         titleText.text = info.MainText;
-        stateText.text = info.State == SkillNodeInfoState.Open ? "열림" : "잠김";
         descriptionText.text = info.Description;
         dnaCostText.text = $"DNA  {nodeData.DNACost}";
         statNameText.text = info.StatName;
         valueText.text = info.ValueText;
+    }
+
+    void RefreshStatus()
+    {
+        if (m_CurrentNodeGuid == null)
+            return;
+
+        if (!m_Manager.IsVisible(m_CurrentNodeGuid))
+        {
+            Hide();
+            return;
+        }
+
+        var state = m_Manager.GetState(m_CurrentNodeGuid);
+        var insufficientDna = state == SkillNodeState.Open && !m_Manager.CanPurchase(m_CurrentNodeGuid);
+        var (label, color) = state switch
+        {
+            SkillNodeState.Closed => ("해금 조건 미충족", closedColor),
+            SkillNodeState.Open when insufficientDna => ("DNA 부족", insufficientDnaColor),
+            SkillNodeState.Open => ("구매 가능", purchasableColor),
+            SkillNodeState.Unlocked => ("해금 완료", unlockedColor),
+            _ => ("잠김", lockedColor)
+        };
+
+        stateText.text = label;
+        stateText.color = color;
+        dnaCostText.color = insufficientDna ? insufficientDnaColor : m_NormalDnaCostColor;
     }
 
     void ApplyFont(TMP_FontAsset font)

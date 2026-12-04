@@ -1,11 +1,11 @@
 {
     "version": 8,
     "baseSize": {
-        "x": 1920.0,
-        "y": 1080.0
+        "x": 3500.0,
+        "y": 3500.0
     },
     "assetOutputPath": "Assets/Project/Data/Generated/SkillTree",
-    "uguiParentGlobalObjectId": "",
+    "uguiParentGlobalObjectId": "GlobalObjectId_V1-2-99c9720ab356a0642a771bea13969a05-2122757247-0",
     "nodes": [
         {
             "guid": "dce22fa58f1c4486827a30fc6d5c8f1e",
@@ -31,7 +31,7 @@
             },
             "nodeInfo": {
                 "mainText": "기본 공격력 +1",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "기본 공격력이 1 증가한다.",
                 "statName": "기본 공격력",
                 "valueText": "+1"
@@ -83,7 +83,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +25%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격 속도가 25% 증가한다.",
                 "statName": "공격 속도",
                 "valueText": "+25%"
@@ -135,7 +135,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +20%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격 속도가 20% 증가한다.",
                 "statName": "공격 속도",
                 "valueText": "+20%"
@@ -187,7 +187,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격 속도가 15% 증가한다.",
                 "statName": "공격 속도",
                 "valueText": "+15%"
@@ -239,7 +239,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격 속도가 10% 증가한다.",
                 "statName": "공격 속도",
                 "valueText": "+10%"
@@ -291,7 +291,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "직전 공격과 입을 벌린 정도가 일정 이상 달라지면 기본 공격력의 35%를 추가 피해로 입힌다.",
                 "statName": "발동 피해",
                 "valueText": "+35%"
@@ -343,7 +343,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격당 5% 확률로 번개가 발동해 기본 공격력의 25%에 해당하는 피해를 입힌다.",
                 "statName": "번개",
                 "valueText": "5% / 25%"
@@ -417,7 +417,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +35%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 기본 피해량이 35% 증가한다.",
                 "statName": "번개 피해",
                 "valueText": "+35%"
@@ -469,7 +469,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.5",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 타격 범위가 1.5배가 된다.",
                 "statName": "번개 범위",
                 "valueText": "×1.5"
@@ -509,7 +509,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개 발동 확률이 2% 증가한다.",
                 "statName": "번개 확률",
                 "valueText": "+2%"
@@ -561,7 +561,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.2",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 타격 범위가 1.2배가 된다.",
                 "statName": "번개 범위",
                 "valueText": "×1.2"
@@ -601,7 +601,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.2",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 타격 범위가 1.2배가 된다.",
                 "statName": "번개 범위",
                 "valueText": "×1.2"
@@ -641,7 +641,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 기본 피해량이 15% 증가한다.",
                 "statName": "번개 피해",
                 "valueText": "+15%"
@@ -693,7 +693,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개의 기본 피해량이 10% 증가한다.",
                 "statName": "번개 피해",
                 "valueText": "+10%"
@@ -745,7 +745,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개 발동 확률이 2% 증가한다.",
                 "statName": "번개 확률",
                 "valueText": "+2%"
@@ -797,7 +797,7 @@
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "번개 발동 확률이 2% 증가한다.",
                 "statName": "번개 확률",
                 "valueText": "+2%"
@@ -849,7 +849,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격력 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격력이 10% 증가한다.",
                 "statName": "공격력",
                 "valueText": "+10%"
@@ -901,7 +901,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격력 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격력이 10% 증가한다.",
                 "statName": "공격력",
                 "valueText": "+10%"
@@ -953,7 +953,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격력 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격력이 10% 증가한다.",
                 "statName": "공격력",
                 "valueText": "+10%"
@@ -1005,7 +1005,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격력 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격력이 15% 증가한다.",
                 "statName": "공격력",
                 "valueText": "+15%"
@@ -1057,7 +1057,7 @@
             },
             "nodeInfo": {
                 "mainText": "다중 타격 +25%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "한 번의 공격으로 백신을 2개 이상 맞히면 기본 피해량의 25%를 추가로 입힌다.",
                 "statName": "다중 타격",
                 "valueText": "+25%"
@@ -1109,7 +1109,7 @@
             },
             "nodeInfo": {
                 "mainText": "첫 타격 +25%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "각 백신에 대한 첫 타격이 기본 피해량의 25%를 추가로 입힌다.",
                 "statName": "첫 타격",
                 "valueText": "+25%"
@@ -1149,7 +1149,7 @@
             },
             "nodeInfo": {
                 "mainText": "처치당 피해 +1%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "이번 런에서 파괴한 백신 하나당 기본 피해량의 1%를 추가로 입힌다. 추가 피해량의 최대치는 150이다.",
                 "statName": "처치당 피해",
                 "valueText": "+1%"
@@ -1201,7 +1201,7 @@
             },
             "nodeInfo": {
                 "mainText": "화면 백신당 +1%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "화면에 있는 백신 하나당 기본 피해량의 1%를 추가로 입힌다.",
                 "statName": "화면 백신당",
                 "valueText": "+1%"
@@ -1253,7 +1253,7 @@
             },
             "nodeInfo": {
                 "mainText": "화면 백신당 +1%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "화면에 있는 백신 하나당 기본 피해량의 1%를 추가로 입힌다.",
                 "statName": "화면 백신당",
                 "valueText": "+1%"
@@ -1305,7 +1305,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "타격 시 5% 확률로 충격파를 내보내 모든 백신에 기본 피해량의 25%를 입힌다.",
                 "statName": "충격파",
                 "valueText": "5% / 25%"
@@ -1379,7 +1379,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +30%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 기본 피해량이 30% 증가한다.",
                 "statName": "충격파 피해",
                 "valueText": "+30%"
@@ -1431,7 +1431,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +30%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 기본 피해량이 30% 증가한다.",
                 "statName": "충격파 피해",
                 "valueText": "+30%"
@@ -1483,7 +1483,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +20%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 기본 피해량이 20% 증가한다.",
                 "statName": "충격파 피해",
                 "valueText": "+20%"
@@ -1535,7 +1535,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 기본 피해량이 10% 증가한다.",
                 "statName": "충격파 피해",
                 "valueText": "+10%"
@@ -1587,7 +1587,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 기본 피해량이 10% 증가한다.",
                 "statName": "충격파 피해",
                 "valueText": "+10%"
@@ -1639,7 +1639,7 @@
             },
             "nodeInfo": {
                 "mainText": "공격력 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격력이 10% 증가한다.",
                 "statName": "공격력",
                 "valueText": "+10%"
@@ -1702,7 +1702,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 발동 확률이 2% 증가한다.",
                 "statName": "충격파 확률",
                 "valueText": "+2%"
@@ -1754,7 +1754,7 @@
             },
             "nodeInfo": {
                 "mainText": "충격파 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "충격파 발동 확률이 2% 증가한다.",
                 "statName": "충격파 확률",
                 "valueText": "+2%"
@@ -1806,7 +1806,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 +20%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타가 발동하면 피해가 20% 증가한다.",
                 "statName": "치명타 피해",
                 "valueText": "+20%"
@@ -1880,7 +1880,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 2.5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 확률이 2.5% 증가한다.",
                 "statName": "치명타 확률",
                 "valueText": "2.5%"
@@ -1932,7 +1932,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 2.5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 확률이 2.5% 증가한다.",
                 "statName": "치명타 확률",
                 "valueText": "2.5%"
@@ -1984,7 +1984,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 7.5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 피해가 7.5% 증가한다.",
                 "statName": "치명타 피해",
                 "valueText": "7.5%"
@@ -2036,7 +2036,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 7.5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 피해가 7.5% 증가한다.",
                 "statName": "치명타 피해",
                 "valueText": "7.5%"
@@ -2088,7 +2088,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 3%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 확률이 3% 증가한다.",
                 "statName": "치명타 확률",
                 "valueText": "3%"
@@ -2140,7 +2140,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 표식",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타가 터지면 백신에 표식을 남긴다. 표식이 있는 백신은 피해를 15% 더 받는다.",
                 "statName": "치명타 표식",
                 "valueText": "15%"
@@ -2180,7 +2180,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 후 공격 +10",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 발동 후 3초간 공격력이 10 증가한다.",
                 "statName": "치명타 후 공격",
                 "valueText": "+10"
@@ -2243,7 +2243,7 @@
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 8%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "치명타 피해가 8% 증가한다.",
                 "statName": "치명타 피해",
                 "valueText": "8%"
@@ -2295,7 +2295,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "공격당 5% 확률로 발화한다. 3초 동안 0.5초마다 기본 공격력의 25%에 해당하는 추가 피해를 입힌다.",
                 "statName": "발화",
                 "valueText": "5% / 3초 / 0.5초 / 25%"
@@ -2380,7 +2380,7 @@
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +3%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "타격 시 발화 확률이 3% 증가한다.",
                 "statName": "타격 시 발화",
                 "valueText": "+3%"
@@ -2432,7 +2432,7 @@
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "타격 시 발화 확률이 5% 증가한다.",
                 "statName": "타격 시 발화",
                 "valueText": "+5%"
@@ -2484,7 +2484,7 @@
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "타격 시 발화 확률이 5% 증가한다.",
                 "statName": "타격 시 발화",
                 "valueText": "+5%"
@@ -2536,7 +2536,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 확률 +3%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 확률이 3% 증가한다.",
                 "statName": "발화 확률",
                 "valueText": "+3%"
@@ -2588,7 +2588,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 시간 +1초",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 지속시간이 1초 증가한다.",
                 "statName": "발화 시간 +1초",
                 "valueText": "1초"
@@ -2640,7 +2640,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 피해 비례 15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 피해가 기본 피해량의 15%가 된다.",
                 "statName": "발화 피해 비례",
                 "valueText": "15%"
@@ -2692,7 +2692,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 피해 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화의 기본 피해량이 10% 증가한다.",
                 "statName": "발화 피해",
                 "valueText": "+10%"
@@ -2744,7 +2744,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 시간 +1초",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 지속시간이 1초 증가한다.",
                 "statName": "발화 시간 +1초",
                 "valueText": "1초"
@@ -2796,7 +2796,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 중첩 +1",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 중첩이 1 증가한다.",
                 "statName": "발화 중첩",
                 "valueText": "+1"
@@ -2836,7 +2836,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 확산 +5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신에 발화를 걸 때 주변 백신으로 확산될 확률이 5% 증가한다.",
                 "statName": "발화 확산",
                 "valueText": "+5%p"
@@ -2888,7 +2888,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 확률 +4%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "발화 확률이 4% 증가한다.",
                 "statName": "발화 확률",
                 "valueText": "+4%"
@@ -2940,7 +2940,7 @@
             },
             "nodeInfo": {
                 "mainText": "발화 확산 +5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신에 발화를 걸 때 주변 백신으로 확산될 확률이 5% 증가한다.",
                 "statName": "발화 확산",
                 "valueText": "+5%p"
@@ -2992,7 +2992,7 @@
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 35%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "모든 곳에서 DNA를 35% 추가로 획득한다.",
                 "statName": "추가 DNA",
                 "valueText": "35%"
@@ -3044,7 +3044,7 @@
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 30%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "모든 곳에서 DNA를 30% 추가로 획득한다.",
                 "statName": "추가 DNA",
                 "valueText": "30%"
@@ -3096,7 +3096,7 @@
             },
             "nodeInfo": {
                 "mainText": "DNA 획득 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "모든 곳에서 DNA 획득량이 15% 증가한다.",
                 "statName": "DNA 획득",
                 "valueText": "+15%"
@@ -3148,7 +3148,7 @@
             },
             "nodeInfo": {
                 "mainText": "해금당 DNA +0.5%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "해금한 백신 종류 하나당 DNA 획득량이 0.5% 증가한다.",
                 "statName": "해금당 DNA",
                 "valueText": "+0.5%"
@@ -3188,7 +3188,7 @@
             },
             "nodeInfo": {
                 "mainText": "처치 수 비례 DNA",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "이번 런에서 파괴한 백신 10개당 DNA 획득량이 1% 증가한다.",
                 "statName": "처치 수 비례 DNA",
                 "valueText": "10개 / 1%"
@@ -3240,7 +3240,7 @@
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 30%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "모든 곳에서 DNA를 30% 추가로 획득한다.",
                 "statName": "추가 DNA",
                 "valueText": "30%"
@@ -3292,7 +3292,7 @@
             },
             "nodeInfo": {
                 "mainText": "빛나는 백신",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신 등장 시 3% 확률로 빛나는 백신이 된다. 빛나는 백신은 DNA를 1.7배 드롭한다.",
                 "statName": "빛나는 백신",
                 "valueText": "3% / 1.7배"
@@ -3332,7 +3332,7 @@
             },
             "nodeInfo": {
                 "mainText": "빛남 확률 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신이 빛날 확률이 2% 증가한다.",
                 "statName": "빛남 확률",
                 "valueText": "+2%"
@@ -3372,7 +3372,7 @@
             },
             "nodeInfo": {
                 "mainText": "빛나는 백신 코인",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "빛나는 백신 처치 시 1% 확률로 DNA 획득량의 50% 추가지급된다.",
                 "statName": "빛나는 백신 코인",
                 "valueText": "1% / 50%"
@@ -3412,7 +3412,7 @@
             },
             "nodeInfo": {
                 "mainText": "빛 번짐",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "빛나는 백신을 잡으면 20% 확률로 근처 백신 하나가 빛나는 상태로 바뀐다.",
                 "statName": "빛 번짐",
                 "valueText": "20%"
@@ -3475,7 +3475,7 @@
             },
             "nodeInfo": {
                 "mainText": "빛 번짐 확률 +1%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "빛나는 상태로 전환될 확률이 1% 증가한다.",
                 "statName": "빛 번짐 확률",
                 "valueText": "+1%"
@@ -3527,7 +3527,7 @@
             },
             "nodeInfo": {
                 "mainText": "최대 스태미나 +20",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "최대 스태미나가 20 증가한다.",
                 "statName": "최대 스태미나",
                 "valueText": "+20"
@@ -3579,7 +3579,7 @@
             },
             "nodeInfo": {
                 "mainText": "최대 스태미나 +10",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "최대 스태미나가 10 증가한다.",
                 "statName": "최대 스태미나",
                 "valueText": "+10"
@@ -3631,7 +3631,7 @@
             },
             "nodeInfo": {
                 "mainText": "초당 소모 −0.5",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "스태미나의 초당 소모량이 0.5 감소한다.",
                 "statName": "초당 소모",
                 "valueText": "−0.5"
@@ -3683,7 +3683,7 @@
             },
             "nodeInfo": {
                 "mainText": "최대 스태미나 +10",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "최대 스태미나가 10 증가한다.",
                 "statName": "최대 스태미나",
                 "valueText": "+10"
@@ -3735,7 +3735,7 @@
             },
             "nodeInfo": {
                 "mainText": "초당 소모 −0.5",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "스태미나의 초당 소모량이 0.5 감소한다.",
                 "statName": "초당 소모",
                 "valueText": "−0.5"
@@ -3787,7 +3787,7 @@
             },
             "nodeInfo": {
                 "mainText": "최대 스태미나 +10",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "최대 스태미나가 10 증가한다.",
                 "statName": "최대 스태미나",
                 "valueText": "+10"
@@ -3839,7 +3839,7 @@
             },
             "nodeInfo": {
                 "mainText": "처치 시 회복 +2",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신 처치 시 5% 확률로 스태미나를 2 회복한다.",
                 "statName": "처치 시 회복",
                 "valueText": "5% / +2"
@@ -3902,7 +3902,7 @@
             },
             "nodeInfo": {
                 "mainText": "처치 시 회복 +3",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신 처치 시 5% 확률로 스태미나를 3 회복한다.",
                 "statName": "처치 시 회복",
                 "valueText": "5% / +3"
@@ -3965,7 +3965,7 @@
             },
             "nodeInfo": {
                 "mainText": "처치 시 회복 +3",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "백신 처치 시 5% 확률로 스태미나를 3 회복한다.",
                 "statName": "처치 시 회복",
                 "valueText": "5% / +3"
@@ -4028,7 +4028,7 @@
             },
             "nodeInfo": {
                 "mainText": "최대 스태미나 +10",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "최대 스태미나가 10 증가한다.",
                 "statName": "최대 스태미나",
                 "valueText": "+10"
@@ -4080,7 +4080,7 @@
             },
             "nodeInfo": {
                 "mainText": "저스태미나 DNA",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "스태미나가 5% 이하일 때 백신을 처치하면 DNA를 20% 추가로 얻는다.",
                 "statName": "저스태미나 DNA",
                 "valueText": "5% / 20%"
@@ -4120,7 +4120,7 @@
             },
             "nodeInfo": {
                 "mainText": "저스태미나 공격",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "스태미나가 7% 이하일 때 기본 공격력이 30% 증가한다.",
                 "statName": "저스태미나 공격",
                 "valueText": "7% / 30%"
@@ -4172,7 +4172,7 @@
             },
             "nodeInfo": {
                 "mainText": "저스태미나 공속",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "스태미나가 10% 이하일 때 공격 속도가 10% 증가한다.",
                 "statName": "저스태미나 공속",
                 "valueText": "10% / 10%"
@@ -4212,7 +4212,7 @@
             },
             "nodeInfo": {
                 "mainText": "소모 시 공격 +2%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "이번 런에서 사용한 스태미나 20당 기본 공격력이 2% 증가한다.",
                 "statName": "소모 시 공격",
                 "valueText": "+2%"
@@ -4264,7 +4264,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 피해 +35%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구 타격마다 기본 피해량의 35%를 추가로 입힌다.",
                 "statName": "추가 피해",
                 "valueText": "+35%"
@@ -4316,7 +4316,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 피해 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구 타격마다 기본 피해량의 15%를 추가로 입힌다.",
                 "statName": "추가 피해",
                 "valueText": "+15%"
@@ -4368,7 +4368,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 발동 시 공격 속도 +20%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구가 발동하면 공격 속도가 20% 증가한다.",
                 "statName": "공격 속도",
                 "valueText": "+20%"
@@ -4408,7 +4408,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 각도 ×0.85",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구 발동에 필요한 각도가 이전 단계의 0.85배가 된다.",
                 "statName": "발동 각도",
                 "valueText": "×0.85"
@@ -4460,7 +4460,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 각도 ×0.85",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구 발동에 필요한 각도가 이전 단계의 0.85배가 된다.",
                 "statName": "발동 각도",
                 "valueText": "×0.85"
@@ -4512,7 +4512,7 @@
             },
             "nodeInfo": {
                 "mainText": "변화구 피해 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
+                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
                 "description": "변화구 타격마다 기본 피해량의 15%를 추가로 입힌다.",
                 "statName": "추가 피해",
                 "valueText": "+15%"

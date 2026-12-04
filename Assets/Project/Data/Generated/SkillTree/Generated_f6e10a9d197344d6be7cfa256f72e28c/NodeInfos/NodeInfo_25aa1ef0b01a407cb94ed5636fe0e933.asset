@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c4df587318ce240b67a6ddf53750b5, type: 3}
+  m_Name: NodeInfo_25aa1ef0b01a407cb94ed5636fe0e933
+  m_EditorClassIdentifier: Assembly-CSharp::NodeInfo
+  mainText: "\uCDA9\uACA9\uD30C"
+  font: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
+  description: "\uD0C0\uACA9 \uC2DC 5% \uD655\uB960\uB85C \uCDA9\uACA9\uD30C\uB97C
+    \uB0B4\uBCF4\uB0B4 \uBAA8\uB4E0 \uBC31\uC2E0\uC5D0 \uAE30\uBCF8 \uD53C\uD574\uB7C9\uC758
+    25%\uB97C \uC785\uD78C\uB2E4."
+  statName: "\uCDA9\uACA9\uD30C"
+  valueText: 5% / 25%

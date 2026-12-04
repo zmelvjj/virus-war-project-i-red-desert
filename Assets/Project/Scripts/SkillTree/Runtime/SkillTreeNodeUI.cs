@@ -2,22 +2,27 @@ using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 [DisallowMultipleComponent]
 public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler, 
                                     IPointerExitHandler, IPointerUpHandler, IPointerDownHandler
 {
     [SerializeField] string nodeGuid;
-    [SerializeField] UnityEngine.UI.Image nodeBackgroundImage;
-    [SerializeField] UnityEngine.UI.Image skillImage;
+    [SerializeField] Image nodeBackgroundImage;
+    [SerializeField] Image skillImage;
     [SerializeField, Range(0f, 1f)] float pressedBrightness = 0.72f;
     [SerializeField, Min(0f)] float colorTransitionDuration = 0.12f;
 
     Color m_NodeColor;
     Color m_SkillColor;
-    SkillNodeState m_CurrentState;
+    Material m_NodeMaterial;
+    Material m_SkillMaterial;
+    Button m_Button;
     Coroutine m_ColorTransition;
     bool m_IsPressed;
+    bool m_IsHovered;
+    bool m_CanPurchase;
 
     public static event Action<string> NodePointerDown;
     public static event Action<string> NodePointerUp;
@@ -28,60 +33,86 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
 
     public void Initialize(
         string guid,
-        UnityEngine.UI.Image backgroundImage,
-        UnityEngine.UI.Image iconImage)
+        Image backgroundImage,
+        Image iconImage)
     {
         nodeGuid = guid;
         nodeBackgroundImage = backgroundImage;
         skillImage = iconImage;
-        CaptureNormalColors();
     }
 
     void Awake()
     {
-        CaptureNormalColors();
+        m_NodeColor = nodeBackgroundImage.color;
+        m_SkillColor = skillImage.color;
+        m_NodeMaterial = nodeBackgroundImage.material;
+        m_SkillMaterial = skillImage.material;
+        TryGetComponent(out m_Button);
     }
 
-    public void ApplyState(SkillNodeState state)
+    void OnDisable()
     {
-        m_CurrentState = state;
-        if (state == SkillNodeState.Locked)
-        {
-            gameObject.SetActive(false);
+        m_IsPressed = false;
+        StopColorTransition();
+        if (m_IsHovered)
+            ClearHover();
+    }
+
+    internal void ApplyState(SkillNodeState state, bool visible, Material grayscaleMaterial)
+    {
+        gameObject.SetActive(visible);
+        if (!visible)
             return;
-        }
 
-        gameObject.SetActive(true);
-        ApplyStateColors();
+        var grayscale = state == SkillNodeState.Locked || state == SkillNodeState.Closed;
+        nodeBackgroundImage.material = grayscale ? grayscaleMaterial : m_NodeMaterial;
+        skillImage.material = grayscale ? grayscaleMaterial : m_SkillMaterial;
+        SetColors(
+            m_IsPressed ? Darken(m_NodeColor) : m_NodeColor,
+            m_IsPressed ? Darken(m_SkillColor) : m_SkillColor);
     }
 
-    public void SetGrayscale(bool grayscale)
+    internal void SetPurchasable(bool canPurchase)
     {
-        nodeBackgroundImage.color = grayscale ? ToGrayscale(m_NodeColor) : m_NodeColor;
-        skillImage.color = grayscale ? ToGrayscale(m_SkillColor) : m_SkillColor;
+        m_CanPurchase = canPurchase;
+        if (m_Button != null)
+            m_Button.interactable = canPurchase;
+
+        if (canPurchase || !m_IsPressed)
+            return;
+
+        m_IsPressed = false;
+        StartColorTransition(m_NodeColor, m_SkillColor);
     }
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        m_IsHovered = true;
         NodePointerEntered?.Invoke(nodeGuid);
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        ClearHover();
+    }
+
+    void ClearHover()
+    {
+        m_IsHovered = false;
         NodePointerExited?.Invoke(nodeGuid);
     }
 
     public void OnPointerDown(PointerEventData eventData)
     {
         if (eventData.button != PointerEventData.InputButton.Left
-            || m_CurrentState == SkillNodeState.Unlocked)
+            || !m_CanPurchase)
             return;
 
         m_IsPressed = true;
         NodePointerDown?.Invoke(nodeGuid);
         StartColorTransition(
-            Darken(GetStateNodeColor()),
-            Darken(GetStateSkillColor()));
+            Darken(m_NodeColor),
+            Darken(m_SkillColor));
     }
 
     public void OnPointerUp(PointerEventData eventData)
@@ -90,58 +121,14 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
             return;
 
         m_IsPressed = false;
-        if (m_CurrentState == SkillNodeState.Unlocked)
-        {
-            StartColorTransition(GetStateNodeColor(), GetStateSkillColor());
-            return;
-        }
-
-        var pressedNodeColor = nodeBackgroundImage.color;
-        var pressedSkillColor = skillImage.color;
         var releasedOnNode = RectTransformUtility.RectangleContainsScreenPoint(
             (RectTransform)transform,
             eventData.position,
             eventData.pressEventCamera);
 
-        if (releasedOnNode)
+        StartColorTransition(m_NodeColor, m_SkillColor);
+        if (releasedOnNode && m_CanPurchase)
             NodePointerUp?.Invoke(nodeGuid);
-
-        nodeBackgroundImage.color = pressedNodeColor;
-        skillImage.color = pressedSkillColor;
-        StartColorTransition(GetStateNodeColor(), GetStateSkillColor());
-    }
-
-    void CaptureNormalColors()
-    {
-        m_NodeColor = nodeBackgroundImage.color;
-        m_SkillColor = skillImage.color;
-    }
-
-    void ApplyStateColors()
-    {
-        var nodeColor = GetStateNodeColor();
-        var iconColor = GetStateSkillColor();
-        if (m_IsPressed)
-        {
-            nodeColor = Darken(nodeColor);
-            iconColor = Darken(iconColor);
-        }
-
-        SetColors(nodeColor, iconColor);
-    }
-
-    Color GetStateNodeColor()
-    {
-        return m_CurrentState == SkillNodeState.Closed
-            ? ToGrayscale(m_NodeColor)
-            : m_NodeColor;
-    }
-
-    Color GetStateSkillColor()
-    {
-        return m_CurrentState == SkillNodeState.Closed
-            ? ToGrayscale(m_SkillColor)
-            : m_SkillColor;
     }
 
     Color Darken(Color color)
@@ -155,17 +142,24 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
 
     void StartColorTransition(Color nodeTarget, Color skillTarget)
     {
-        if (m_ColorTransition != null)
-            StopCoroutine(m_ColorTransition);
+        StopColorTransition();
 
         if (colorTransitionDuration <= 0f)
         {
             SetColors(nodeTarget, skillTarget);
-            m_ColorTransition = null;
             return;
         }
 
         m_ColorTransition = StartCoroutine(TransitionColors(nodeTarget, skillTarget));
+    }
+
+    void StopColorTransition()
+    {
+        if (m_ColorTransition == null)
+            return;
+
+        StopCoroutine(m_ColorTransition);
+        m_ColorTransition = null;
     }
 
     IEnumerator TransitionColors(Color nodeTarget, Color skillTarget)
@@ -193,11 +187,5 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
     {
         nodeBackgroundImage.color = nodeColor;
         skillImage.color = skillColor;
-    }
-
-    static Color ToGrayscale(Color color)
-    {
-        var value = color.grayscale;
-        return new Color(value, value, value, color.a);
     }
 }

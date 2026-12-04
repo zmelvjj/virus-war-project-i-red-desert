@@ -12,13 +12,17 @@ public sealed class SkillTreeManager : MonoBehaviour
     readonly Dictionary<string, HashSet<string>> m_ParentGuids = new();
     readonly Dictionary<string, SkillNodeState> m_NodeStates = new();
     readonly HashSet<string> m_UnlockedNodeGuids = new();
+    readonly HashSet<string> m_RevealedPrerequisites = new();
+    readonly Stack<string> m_PrerequisitesToVisit = new();
 
     SkillTreeData m_TreeData;
     SkillTreeUI m_TreeUi;
+    DNAWallet m_Wallet;
     bool m_Initialized;
 
     public event Action<SkillNodeData> OnNodeUnlocked;
     public event Action Initialized;
+    public event Action PresentationChanged;
 
     public SkillTreeData TreeData => m_TreeData;
     public IReadOnlyDictionary<string, SkillNodeState> NodeStates => m_NodeStates;
@@ -33,11 +37,16 @@ public sealed class SkillTreeManager : MonoBehaviour
     void OnEnable()
     {
         SkillTreeNodeUI.NodePointerUp += HandleNodePointerUp;
+        AttachWallet();
     }
 
     void OnDisable()
     {
         SkillTreeNodeUI.NodePointerUp -= HandleNodePointerUp;
+        if (m_Wallet != null)
+            m_Wallet.OnDNAChanged -= HandleDnaChanged;
+
+        m_Wallet = null;
     }
 
     void OnDestroy()
@@ -95,6 +104,7 @@ public sealed class SkillTreeManager : MonoBehaviour
         }
 
         m_Initialized = true;
+        AttachWallet();
         RecalculateStates();
         Initialized?.Invoke();
     }
@@ -109,21 +119,29 @@ public sealed class SkillTreeManager : MonoBehaviour
         return m_NodeData.TryGetValue(nodeGuid, out nodeData);
     }
 
+    public bool IsVisible(string nodeGuid)
+    {
+        return m_NodeStates.TryGetValue(nodeGuid, out var state)
+            && (state != SkillNodeState.Locked || m_RevealedPrerequisites.Contains(nodeGuid));
+    }
+
+    public bool CanPurchase(string nodeGuid)
+    {
+        return m_Initialized
+            && m_NodeStates.TryGetValue(nodeGuid, out var state)
+            && state == SkillNodeState.Open
+            && (m_NodeData[nodeGuid].DNACost == 0
+                || (DNAWallet.HasInstance && DNAWallet.Instance.CanSpendDNA(m_NodeData[nodeGuid].DNACost)));
+    }
+
     public bool TryUnlock(string nodeGuid)
     {
-        if (!m_Initialized
-            || !m_NodeData.TryGetValue(nodeGuid, out var nodeData)
-            || m_NodeStates[nodeGuid] != SkillNodeState.Open)
-        {
+        if (!CanPurchase(nodeGuid))
             return false;
-        }
 
-        if (nodeData.DNACost > 0
-            && (!DNAWallet.HasInstance
-                || !DNAWallet.Instance.TrySpendDNA(nodeData.DNACost)))
-        {
+        var nodeData = m_NodeData[nodeGuid];
+        if (nodeData.DNACost > 0 && !DNAWallet.Instance.TrySpendDNA(nodeData.DNACost))
             return false;
-        }
 
         m_UnlockedNodeGuids.Add(nodeGuid);
         RecalculateStates();
@@ -162,17 +180,60 @@ public sealed class SkillTreeManager : MonoBehaviour
     {
         m_NodeStates.Clear();
 
-        foreach (var pair in m_NodeData)
+        foreach (var guid in m_NodeData.Keys)
+            m_NodeStates.Add(guid, CalculateState(guid));
+
+        RecalculateRevealedPrerequisites();
+        RefreshPresentation();
+    }
+
+    internal void RefreshPresentation()
+    {
+        m_TreeUi.ApplyStates(this);
+        RefreshPurchaseAvailability();
+    }
+
+    void RefreshPurchaseAvailability()
+    {
+        m_TreeUi.ApplyPurchaseAvailability(this);
+        PresentationChanged?.Invoke();
+    }
+
+    void AttachWallet()
+    {
+        if (m_Wallet != null || !DNAWallet.HasInstance)
+            return;
+
+        m_Wallet = DNAWallet.Instance;
+        m_Wallet.OnDNAChanged += HandleDnaChanged;
+    }
+
+    void HandleDnaChanged(int _)
+    {
+        if (m_Initialized)
+            RefreshPurchaseAvailability();
+    }
+
+    void RecalculateRevealedPrerequisites()
+    {
+        m_RevealedPrerequisites.Clear();
+        foreach (var pair in m_NodeStates)
         {
-            var state = CalculateState(pair.Key);
-            m_NodeStates.Add(pair.Key, state);
-            pair.Value.NodeInfo.SetState(
-                state == SkillNodeState.Open || state == SkillNodeState.Unlocked
-                    ? SkillNodeInfoState.Open
-                    : SkillNodeInfoState.Locked);
+            if (pair.Value == SkillNodeState.Closed && m_RevealedPrerequisites.Add(pair.Key))
+                m_PrerequisitesToVisit.Push(pair.Key);
         }
 
-        m_TreeUi.ApplyStates(m_NodeStates);
+        while (m_PrerequisitesToVisit.TryPop(out var guid))
+        {
+            foreach (var parentGuid in m_ParentGuids[guid])
+            {
+                if (m_NodeStates[parentGuid] != SkillNodeState.Unlocked
+                    && m_RevealedPrerequisites.Add(parentGuid))
+                {
+                    m_PrerequisitesToVisit.Push(parentGuid);
+                }
+            }
+        }
     }
 
     SkillNodeState CalculateState(string nodeGuid)

@@ -2763,8 +2763,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uB3CC\uC544\uAC00\uAE30"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 100eadabe4a777f42b43c01cfef7c3ed, type: 2}
-  m_sharedMaterial: {fileID: 4547522882889075837, guid: 100eadabe4a777f42b43c01cfef7c3ed, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
+  m_sharedMaterial: {fileID: -1573974531566831170, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

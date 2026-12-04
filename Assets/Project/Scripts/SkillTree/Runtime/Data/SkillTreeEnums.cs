@@ -86,12 +86,6 @@ public enum SkillNodeState
     Unlocked
 }
 
-public enum SkillNodeInfoState
-{
-    Locked,
-    Open
-}
-
 public enum SkillNodeAnchor
 {
     Top,
