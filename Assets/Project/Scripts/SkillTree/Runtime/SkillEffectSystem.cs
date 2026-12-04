@@ -4,8 +4,9 @@ using UnityEngine;
 [DisallowMultipleComponent]
 public sealed class SkillEffectSystem : MonoBehaviour
 {
-    const float k_StaminaPerDamageStack = 20f;
-    const string k_ConsumedDamageSource = "OtherUpgrade.Consumed.";
+    const float k_StaminaPerStack = 20f;
+    const float k_DNAStageBonusRatio = 0.005f;
+    const string k_ConsumedStaminaSource = "OtherUpgrade.Consumed.";
     const string k_LowStaminaDamageSource = "OtherUpgrade.LowStamina.";
     const string k_LivingAgentDamageSource = "OtherUpgrade.LivingAgent.";
     const string k_KillDamageSource = "OtherAbility.KillDamage";
@@ -43,7 +44,7 @@ public sealed class SkillEffectSystem : MonoBehaviour
     GameStaminaController m_StaminaController;
     MonsterManager m_MonsterManager;
     float m_ConsumedStamina;
-    int m_ConsumedDamageStacks;
+    int m_ConsumedStaminaStacks;
     int m_NextOtherEffectId;
     int m_RunKillCount;
     float m_DNARewardRemainder;
@@ -230,7 +231,15 @@ public sealed class SkillEffectSystem : MonoBehaviour
                 break;
 
             case SkillEffectType.OtherAbilityUnlock:
-                UnlockOtherAbility(effect.OtherAbility);
+                if (effect.OtherAbility == OtherAbilityType.IgniteStacking)
+                {
+                    AbilityManager.Instance.Ignite.AddModifier(new AbilityModifier(
+                        sourceNodeGuid, AbilityProperty.IgniteExtraStacks, SkillModifierOperation.Flat, effect.Value));
+                }
+                else
+                {
+                    UnlockOtherAbility(effect.OtherAbility);
+                }
                 break;
         }
     }
@@ -254,8 +263,8 @@ public sealed class SkillEffectSystem : MonoBehaviour
             effect.SecondaryValue);
         m_OtherUpgradeEffects.Add(otherEffect);
 
-        if (otherEffect.Property == OtherUpgradeProperty.DamagePer20StaminaConsumed)
-            ApplyConsumedDamage(otherEffect);
+        if (IsConsumedStaminaUpgrade(otherEffect.Property))
+            ApplyConsumedStaminaUpgrade(otherEffect);
         else if (otherEffect.Property == OtherUpgradeProperty.LowStaminaDamage
             && m_StaminaController != null)
         {
@@ -271,7 +280,39 @@ public sealed class SkillEffectSystem : MonoBehaviour
         }
     }
 
-    public int CalculateDNAReward(int baseReward)
+    internal (float Flat, float Multiplier) CaptureConditionalDNAReward()
+    {
+        var flat = 0f;
+        var percent = 0f;
+        if (m_StaminaController != null)
+        {
+            foreach (var effect in m_OtherUpgradeEffects)
+            {
+                if (effect.Property != OtherUpgradeProperty.LowStaminaDNAGain
+                    || !IsAtOrBelowStaminaThreshold(effect,
+                        m_StaminaController.CurrentStamina, m_StaminaController.CurrentMaxStamina))
+                {
+                    continue;
+                }
+
+                if (effect.Operation == SkillModifierOperation.Flat)
+                    flat += effect.Value;
+                else
+                    percent += effect.Value;
+            }
+        }
+
+        var multiplier = 1f + percent / 100f;
+        if (m_UnlockedOtherAbilities.Contains(OtherAbilityType.DNAPerStage)
+            && RunManager.IsNormalRun && StageManager.HasInstance)
+        {
+            multiplier *= 1f + Mathf.Max(0, StageManager.Instance.CurrentStageIndex) * k_DNAStageBonusRatio;
+        }
+
+        return (flat, multiplier);
+    }
+
+    public int CalculateDNAReward(int baseReward, float flatBonus = 0f, float rewardMultiplier = 1f)
     {
         var reward = (float)baseReward;
         foreach (var effect in m_OtherUpgradeEffects)
@@ -293,7 +334,7 @@ public sealed class SkillEffectSystem : MonoBehaviour
             reward *= 1f + bonusPercent / 100f;
         }
 
-        reward += m_DNARewardRemainder;
+        reward = (reward + flatBonus) * rewardMultiplier + m_DNARewardRemainder;
         var wholeReward = Mathf.Max(0, Mathf.FloorToInt(reward));
         m_DNARewardRemainder = reward - wholeReward;
         return wholeReward;
@@ -356,9 +397,10 @@ public sealed class SkillEffectSystem : MonoBehaviour
 
     void ApplyLivingAgentDamage(OtherUpgradeEffect effect, int livingCount)
     {
-        SetDamageModifier(
+        SetStatModifier(
             k_LivingAgentDamageSource + effect.Key,
             effect,
+            PlayerStatType.Damage,
             livingCount);
     }
 
@@ -385,24 +427,32 @@ public sealed class SkillEffectSystem : MonoBehaviour
     {
         m_ConsumedStamina += amount;
         var stacks = Mathf.FloorToInt(
-            m_ConsumedStamina / k_StaminaPerDamageStack);
-        if (stacks == m_ConsumedDamageStacks)
+            m_ConsumedStamina / k_StaminaPerStack);
+        if (stacks == m_ConsumedStaminaStacks)
             return;
 
-        m_ConsumedDamageStacks = stacks;
+        m_ConsumedStaminaStacks = stacks;
         foreach (var effect in m_OtherUpgradeEffects)
         {
-            if (effect.Property == OtherUpgradeProperty.DamagePer20StaminaConsumed)
-                ApplyConsumedDamage(effect);
+            if (IsConsumedStaminaUpgrade(effect.Property))
+                ApplyConsumedStaminaUpgrade(effect);
         }
     }
 
-    void ApplyConsumedDamage(OtherUpgradeEffect effect)
+    static bool IsConsumedStaminaUpgrade(OtherUpgradeProperty property) =>
+        property == OtherUpgradeProperty.DamagePer20StaminaConsumed
+        || property == OtherUpgradeProperty.AttackSpeedPer20StaminaConsumed;
+
+    void ApplyConsumedStaminaUpgrade(OtherUpgradeEffect effect)
     {
-        SetDamageModifier(
-            k_ConsumedDamageSource + effect.Key,
+        var stat = effect.Property == OtherUpgradeProperty.AttackSpeedPer20StaminaConsumed
+            ? PlayerStatType.AttackSpeed
+            : PlayerStatType.Damage;
+        SetStatModifier(
+            k_ConsumedStaminaSource + effect.Key,
             effect,
-            m_ConsumedDamageStacks);
+            stat,
+            m_ConsumedStaminaStacks);
     }
 
     void HandleStaminaChanged(float current, float maximum)
@@ -420,10 +470,8 @@ public sealed class SkillEffectSystem : MonoBehaviour
         float maximum)
     {
         var source = k_LowStaminaDamageSource + effect.Key;
-        var threshold = Mathf.Clamp(effect.SecondaryValue, 0f, 100f);
-        var currentPercent = maximum > 0f ? current / maximum * 100f : 0f;
         var shouldBeActive = GameFlowManager.IsMainGame
-            && currentPercent <= threshold;
+            && IsAtOrBelowStaminaThreshold(effect, current, maximum);
         var isActive = m_ActiveLowStaminaEffects.Contains(effect.Key);
         if (shouldBeActive == isActive)
             return;
@@ -431,7 +479,7 @@ public sealed class SkillEffectSystem : MonoBehaviour
         if (shouldBeActive)
         {
             m_ActiveLowStaminaEffects.Add(effect.Key);
-            SetDamageModifier(source, effect, 1);
+            SetStatModifier(source, effect, PlayerStatType.Damage, 1);
         }
         else
         {
@@ -440,9 +488,17 @@ public sealed class SkillEffectSystem : MonoBehaviour
         }
     }
 
-    static void SetDamageModifier(
+    static bool IsAtOrBelowStaminaThreshold(OtherUpgradeEffect effect, float current, float maximum)
+    {
+        var threshold = Mathf.Clamp(effect.SecondaryValue, 0f, 100f);
+        var currentPercent = maximum > 0f ? current / maximum * 100f : 0f;
+        return currentPercent <= threshold;
+    }
+
+    static void SetStatModifier(
         string source,
         OtherUpgradeEffect effect,
+        PlayerStatType stat,
         int multiplier)
     {
         PlayerStats.Instance.RemoveModifiersFromSource(source);
@@ -454,7 +510,7 @@ public sealed class SkillEffectSystem : MonoBehaviour
             : effect.Operation;
         PlayerStats.Instance.AddModifier(new StatModifier(
             source,
-            PlayerStatType.Damage,
+            stat,
             operation,
             effect.Value * multiplier));
     }
@@ -462,7 +518,7 @@ public sealed class SkillEffectSystem : MonoBehaviour
     void ResetRunEffects()
     {
         m_ConsumedStamina = 0f;
-        m_ConsumedDamageStacks = 0;
+        m_ConsumedStaminaStacks = 0;
         m_RunKillCount = 0;
         m_DNARewardRemainder = 0f;
 
@@ -471,10 +527,10 @@ public sealed class SkillEffectSystem : MonoBehaviour
             PlayerStats.Instance.RemoveModifiersFromSource(k_KillDamageSource);
             foreach (var effect in m_OtherUpgradeEffects)
             {
-                if (effect.Property == OtherUpgradeProperty.DamagePer20StaminaConsumed)
+                if (IsConsumedStaminaUpgrade(effect.Property))
                 {
                     PlayerStats.Instance.RemoveModifiersFromSource(
-                        k_ConsumedDamageSource + effect.Key);
+                        k_ConsumedStaminaSource + effect.Key);
                 }
                 else if (effect.Property == OtherUpgradeProperty.LowStaminaDamage)
                 {

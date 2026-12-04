@@ -1,11 +1,11 @@
 {
     "version": 8,
     "baseSize": {
-        "x": 3500.0,
-        "y": 3500.0
+        "x": 1920.0,
+        "y": 1080.0
     },
     "assetOutputPath": "Assets/Project/Data/Generated/SkillTree",
-    "uguiParentGlobalObjectId": "GlobalObjectId_V1-2-99c9720ab356a0642a771bea13969a05-2122757247-0",
+    "uguiParentGlobalObjectId": "",
     "nodes": [
         {
             "guid": "dce22fa58f1c4486827a30fc6d5c8f1e",
@@ -1647,14 +1647,25 @@
             "dnaCost": 380,
             "effects": [
                 {
-                    "effectType": 0,
-                    "stat": 0,
+                    "effectType": 3,
+                    "stat": 2,
                     "ability": 0,
                     "abilityProperty": 0,
                     "otherAbility": 0,
-                    "otherUpgradeProperty": 0,
+                    "otherUpgradeProperty": 5,
                     "operation": 1,
                     "value": 10.0,
+                    "secondaryValue": 0.0
+                },
+                {
+                    "effectType": 4,
+                    "stat": 0,
+                    "ability": 1,
+                    "abilityProperty": 0,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 0.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -3407,7 +3418,30 @@
                 "valueText": "20%"
             },
             "dnaCost": 3800,
-            "effects": [],
+            "effects": [
+                {
+                    "effectType": 1,
+                    "stat": 0,
+                    "ability": 5,
+                    "abilityProperty": 0,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 0.0,
+                    "secondaryValue": 0.0
+                },
+                {
+                    "effectType": 2,
+                    "stat": 0,
+                    "ability": 1,
+                    "abilityProperty": 13,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 0.0,
+                    "secondaryValue": 0.0
+                }
+            ],
             "position": {
                 "x": 707.1932373046875,
                 "y": -62.6251220703125
@@ -3447,9 +3481,21 @@
                 "valueText": "+1%"
             },
             "dnaCost": 11000,
-            "effects": [],
+            "effects": [
+                {
+                    "effectType": 0,
+                    "stat": 0,
+                    "ability": 0,
+                    "abilityProperty": 0,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 0.0,
+                    "secondaryValue": 0.0
+                }
+            ],
             "position": {
-                "x": 918.4696044921875,
+                "x": 921.66943359375,
                 "y": -62.72515869140625
             },
             "size": {
@@ -3761,8 +3807,8 @@
                 }
             ],
             "position": {
-                "x": 966.5999755859375,
-                "y": -230.0
+                "x": 966.599853515625,
+                "y": -231.60906982421876
             },
             "size": {
                 "x": 100.0,
@@ -6527,15 +6573,15 @@
                     "y": -62.6251220703125
                 },
                 {
-                    "x": 825.3314208984375,
+                    "x": 826.9313354492188,
                     "y": -62.6251220703125
                 },
                 {
-                    "x": 825.3314208984375,
+                    "x": 826.9313354492188,
                     "y": -62.72515869140625
                 },
                 {
-                    "x": 868.4696044921875,
+                    "x": 871.66943359375,
                     "y": -62.72515869140625
                 }
             ]
@@ -6775,7 +6821,7 @@
             "startAnchor": 1,
             "endAnchor": 3,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
@@ -6783,8 +6829,16 @@
                     "y": -230.0
                 },
                 {
-                    "x": 916.5999755859375,
+                    "x": 864.4999389648438,
                     "y": -230.0
+                },
+                {
+                    "x": 864.4999389648438,
+                    "y": -231.60906982421876
+                },
+                {
+                    "x": 916.599853515625,
+                    "y": -231.60906982421876
                 }
             ]
         },
@@ -6807,11 +6861,11 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 966.5999755859375,
-                    "y": -280.0
+                    "x": 966.599853515625,
+                    "y": -281.60906982421877
                 },
                 {
-                    "x": 966.5999755859375,
+                    "x": 966.599853515625,
                     "y": -387.5
                 }
             ]
@@ -6975,11 +7029,19 @@
             "startAnchor": 1,
             "endAnchor": 3,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 1016.5999755859375,
+                    "x": 1016.599853515625,
+                    "y": -231.60906982421876
+                },
+                {
+                    "x": 1077.37109375,
+                    "y": -231.60906982421876
+                },
+                {
+                    "x": 1077.37109375,
                     "y": -230.0
                 },
                 {

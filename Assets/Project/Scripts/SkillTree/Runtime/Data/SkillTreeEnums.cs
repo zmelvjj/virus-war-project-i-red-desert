@@ -22,14 +22,18 @@ public enum OtherUpgradeProperty
     DamagePer20StaminaConsumed,
     LowStaminaDamage,
     DNAGain,
-    DamagePerLivingAgent
+    DamagePerLivingAgent,
+    AttackSpeedPer20StaminaConsumed,
+    LowStaminaDNAGain
 }
 
 public enum OtherAbilityType
 {
     DNAPer10Kills,
     DamagePerKill,
-    MultiTargetDamage
+    MultiTargetDamage,
+    IgniteStacking, // Legacy node data
+    DNAPerStage
 }
 
 public enum SkillModifierOperation
@@ -45,7 +49,8 @@ public enum AbilityType
     Ignite,
     Critical,
     Shockwave,
-    Combo
+    Combo,
+    ShiningVaccine
 }
 
 public enum AbilityProperty
@@ -60,7 +65,10 @@ public enum AbilityProperty
     BonusAttackDuration,
     Mark,
     BonusDamage,
-    AngleReduction
+    AngleReduction,
+    ExtraDNAChance,
+    ExtraDNAMultiplier,
+    IgniteExtraStacks
 }
 
 public enum SkillUnlockState

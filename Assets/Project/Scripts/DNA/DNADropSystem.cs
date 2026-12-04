@@ -62,10 +62,11 @@ public sealed class DNADropSystem : MonoBehaviour
             Instance = null;
     }
 
-    public void Drop(int rewardDNA, Vector3 deathPosition)
+    public void Drop(int rewardDNA, Vector3 deathPosition, float flatBonus = 0f, float rewardMultiplier = 1f)
     {
-        if (SkillEffectSystem.HasInstance)
-            rewardDNA = SkillEffectSystem.Instance.CalculateDNAReward(rewardDNA);
+        rewardDNA = SkillEffectSystem.HasInstance
+            ? SkillEffectSystem.Instance.CalculateDNAReward(rewardDNA, flatBonus, rewardMultiplier)
+            : Mathf.FloorToInt((rewardDNA + flatBonus) * rewardMultiplier);
 
         if (DistanceBonusAugment.Instance != null)
             rewardDNA = DistanceBonusAugment.Instance.ApplyReward(rewardDNA, deathPosition);

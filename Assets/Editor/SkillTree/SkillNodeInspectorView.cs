@@ -21,7 +21,8 @@ public sealed class SkillNodeInspectorView : VisualElement
         AbilityProperty.Damage,
         AbilityProperty.Duration,
         AbilityProperty.SpreadChance,
-        AbilityProperty.SpreadRange
+        AbilityProperty.SpreadRange,
+        AbilityProperty.IgniteExtraStacks
     };
 
     static readonly List<AbilityProperty> s_CriticalProperties = new()
@@ -43,6 +44,14 @@ public sealed class SkillNodeInspectorView : VisualElement
     {
         AbilityProperty.BonusDamage,
         AbilityProperty.AngleReduction
+    };
+
+    static readonly List<AbilityProperty> s_ShiningVaccineProperties = new()
+    {
+        AbilityProperty.Chance,
+        AbilityProperty.SpreadChance,
+        AbilityProperty.ExtraDNAChance,
+        AbilityProperty.ExtraDNAMultiplier
     };
 
     static readonly List<SkillModifierOperation> s_StatOperations = new()
@@ -583,11 +592,7 @@ public sealed class SkillNodeInspectorView : VisualElement
                 break;
 
             case SkillEffectType.OtherAbilityUnlock:
-                AddEnumEffectField(
-                    container,
-                    "기타 어빌리티",
-                    effect.otherAbility,
-                    value => effect.otherAbility = (OtherAbilityType)value);
+                AddOtherAbilityFields(container, effect);
                 break;
 
             case SkillEffectType.OtherUpgrade:
@@ -606,6 +611,19 @@ public sealed class SkillNodeInspectorView : VisualElement
         }
 
         return container;
+    }
+
+    void AddOtherAbilityFields(VisualElement container, SkillEffectDraftData effect)
+    {
+        var choices = new List<OtherAbilityType>((OtherAbilityType[])Enum.GetValues(typeof(OtherAbilityType)));
+        choices.Remove(OtherAbilityType.IgniteStacking);
+        var ability = CreateLocalizedPopup("기타 어빌리티", choices, effect.otherAbility);
+        ability.RegisterValueChangedCallback(evt =>
+        {
+            effect.otherAbility = evt.newValue;
+            DraftChanged?.Invoke();
+        });
+        AddEffectField(container, ability);
     }
 
     void AddModifierFields(
@@ -677,6 +695,22 @@ public sealed class SkillNodeInspectorView : VisualElement
         });
         AddEffectField(container, propertyField);
 
+        if (effect.abilityProperty == AbilityProperty.IgniteExtraStacks)
+        {
+            effect.operation = SkillModifierOperation.Flat;
+            var stacks = new IntegerField("추가 중첩 개수");
+            stacks.SetValueWithoutNotify(Mathf.Max(0, Mathf.RoundToInt(effect.value)));
+            stacks.RegisterValueChangedCallback(evt =>
+            {
+                var extraStacks = Mathf.Max(0, evt.newValue);
+                effect.value = extraStacks;
+                stacks.SetValueWithoutNotify(extraStacks);
+                DraftChanged?.Invoke();
+            });
+            AddEffectField(container, stacks);
+            return;
+        }
+
         AddModifierFields(container, effect, true);
     }
 
@@ -698,7 +732,8 @@ public sealed class SkillNodeInspectorView : VisualElement
         });
         AddEffectField(container, propertyField);
 
-        if (effect.otherUpgradeProperty == OtherUpgradeProperty.LowStaminaDamage)
+        if (effect.otherUpgradeProperty == OtherUpgradeProperty.LowStaminaDamage
+            || effect.otherUpgradeProperty == OtherUpgradeProperty.LowStaminaDNAGain)
         {
             var thresholdField = new FloatField("발동 스태미나 (%)");
             thresholdField.SetValueWithoutNotify(effect.secondaryValue);
@@ -709,8 +744,6 @@ public sealed class SkillNodeInspectorView : VisualElement
                 DraftChanged?.Invoke();
             });
             AddEffectField(container, thresholdField);
-            AddModifierFields(container, effect, true, "추가 공격력");
-            return;
         }
 
         AddModifierFields(
@@ -727,6 +760,9 @@ public sealed class SkillNodeInspectorView : VisualElement
             OtherUpgradeProperty.KillStaminaRecoveryChance => "스태미나 회복 확률",
             OtherUpgradeProperty.KillStaminaRecoveryAmount => "스태미나 회복 수치",
             OtherUpgradeProperty.DamagePer20StaminaConsumed => "20 소모당 추가 공격력",
+            OtherUpgradeProperty.AttackSpeedPer20StaminaConsumed => "20 소모당 추가 공속",
+            OtherUpgradeProperty.LowStaminaDamage => "추가 공격력",
+            OtherUpgradeProperty.LowStaminaDNAGain => "추가 DNA",
             OtherUpgradeProperty.DNAGain => "DNA 획득 증가",
             OtherUpgradeProperty.DamagePerLivingAgent => "생존 Agent당 추가 공격력",
             _ => "값"
@@ -741,6 +777,7 @@ public sealed class SkillNodeInspectorView : VisualElement
             AbilityType.Critical => s_CriticalProperties,
             AbilityType.Shockwave => s_ShockwaveProperties,
             AbilityType.Combo => s_ComboProperties,
+            AbilityType.ShiningVaccine => s_ShiningVaccineProperties,
             _ => s_LightningProperties
         };
     }
@@ -808,6 +845,7 @@ public sealed class SkillNodeInspectorView : VisualElement
             AbilityType.Critical => "치명타",
             AbilityType.Shockwave => "충격파",
             AbilityType.Combo => "콤보",
+            AbilityType.ShiningVaccine => "빛나는 백신",
 
             AbilityProperty.Chance => "확률",
             AbilityProperty.Range => "범위",
@@ -820,10 +858,14 @@ public sealed class SkillNodeInspectorView : VisualElement
             AbilityProperty.Mark => "표식",
             AbilityProperty.BonusDamage => "추가 피해",
             AbilityProperty.AngleReduction => "각도 감소",
+            AbilityProperty.ExtraDNAChance => "추가 DNA 확률",
+            AbilityProperty.ExtraDNAMultiplier => "추가 DNA 배율",
+            AbilityProperty.IgniteExtraStacks => "발화 중첩",
 
             OtherAbilityType.DNAPer10Kills => "10킬 DNA",
             OtherAbilityType.DamagePerKill => "킬당 공격",
             OtherAbilityType.MultiTargetDamage => "다중 타격",
+            OtherAbilityType.DNAPerStage => "스테이지 DNA",
 
             OtherUpgradeProperty.KillStaminaRecoveryChance => "처치 회복 확률",
             OtherUpgradeProperty.KillStaminaRecoveryAmount => "처치 회복량",
@@ -831,6 +873,8 @@ public sealed class SkillNodeInspectorView : VisualElement
             OtherUpgradeProperty.LowStaminaDamage => "저스태미나 공격",
             OtherUpgradeProperty.DNAGain => "DNA 증가",
             OtherUpgradeProperty.DamagePerLivingAgent => "생존당 공격",
+            OtherUpgradeProperty.AttackSpeedPer20StaminaConsumed => "20 소모 공속",
+            OtherUpgradeProperty.LowStaminaDNAGain => "저스태미나 DNA",
             _ => value.ToString()
         };
     }

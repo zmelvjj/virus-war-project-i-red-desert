@@ -68,6 +68,9 @@ public class MonsterManager : MonoBehaviour
     public void Register(MonsterEntity monster)
     {
         m_Monsters.Add(monster);
+        if (AbilityManager.HasInstance)
+            AbilityManager.Instance.TryShineOnSpawn(monster);
+
         LivingCountChanged?.Invoke(LivingCount);
     }
 

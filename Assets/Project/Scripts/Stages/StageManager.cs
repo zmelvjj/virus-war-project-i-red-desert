@@ -87,9 +87,14 @@ public sealed class StageManager : MonoBehaviour
             Instance = null;
     }
 
-    public void NotifyMonsterKilled()
+    void HandleMonsterKilled(MonsterEntity monster)
     {
         if (!m_IsInitialized || !RunManager.IsNormalRun)
+            return;
+
+        var entries = CurrentStageData.MonsterSpawnEntries;
+        var requiredMonster = entries.Count > 0 ? entries[0]?.MonsterDefinition : null;
+        if (requiredMonster == null || monster.Definition != requiredMonster)
             return;
 
         CurrentKillCount++;
@@ -220,10 +225,5 @@ public sealed class StageManager : MonoBehaviour
         if (m_MonsterManager != null)
             m_MonsterManager.MonsterKilled -= HandleMonsterKilled;
         m_MonsterManager = null;
-    }
-
-    void HandleMonsterKilled(MonsterEntity monster)
-    {
-        NotifyMonsterKilled();
     }
 }
