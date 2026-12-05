@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: lv7_single
   m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
   monsterName: lv7_single
-  baseHp: 180
+  baseHp: 1800
   minimumRewardDNA: 45
   maximumRewardDNA: 55
   traits: 03000000

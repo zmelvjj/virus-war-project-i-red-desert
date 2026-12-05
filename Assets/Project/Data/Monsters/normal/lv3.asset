@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: lv3
   m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
   monsterName: lv3
-  baseHp: 45
-  minimumRewardDNA: 25
-  maximumRewardDNA: 30
-  traits: 
-  modelPrefab: {fileID: 5875255895231244595, guid: 05fec1df90369c340ae17c58104c937c, type: 3}
+  baseHp: 280
+  minimumRewardDNA: 22
+  maximumRewardDNA: 26
+  traits: 01000000
+  modelPrefab: {fileID: 3254971075404733134, guid: 4af2f96c8627470448fdfb87e9a035b0, type: 3}
   scaleCorrection: {x: 1, y: 1, z: 1}
   rotationSpeed: 100
   movementType: 1
@@ -40,5 +40,12 @@ MonoBehaviour:
   - barrier_chipped
   - barrier
   - bubble
-  - barrier_chippedOutline
+  - barrier_cap.001
+  - barrier_cap.002
+  - barrier_cap.003
+  - barrier_cap.004
+  - barrier_cap.005
+  - barrier_cap.006
+  - barrier_cap.007
+  - barrier_cap.008
   diameter: 1

@@ -1,11 +1,11 @@
 {
     "version": 8,
     "baseSize": {
-        "x": 3500.0,
-        "y": 3500.0
+        "x": 1920.0,
+        "y": 1080.0
     },
     "assetOutputPath": "Assets/Project/Data/Generated/SkillTree",
-    "uguiParentGlobalObjectId": "GlobalObjectId_V1-2-99c9720ab356a0642a771bea13969a05-2122757247-0",
+    "uguiParentGlobalObjectId": "",
     "nodes": [
         {
             "guid": "dce22fa58f1c4486827a30fc6d5c8f1e",
@@ -30,13 +30,13 @@
                 "y": 0.7400000095367432
             },
             "nodeInfo": {
-                "mainText": "기본 공격력 +1",
+                "mainText": "기본 공격력 +20",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "기본 공격력이 1 증가한다.",
                 "statName": "기본 공격력",
-                "valueText": "+1"
+                "valueText": "+20"
             },
-            "dnaCost": 50,
+            "dnaCost": 0,
             "effects": [
                 {
                     "effectType": 0,
@@ -46,7 +46,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 0,
-                    "value": 1.0,
+                    "value": 20.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -567,7 +567,19 @@
                 "valueText": "×1.2"
             },
             "dnaCost": 6800,
-            "effects": [],
+            "effects": [
+                {
+                    "effectType": 2,
+                    "stat": 0,
+                    "ability": 0,
+                    "abilityProperty": 1,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 5.320000171661377,
+                    "secondaryValue": 0.0
+                }
+            ],
             "position": {
                 "x": -115.12480163574219,
                 "y": -1250.0
@@ -864,7 +876,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 1,
-                    "value": 10.0,
+                    "value": 30.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -915,8 +927,8 @@
                     "abilityProperty": 0,
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
-                    "operation": 1,
-                    "value": 10.0,
+                    "operation": 0,
+                    "value": 20.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -968,7 +980,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 1,
-                    "value": 10.0,
+                    "value": 20.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -1117,7 +1129,7 @@
             "dnaCost": 700,
             "effects": [],
             "position": {
-                "x": -302.0112609863281,
+                "x": -300.8612976074219,
                 "y": 569.3333740234375
             },
             "size": {
@@ -1653,8 +1665,8 @@
                     "abilityProperty": 0,
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
-                    "operation": 1,
-                    "value": 10.0,
+                    "operation": 0,
+                    "value": 25.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -2135,7 +2147,19 @@
                 "valueText": "15%"
             },
             "dnaCost": 18000,
-            "effects": [],
+            "effects": [
+                {
+                    "effectType": 2,
+                    "stat": 0,
+                    "ability": 2,
+                    "abilityProperty": 8,
+                    "otherAbility": 0,
+                    "otherUpgradeProperty": 0,
+                    "operation": 0,
+                    "value": 0.0,
+                    "secondaryValue": 0.0
+                }
+            ],
             "position": {
                 "x": 1064.779541015625,
                 "y": 865.069091796875
@@ -4043,7 +4067,7 @@
             "effects": [],
             "position": {
                 "x": 761.5999755859375,
-                "y": -639.7999877929688
+                "y": -640.7999877929688
             },
             "size": {
                 "x": 100.0,
@@ -4135,7 +4159,7 @@
             "effects": [],
             "position": {
                 "x": 966.9000244140625,
-                "y": -647.65673828125
+                "y": -648.65673828125
             },
             "size": {
                 "x": 100.0,
@@ -5087,12 +5111,20 @@
             "startAnchor": 2,
             "endAnchor": 0,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
+                    "x": -300.8612976074219,
+                    "y": 619.3333740234375
+                },
+                {
+                    "x": -300.8612976074219,
+                    "y": 659.3333740234375
+                },
+                {
                     "x": -302.0112609863281,
-                    "y": 619.3333129882813
+                    "y": 659.3333740234375
                 },
                 {
                     "x": -302.0112609863281,
@@ -6948,15 +6980,15 @@
                 },
                 {
                     "x": 762.0,
-                    "y": -540.5999755859375
+                    "y": -541.0999755859375
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -540.5999755859375
+                    "y": -541.0999755859375
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -589.7999877929688
+                    "y": -590.7999877929688
                 }
             ]
         },
@@ -7012,15 +7044,15 @@
                 },
                 {
                     "x": 966.5999755859375,
-                    "y": -542.578369140625
+                    "y": -543.078369140625
                 },
                 {
                     "x": 966.9000244140625,
-                    "y": -542.578369140625
+                    "y": -543.078369140625
                 },
                 {
                     "x": 966.9000244140625,
-                    "y": -597.65673828125
+                    "y": -598.65673828125
                 }
             ]
         },
@@ -7044,15 +7076,15 @@
             "pathPoints": [
                 {
                     "x": 761.5999755859375,
-                    "y": -689.7999877929688
+                    "y": -690.7999877929688
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -742.2848510742188
+                    "y": -742.7848510742188
                 },
                 {
                     "x": 761.2999877929688,
-                    "y": -742.2848510742188
+                    "y": -742.7848510742188
                 },
                 {
                     "x": 761.2999877929688,
@@ -7227,20 +7259,20 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -301.70001220703127,
+                    "x": -302.0112609863281,
                     "y": 439.0316162109375
                 },
                 {
-                    "x": -301.70001220703127,
-                    "y": 479.1824951171875
+                    "x": -302.0112609863281,
+                    "y": 479.1825256347656
                 },
                 {
-                    "x": -302.0112609863281,
-                    "y": 479.1824951171875
+                    "x": -300.8612976074219,
+                    "y": 479.1825256347656
                 },
                 {
-                    "x": -302.0112609863281,
-                    "y": 519.3333740234375
+                    "x": -300.8612976074219,
+                    "y": 519.3334350585938
                 }
             ]
         },

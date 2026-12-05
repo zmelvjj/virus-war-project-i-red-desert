@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: sp4
   m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
   monsterName: sp3
-  baseHp: 500
+  baseHp: 5000
   minimumRewardDNA: 0
   maximumRewardDNA: 0
   traits: 05000000

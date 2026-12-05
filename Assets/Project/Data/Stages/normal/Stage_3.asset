@@ -19,5 +19,5 @@ MonoBehaviour:
     spawnWeight: 15.4
   - monsterDefinition: {fileID: 11400000, guid: 6ba93c1da2271884099b0dee8394cc71, type: 2}
     spawnWeight: 30.8
-  - monsterDefinition: {fileID: 11400000, guid: 7e3d0c75627557f418df6958ff204f5e, type: 2}
+  - monsterDefinition: {fileID: 11400000, guid: 6647e8b8bfe79ce47addb42573a49997, type: 2}
     spawnWeight: 53.8
