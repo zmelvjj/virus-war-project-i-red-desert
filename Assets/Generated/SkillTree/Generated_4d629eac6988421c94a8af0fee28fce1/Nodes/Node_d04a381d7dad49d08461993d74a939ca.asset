@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03be6d237e506414ab78d28a616d2552, type: 3}
+  m_Name: Node_d04a381d7dad49d08461993d74a939ca
+  m_EditorClassIdentifier: Assembly-CSharp::SkillNodeData
+  guid: d04a381d7dad49d08461993d74a939ca
+  nodeSprite: {fileID: 0}
+  nodeColor: {r: 1, g: 1, b: 1, a: 1}
+  skillSprite: {fileID: 21300000, guid: 1ed825763aa4c694a8d061eaf16baf4c, type: 3}
+  skillColor: {r: 1, g: 1, b: 1, a: 1}
+  skillSpriteSizeRatio: {x: 1, y: 1}
+  nodeInfo: {fileID: 11400000, guid: 0898cd461a0644d479c5d2afce3776b6, type: 2}
+  dnaCost: 5400
+  effects:
+  - effectType: 2
+    stat: 0
+    ability: 4
+    abilityProperty: 10
+    otherAbility: 0
+    otherUpgradeProperty: 0
+    operation: 1
+    value: 15
+    secondaryValue: 0
+  position: {x: 350.63867, y: -879.4907}
+  size: {x: 100, y: 100}

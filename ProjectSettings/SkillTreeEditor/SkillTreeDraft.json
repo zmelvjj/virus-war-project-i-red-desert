@@ -1,11 +1,11 @@
 {
     "version": 8,
     "baseSize": {
-        "x": 1920.0,
-        "y": 1080.0
+        "x": 4000.0,
+        "y": 4000.0
     },
-    "assetOutputPath": "Assets/Project/Data/Generated/SkillTree",
-    "uguiParentGlobalObjectId": "",
+    "assetOutputPath": "Assets/Generated/SkillTree",
+    "uguiParentGlobalObjectId": "GlobalObjectId_V1-2-99c9720ab356a0642a771bea13969a05-2122757247-0",
     "nodes": [
         {
             "guid": "dce22fa58f1c4486827a30fc6d5c8f1e",
@@ -17,7 +17,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
+            "skillSpriteGuid": "2988f3d9dddba1e4cac86e29fedcb5e1",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -26,15 +26,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "기본 공격력 +20",
+                "mainText": "기본 공격력 +50",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "기본 공격력이 1 증가한다.",
+                "description": "기본 공격력이 50 증가한다.",
                 "statName": "기본 공격력",
-                "valueText": "+20"
+                "valueText": "+50"
             },
             "dnaCost": 0,
             "effects": [
@@ -46,17 +46,17 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 0,
-                    "value": 20.0,
+                    "value": 50.0,
                     "secondaryValue": 0.0
                 }
             ],
             "position": {
-                "x": 0.0,
-                "y": 0.0
+                "x": 18.607051849365236,
+                "y": 10.550003051757813
             },
             "size": {
-                "x": 100.0,
-                "y": 100.0
+                "x": 150.0,
+                "y": 150.0
             }
         },
         {
@@ -69,7 +69,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "93c532c201a345e46b2d89fe449e81ba",
+            "skillSpriteGuid": "69a1a684c9f2c7a48a2d4ec6f203f32a",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -78,8 +78,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +25%",
@@ -103,12 +103,12 @@
                 }
             ],
             "position": {
-                "x": -115.19999694824219,
-                "y": -150.8347625732422
+                "x": -115.19993591308594,
+                "y": -150.60000610351563
             },
             "size": {
-                "x": 100.0,
-                "y": 100.0
+                "x": 100.0000228881836,
+                "y": 99.99999237060547
             }
         },
         {
@@ -121,7 +121,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "93c532c201a345e46b2d89fe449e81ba",
+            "skillSpriteGuid": "69a1a684c9f2c7a48a2d4ec6f203f32a",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -130,8 +130,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +20%",
@@ -173,7 +173,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "93c532c201a345e46b2d89fe449e81ba",
+            "skillSpriteGuid": "69a1a684c9f2c7a48a2d4ec6f203f32a",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -182,8 +182,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +15%",
@@ -192,7 +192,7 @@
                 "statName": "공격 속도",
                 "valueText": "+15%"
             },
-            "dnaCost": 1200,
+            "dnaCost": 500,
             "effects": [
                 {
                     "effectType": 0,
@@ -225,7 +225,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "93c532c201a345e46b2d89fe449e81ba",
+            "skillSpriteGuid": "69a1a684c9f2c7a48a2d4ec6f203f32a",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -234,8 +234,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "공격 속도 +10%",
@@ -244,7 +244,7 @@
                 "statName": "공격 속도",
                 "valueText": "+10%"
             },
-            "dnaCost": 1600,
+            "dnaCost": 750,
             "effects": [
                 {
                     "effectType": 0,
@@ -277,7 +277,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "9506d15ffcad6df47938480058730574",
+            "skillSpriteGuid": "a2f7aa5539392ba47b4bb7f85e29598b",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -286,8 +286,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구",
@@ -296,7 +296,7 @@
                 "statName": "발동 피해",
                 "valueText": "+35%"
             },
-            "dnaCost": 1100,
+            "dnaCost": 800,
             "effects": [
                 {
                     "effectType": 1,
@@ -311,7 +311,7 @@
                 }
             ],
             "position": {
-                "x": 200.0,
+                "x": 162.0333251953125,
                 "y": -464.0999755859375
             },
             "size": {
@@ -329,7 +329,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "88f83d748b2443b418585511c6398e06",
+            "skillSpriteGuid": "fbf399e52d2093a4ba812fec7f9b088a",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -338,8 +338,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개",
@@ -348,7 +348,7 @@
                 "statName": "번개",
                 "valueText": "5% / 25%"
             },
-            "dnaCost": 3200,
+            "dnaCost": 1100,
             "effects": [
                 {
                     "effectType": 1,
@@ -385,11 +385,11 @@
                 }
             ],
             "position": {
-                "x": -115.12478637695313,
-                "y": -835.50244140625
+                "x": -115.12481689453125,
+                "y": -826.7000122070313
             },
             "size": {
-                "x": 150.0,
+                "x": 150.00009155273438,
                 "y": 150.0
             }
         },
@@ -403,7 +403,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "80fbf540f5472f74387af926864424c3",
+            "skillSpriteGuid": "15cf9add684922a4c8c84788c6bc8732",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -412,8 +412,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +35%",
@@ -437,8 +437,8 @@
                 }
             ],
             "position": {
-                "x": -275.0,
-                "y": -1075.0
+                "x": -325.1247863769531,
+                "y": -1073.834716796875
             },
             "size": {
                 "x": 100.0,
@@ -455,7 +455,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "85a224cca6ecb9b49a4a31a33a87ff88",
+            "skillSpriteGuid": "4cdbd43419c56854082125b183643b17",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -464,8 +464,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.5",
@@ -495,7 +495,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "230be703afe3538438438743227139f0",
+            "skillSpriteGuid": "b8a354f0f7baf4f4f98fb70143118d63",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -504,8 +504,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
@@ -529,8 +529,8 @@
                 }
             ],
             "position": {
-                "x": 50.0,
-                "y": -1075.0
+                "x": 88.87522888183594,
+                "y": -1070.860595703125
             },
             "size": {
                 "x": 99.99998474121094,
@@ -547,7 +547,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "85a224cca6ecb9b49a4a31a33a87ff88",
+            "skillSpriteGuid": "4cdbd43419c56854082125b183643b17",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -556,8 +556,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.2",
@@ -567,22 +567,10 @@
                 "valueText": "×1.2"
             },
             "dnaCost": 6800,
-            "effects": [
-                {
-                    "effectType": 2,
-                    "stat": 0,
-                    "ability": 0,
-                    "abilityProperty": 1,
-                    "otherAbility": 0,
-                    "otherUpgradeProperty": 0,
-                    "operation": 0,
-                    "value": 5.320000171661377,
-                    "secondaryValue": 0.0
-                }
-            ],
+            "effects": [],
             "position": {
-                "x": -115.12480163574219,
-                "y": -1250.0
+                "x": -115.12477111816406,
+                "y": -1258.834716796875
             },
             "size": {
                 "x": 100.0,
@@ -599,7 +587,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "85a224cca6ecb9b49a4a31a33a87ff88",
+            "skillSpriteGuid": "4cdbd43419c56854082125b183643b17",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -608,8 +596,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 범위 ×1.2",
@@ -621,8 +609,8 @@
             "dnaCost": 18000,
             "effects": [],
             "position": {
-                "x": -115.12480163574219,
-                "y": -1425.0
+                "x": -115.12477111816406,
+                "y": -1448.834716796875
             },
             "size": {
                 "x": 100.0,
@@ -639,7 +627,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "80fbf540f5472f74387af926864424c3",
+            "skillSpriteGuid": "15cf9add684922a4c8c84788c6bc8732",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -648,8 +636,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +15%",
@@ -673,8 +661,8 @@
                 }
             ],
             "position": {
-                "x": -275.0,
-                "y": -1250.0
+                "x": -325.1247863769531,
+                "y": -1259.3740234375
             },
             "size": {
                 "x": 100.0,
@@ -691,7 +679,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "80fbf540f5472f74387af926864424c3",
+            "skillSpriteGuid": "15cf9add684922a4c8c84788c6bc8732",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -700,8 +688,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 피해 +10%",
@@ -725,8 +713,8 @@
                 }
             ],
             "position": {
-                "x": -275.0,
-                "y": -1425.0
+                "x": -325.1247863769531,
+                "y": -1448.834716796875
             },
             "size": {
                 "x": 100.0,
@@ -743,7 +731,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "230be703afe3538438438743227139f0",
+            "skillSpriteGuid": "b8a354f0f7baf4f4f98fb70143118d63",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -752,8 +740,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
@@ -777,8 +765,8 @@
                 }
             ],
             "position": {
-                "x": 50.0,
-                "y": -1250.0
+                "x": 88.87522888183594,
+                "y": -1256.2484130859375
             },
             "size": {
                 "x": 99.99998474121094,
@@ -795,7 +783,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "230be703afe3538438438743227139f0",
+            "skillSpriteGuid": "b8a354f0f7baf4f4f98fb70143118d63",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -804,8 +792,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "번개 확률 +2%",
@@ -829,8 +817,8 @@
                 }
             ],
             "position": {
-                "x": 50.0,
-                "y": -1425.0
+                "x": 88.87528228759766,
+                "y": -1446.2484130859375
             },
             "size": {
                 "x": 100.00009155273438,
@@ -847,7 +835,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
+            "skillSpriteGuid": "adb9a4440c2f6154b9f752bd1ad64a5c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -856,15 +844,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "공격력 +10%",
+                "mainText": "공격력 +20%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "공격력이 10% 증가한다.",
+                "description": "공격력이 20% 증가한다.",
                 "statName": "공격력",
-                "valueText": "+10%"
+                "valueText": "+20%"
             },
             "dnaCost": 100,
             "effects": [
@@ -876,7 +864,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 1,
-                    "value": 30.0,
+                    "value": 20.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -890,58 +878,6 @@
             }
         },
         {
-            "guid": "893ba43498184b6ba039f7ad4bada2bf",
-            "nodeSpriteGuid": "a858ff08b2b389042b862e6481616882",
-            "nodeSpriteLocalId": 21300000,
-            "nodeColor": {
-                "r": 1.0,
-                "g": 1.0,
-                "b": 1.0,
-                "a": 1.0
-            },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
-            "skillSpriteLocalId": 21300000,
-            "skillColor": {
-                "r": 1.0,
-                "g": 1.0,
-                "b": 1.0,
-                "a": 1.0
-            },
-            "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
-            },
-            "nodeInfo": {
-                "mainText": "공격력 +10%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "공격력이 10% 증가한다.",
-                "statName": "공격력",
-                "valueText": "+10%"
-            },
-            "dnaCost": 220,
-            "effects": [
-                {
-                    "effectType": 0,
-                    "stat": 0,
-                    "ability": 0,
-                    "abilityProperty": 0,
-                    "otherAbility": 0,
-                    "otherUpgradeProperty": 0,
-                    "operation": 0,
-                    "value": 20.0,
-                    "secondaryValue": 0.0
-                }
-            ],
-            "position": {
-                "x": -302.0112609863281,
-                "y": 201.33334350585938
-            },
-            "size": {
-                "x": 99.99993896484375,
-                "y": 99.99995422363281
-            }
-        },
-        {
             "guid": "c541185e712e4a2a8651207960736b3d",
             "nodeSpriteGuid": "a858ff08b2b389042b862e6481616882",
             "nodeSpriteLocalId": 21300000,
@@ -951,7 +887,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
+            "skillSpriteGuid": "adb9a4440c2f6154b9f752bd1ad64a5c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -960,15 +896,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "공격력 +10%",
+                "mainText": "공격력 +25%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "공격력이 10% 증가한다.",
+                "description": "공격력이 25% 증가한다.",
                 "statName": "공격력",
-                "valueText": "+10%"
+                "valueText": "+25%"
             },
             "dnaCost": 380,
             "effects": [
@@ -980,7 +916,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 1,
-                    "value": 20.0,
+                    "value": 25.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -1003,7 +939,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
+            "skillSpriteGuid": "adb9a4440c2f6154b9f752bd1ad64a5c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1012,15 +948,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "공격력 +15%",
+                "mainText": "공격력 +30%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "공격력이 15% 증가한다.",
+                "description": "공격력이 30% 증가한다.",
                 "statName": "공격력",
-                "valueText": "+15%"
+                "valueText": "+30%"
             },
             "dnaCost": 700,
             "effects": [
@@ -1032,7 +968,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 1,
-                    "value": 15.0,
+                    "value": 30.0,
                     "secondaryValue": 0.0
                 }
             ],
@@ -1055,7 +991,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "56e79e429aba400429c7c29e3a17f8c5",
+            "skillSpriteGuid": "505368c0ecb635344abdfac889da97cb",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1064,8 +1000,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "다중 타격 +25%",
@@ -1107,7 +1043,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "d4cb12d5915d30e4db51d2c4d02919f0",
+            "skillSpriteGuid": "d1bcb8b86b7dbbf438636c597a43f999",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1116,8 +1052,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "첫 타격 +25%",
@@ -1129,7 +1065,7 @@
             "dnaCost": 700,
             "effects": [],
             "position": {
-                "x": -300.8612976074219,
+                "x": -302.0112609863281,
                 "y": 569.3333740234375
             },
             "size": {
@@ -1147,7 +1083,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "9abc8c310ed83c44393ff42563fe0c12",
+            "skillSpriteGuid": "a7a5554a044b7ce4888c1214e6e2a999",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1156,8 +1092,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "처치당 피해 +1%",
@@ -1199,7 +1135,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "031bffc693d04c94980e30ec085a1f93",
+            "skillSpriteGuid": "a7a5554a044b7ce4888c1214e6e2a999",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1208,8 +1144,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "화면 백신당 +1%",
@@ -1251,7 +1187,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "031bffc693d04c94980e30ec085a1f93",
+            "skillSpriteGuid": "291035b10d2163d478fa3688d17d194d",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1260,8 +1196,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "화면 백신당 +1%",
@@ -1303,7 +1239,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "351331e9542f27943b1a899d76991441",
+            "skillSpriteGuid": "b96ebdcccc6b13845b4f27029f74001b",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1312,15 +1248,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "타격 시 5% 확률로 충격파를 내보내 모든 백신에 기본 피해량의 25%를 입힌다.",
+                "description": "타격 시 10% 확률로 충격파를 내보내 모든 백신에 기본 피해량의 25%를 입힌다.",
                 "statName": "충격파",
-                "valueText": "5% / 25%"
+                "valueText": "10% / 25%"
             },
             "dnaCost": 320,
             "effects": [
@@ -1343,7 +1279,7 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 2,
-                    "value": 0.05000000074505806,
+                    "value": 0.10000000149011612,
                     "secondaryValue": 0.0
                 },
                 {
@@ -1360,7 +1296,7 @@
             ],
             "position": {
                 "x": -115.1557846069336,
-                "y": 492.6666564941406
+                "y": 495.20001220703127
             },
             "size": {
                 "x": 149.9999542236328,
@@ -1377,7 +1313,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "ebec83bdd899d4b479f6c06113c1854e",
+            "skillSpriteGuid": "c9755499262d9f84ba69a6303eef8000",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1386,8 +1322,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +30%",
@@ -1429,7 +1365,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "ebec83bdd899d4b479f6c06113c1854e",
+            "skillSpriteGuid": "c9755499262d9f84ba69a6303eef8000",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1438,8 +1374,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +30%",
@@ -1481,7 +1417,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "ebec83bdd899d4b479f6c06113c1854e",
+            "skillSpriteGuid": "cdf90f81d365f384d87fc65fc52584f5",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1490,8 +1426,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +20%",
@@ -1533,7 +1469,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "ebec83bdd899d4b479f6c06113c1854e",
+            "skillSpriteGuid": "c9755499262d9f84ba69a6303eef8000",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1542,8 +1478,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +10%",
@@ -1585,7 +1521,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "ebec83bdd899d4b479f6c06113c1854e",
+            "skillSpriteGuid": "c9755499262d9f84ba69a6303eef8000",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1594,8 +1530,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 피해 +10%",
@@ -1637,7 +1573,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
+            "skillSpriteGuid": "adb9a4440c2f6154b9f752bd1ad64a5c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1646,15 +1582,15 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "공격력 +10%",
+                "mainText": "기본 공격력 +30",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "공격력이 10% 증가한다.",
-                "statName": "공격력",
-                "valueText": "+10%"
+                "description": "기본 공격력이 30 증가한다.",
+                "statName": "기본 공격력",
+                "valueText": "30"
             },
             "dnaCost": 380,
             "effects": [
@@ -1666,13 +1602,13 @@
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 0,
-                    "value": 25.0,
+                    "value": 30.0,
                     "secondaryValue": 0.0
                 }
             ],
             "position": {
                 "x": 105.77987670898438,
-                "y": 492.66668701171877
+                "y": 495.06951904296877
             },
             "size": {
                 "x": 99.99998474121094,
@@ -1689,7 +1625,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "f53ebf8d6ab1d2f4280d3456d3fc8cce",
+            "skillSpriteGuid": "cdf90f81d365f384d87fc65fc52584f5",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1698,8 +1634,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 확률 +2%",
@@ -1724,7 +1660,7 @@
             ],
             "position": {
                 "x": 310.7799072265625,
-                "y": 492.66668701171877
+                "y": 495.06951904296877
             },
             "size": {
                 "x": 99.99996948242188,
@@ -1741,7 +1677,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "f53ebf8d6ab1d2f4280d3456d3fc8cce",
+            "skillSpriteGuid": "cdf90f81d365f384d87fc65fc52584f5",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1750,8 +1686,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "충격파 확률 +2%",
@@ -1776,7 +1712,7 @@
             ],
             "position": {
                 "x": 520.6798095703125,
-                "y": 492.66668701171877
+                "y": 495.06951904296877
             },
             "size": {
                 "x": 100.00003051757813,
@@ -1793,7 +1729,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "6769bd1e947a68c4db35e7a2c3c6489c",
+            "skillSpriteGuid": "be1faa77dd3991d46ac490801c64fc4c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1802,8 +1738,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 +20%",
@@ -1867,7 +1803,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "cc9e0e4f7f169474bbbbab1faa99aad0",
+            "skillSpriteGuid": "344555cabc4fc064dbf128c61a37230b",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1876,8 +1812,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 2.5%",
@@ -1919,7 +1855,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "cc9e0e4f7f169474bbbbab1faa99aad0",
+            "skillSpriteGuid": "344555cabc4fc064dbf128c61a37230b",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1928,8 +1864,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 2.5%",
@@ -1971,7 +1907,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "49ec7c5061ab2d14a839c07f00accfab",
+            "skillSpriteGuid": "a1efcb19eb2eb3a47b6affb2fe754be8",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -1980,8 +1916,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 7.5%",
@@ -2023,7 +1959,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "49ec7c5061ab2d14a839c07f00accfab",
+            "skillSpriteGuid": "26f61a35e7f6d8845894edecb6b77464",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2032,8 +1968,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 7.5%",
@@ -2075,7 +2011,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "cc9e0e4f7f169474bbbbab1faa99aad0",
+            "skillSpriteGuid": "344555cabc4fc064dbf128c61a37230b",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2084,8 +2020,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 확률 3%",
@@ -2127,7 +2063,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "2c081624ffb9d3646ad4c7779a12d862",
+            "skillSpriteGuid": "df7481275dedac64cafafeb12a864a4e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2136,8 +2072,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 표식",
@@ -2147,19 +2083,7 @@
                 "valueText": "15%"
             },
             "dnaCost": 18000,
-            "effects": [
-                {
-                    "effectType": 2,
-                    "stat": 0,
-                    "ability": 2,
-                    "abilityProperty": 8,
-                    "otherAbility": 0,
-                    "otherUpgradeProperty": 0,
-                    "operation": 0,
-                    "value": 0.0,
-                    "secondaryValue": 0.0
-                }
-            ],
+            "effects": [],
             "position": {
                 "x": 1064.779541015625,
                 "y": 865.069091796875
@@ -2179,7 +2103,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "5d5dd43bc11baea4db8984b9445f7d29",
+            "skillSpriteGuid": "a1efcb19eb2eb3a47b6affb2fe754be8",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2188,8 +2112,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 후 공격 +10",
@@ -2242,7 +2166,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "49ec7c5061ab2d14a839c07f00accfab",
+            "skillSpriteGuid": "26f61a35e7f6d8845894edecb6b77464",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2251,8 +2175,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "치명타 피해 8%",
@@ -2294,7 +2218,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "6fd9c18288b7c1e479a497892d987f49",
+            "skillSpriteGuid": "819b7d4955077eb4f921a60843f857df",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2303,8 +2227,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화",
@@ -2379,7 +2303,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "bfe1d0e4af7d995418f4ce875ad7616b",
+            "skillSpriteGuid": "b8e69388ce6153b4abab18c08ccd929e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2388,8 +2312,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +3%",
@@ -2431,7 +2355,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "bfe1d0e4af7d995418f4ce875ad7616b",
+            "skillSpriteGuid": "b8e69388ce6153b4abab18c08ccd929e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2440,8 +2364,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +5%",
@@ -2466,7 +2390,7 @@
             ],
             "position": {
                 "x": -812.024658203125,
-                "y": -150.8347930908203
+                "y": -151.0
             },
             "size": {
                 "x": 100.00006103515625,
@@ -2483,7 +2407,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "bfe1d0e4af7d995418f4ce875ad7616b",
+            "skillSpriteGuid": "b8e69388ce6153b4abab18c08ccd929e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2492,8 +2416,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "타격 시 발화 +5%",
@@ -2535,7 +2459,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "d78f2196e39cd054594f744f341fdefd",
+            "skillSpriteGuid": "b8e69388ce6153b4abab18c08ccd929e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2544,8 +2468,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 확률 +3%",
@@ -2587,7 +2511,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "662797150d67fdf41883b93796be49a7",
+            "skillSpriteGuid": "5045e5bec8c4eaa40aa6fefc313a8c78",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2596,8 +2520,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 시간 +1초",
@@ -2639,7 +2563,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "bf04d49436ca4464caf4c15c9a300cb8",
+            "skillSpriteGuid": "fff3acd3582656f42a216f172f18a29c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2648,8 +2572,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 피해 비례 15%",
@@ -2691,7 +2615,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "532b23250dd30254a85a3d3847028d8f",
+            "skillSpriteGuid": "5045e5bec8c4eaa40aa6fefc313a8c78",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2700,8 +2624,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 피해 +10%",
@@ -2743,7 +2667,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "662797150d67fdf41883b93796be49a7",
+            "skillSpriteGuid": "fff3acd3582656f42a216f172f18a29c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2752,8 +2676,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 시간 +1초",
@@ -2795,7 +2719,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "aab2f33429000474494c32c2dc0c3116",
+            "skillSpriteGuid": "97a7efa2927a0434a89cbee6ad09610e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2804,8 +2728,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 중첩 +1",
@@ -2835,7 +2759,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "b38b2096b679fcc47870512971023ce2",
+            "skillSpriteGuid": "08f5e58da06666641bbba4648797db18",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2844,8 +2768,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 확산 +5%",
@@ -2887,7 +2811,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "d78f2196e39cd054594f744f341fdefd",
+            "skillSpriteGuid": "b8e69388ce6153b4abab18c08ccd929e",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2896,8 +2820,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 확률 +4%",
@@ -2939,7 +2863,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "b38b2096b679fcc47870512971023ce2",
+            "skillSpriteGuid": "08f5e58da06666641bbba4648797db18",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -2948,8 +2872,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "발화 확산 +5%",
@@ -2991,7 +2915,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "48fd87f562a96274fb62a9e6280911e8",
+            "skillSpriteGuid": "b6f7567f036cccc4397bf58972e639fa",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3000,8 +2924,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 35%",
@@ -3025,12 +2949,12 @@
                 }
             ],
             "position": {
-                "x": 145.163330078125,
-                "y": 190.66671752929688
+                "x": 145.16329956054688,
+                "y": 200.1999969482422
             },
             "size": {
-                "x": 100.00001525878906,
-                "y": 99.99995422363281
+                "x": 99.99993133544922,
+                "y": 99.99993896484375
             }
         },
         {
@@ -3043,7 +2967,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "48fd87f562a96274fb62a9e6280911e8",
+            "skillSpriteGuid": "b6f7567f036cccc4397bf58972e639fa",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3052,8 +2976,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 30%",
@@ -3095,7 +3019,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "b12fb052b0679d649be9941084e299ff",
+            "skillSpriteGuid": "b6f7567f036cccc4397bf58972e639fa",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3104,8 +3028,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "DNA 획득 +15%",
@@ -3147,7 +3071,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "36c5bce0259e33a45ad9fcad901c0415",
+            "skillSpriteGuid": "fb38291fd4ca72b4690dce7043929562",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3156,8 +3080,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "해금당 DNA +0.5%",
@@ -3187,7 +3111,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "5c431c84d1d2dc24fb2c789174808d87",
+            "skillSpriteGuid": "b305f36403b81a44cba0a407c96fd87c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3196,8 +3120,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "처치 수 비례 DNA",
@@ -3239,7 +3163,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "48fd87f562a96274fb62a9e6280911e8",
+            "skillSpriteGuid": "b6f7567f036cccc4397bf58972e639fa",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3248,8 +3172,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "추가 DNA 30%",
@@ -3291,7 +3215,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "de9c4798bb8399244b6b04afb88ad15b",
+            "skillSpriteGuid": "f70db40a0eada8a41bb1c1a0543dbdcf",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3300,8 +3224,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "빛나는 백신",
@@ -3331,7 +3255,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "9f06f799ec1c1f14a904412d2889c7f1",
+            "skillSpriteGuid": "40d413d7483f37e4cb3e26417e9ad157",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3340,8 +3264,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "빛남 확률 +2%",
@@ -3350,11 +3274,11 @@
                 "statName": "빛남 확률",
                 "valueText": "+2%"
             },
-            "dnaCost": 5400,
+            "dnaCost": 1200,
             "effects": [],
             "position": {
                 "x": 511.83331298828127,
-                "y": -64.07527160644531
+                "y": -62.599998474121097
             },
             "size": {
                 "x": 99.9998779296875,
@@ -3371,7 +3295,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "0f57ef8cdc1e7fb4bb63a3bbb6f32692",
+            "skillSpriteGuid": "e6473dd74a0482f41bb2120b3a4bbb9d",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3380,8 +3304,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "빛나는 백신 코인",
@@ -3411,7 +3335,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "8685af84fdc48ab4bacb88d9a39f834b",
+            "skillSpriteGuid": "01d6d166b7212804a8927cd2cf8fa505",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3420,8 +3344,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "빛 번짐",
@@ -3451,7 +3375,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "f8e9818db0c975b49a3e2c9861f76dcc",
+            "skillSpriteGuid": "17fc7c0cbf1185f4785f642df7078cf4",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3460,8 +3384,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "빛 번짐 확률 +1%",
@@ -3491,7 +3415,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "535963660314a3c458bde074cb58ab98",
+            "skillSpriteGuid": "539d19bd37d52c24a80ae9a488a50107",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3543,7 +3467,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "535963660314a3c458bde074cb58ab98",
+            "skillSpriteGuid": "539d19bd37d52c24a80ae9a488a50107",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3595,7 +3519,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "9f2762642cddb034eb631b57f9349d16",
+            "skillSpriteGuid": "79423888581a0ec45932ffb4b0d602a3",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3647,7 +3571,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "535963660314a3c458bde074cb58ab98",
+            "skillSpriteGuid": "539d19bd37d52c24a80ae9a488a50107",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3699,7 +3623,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "9f2762642cddb034eb631b57f9349d16",
+            "skillSpriteGuid": "79423888581a0ec45932ffb4b0d602a3",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3751,7 +3675,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "535963660314a3c458bde074cb58ab98",
+            "skillSpriteGuid": "539d19bd37d52c24a80ae9a488a50107",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3803,7 +3727,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "e336f8705fb833f4ab2e0dcf647547fd",
+            "skillSpriteGuid": "50e36657962f70a4f9658922b5d6f710",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3866,7 +3790,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "e336f8705fb833f4ab2e0dcf647547fd",
+            "skillSpriteGuid": "50e36657962f70a4f9658922b5d6f710",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3929,7 +3853,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "e336f8705fb833f4ab2e0dcf647547fd",
+            "skillSpriteGuid": "50e36657962f70a4f9658922b5d6f710",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -3992,7 +3916,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "535963660314a3c458bde074cb58ab98",
+            "skillSpriteGuid": "539d19bd37d52c24a80ae9a488a50107",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4044,7 +3968,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "59b6b11de65c3b94db6d94f72f65a09c",
+            "skillSpriteGuid": "98a9ffc5462898a4fbc95f2d1b7494ba",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4067,7 +3991,7 @@
             "effects": [],
             "position": {
                 "x": 761.5999755859375,
-                "y": -640.7999877929688
+                "y": -639.7999877929688
             },
             "size": {
                 "x": 100.0,
@@ -4084,7 +4008,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "21552afb0dae0bc45849e3ab8f222a5b",
+            "skillSpriteGuid": "529ee3bc5e66b2343b5a632088e0a0f5",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4136,7 +4060,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "eab9dafd73e1f2a4cbb909eaaef8ae1d",
+            "skillSpriteGuid": "800142fad1b68c04bb824d5c985fd6f2",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4159,7 +4083,7 @@
             "effects": [],
             "position": {
                 "x": 966.9000244140625,
-                "y": -648.65673828125
+                "y": -647.65673828125
             },
             "size": {
                 "x": 100.0,
@@ -4176,7 +4100,7 @@
                 "b": 0.3921568691730499,
                 "a": 0.0
             },
-            "skillSpriteGuid": "61f6f2ba2fa6d6048a260e030b10f8ba",
+            "skillSpriteGuid": "051d1578cba10364c896257b5c2317d8",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4228,7 +4152,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "cdf949f0abc032842a272f73bf63ab8c",
+            "skillSpriteGuid": "5729ed5caea2d6d4c85e875b7fdf6a91",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4237,8 +4161,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구 피해 +35%",
@@ -4262,7 +4186,7 @@
                 }
             ],
             "position": {
-                "x": 200.0,
+                "x": 162.2657470703125,
                 "y": -671.86669921875
             },
             "size": {
@@ -4280,7 +4204,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "cdf949f0abc032842a272f73bf63ab8c",
+            "skillSpriteGuid": "5729ed5caea2d6d4c85e875b7fdf6a91",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4289,8 +4213,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구 피해 +15%",
@@ -4314,7 +4238,7 @@
                 }
             ],
             "position": {
-                "x": 200.0,
+                "x": 162.433349609375,
                 "y": -868.78173828125
             },
             "size": {
@@ -4332,7 +4256,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "93c532c201a345e46b2d89fe449e81ba",
+            "skillSpriteGuid": "9892eddd6ebb9cd46b15a7c7919dedd8",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4341,8 +4265,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구 발동 시 공격 속도 +20%",
@@ -4354,7 +4278,7 @@
             "dnaCost": 3800,
             "effects": [],
             "position": {
-                "x": 380.0,
+                "x": 351.10498046875,
                 "y": -672.232177734375
             },
             "size": {
@@ -4372,7 +4296,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "4741619a3c74a2b4592ff1e6d4967b23",
+            "skillSpriteGuid": "1ed825763aa4c694a8d061eaf16baf4c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4381,8 +4305,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구 각도 ×0.85",
@@ -4406,8 +4330,8 @@
                 }
             ],
             "position": {
-                "x": 380.0,
-                "y": -868.7816772460938
+                "x": 350.638671875,
+                "y": -879.49072265625
             },
             "size": {
                 "x": 100.0,
@@ -4424,7 +4348,7 @@
                 "b": 1.0,
                 "a": 1.0
             },
-            "skillSpriteGuid": "4741619a3c74a2b4592ff1e6d4967b23",
+            "skillSpriteGuid": "1ed825763aa4c694a8d061eaf16baf4c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4433,8 +4357,8 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
                 "mainText": "변화구 각도 ×0.85",
@@ -4458,8 +4382,8 @@
                 }
             ],
             "position": {
-                "x": 380.0,
-                "y": -1070.053955078125
+                "x": 350.5,
+                "y": -1070.0535888671875
             },
             "size": {
                 "x": 100.0,
@@ -4467,16 +4391,16 @@
             }
         },
         {
-            "guid": "034db13bd6b44df3b5974ac6a8c507d8",
-            "nodeSpriteGuid": "599c7a33e08628b449459ff7994b8627",
-            "nodeSpriteLocalId": 21300000,
+            "guid": "6340a75fb3934947b8bdeb45c9a81a4b",
+            "nodeSpriteGuid": "311925a002f4447b3a28927169b83ea6",
+            "nodeSpriteLocalId": 7482667652216324306,
             "nodeColor": {
-                "r": 1.0,
-                "g": 1.0,
-                "b": 1.0,
-                "a": 1.0
+                "r": 0.3921568691730499,
+                "g": 0.3921568691730499,
+                "b": 0.3921568691730499,
+                "a": 0.0
             },
-            "skillSpriteGuid": "cdf949f0abc032842a272f73bf63ab8c",
+            "skillSpriteGuid": "adb9a4440c2f6154b9f752bd1ad64a5c",
             "skillSpriteLocalId": 21300000,
             "skillColor": {
                 "r": 1.0,
@@ -4485,33 +4409,33 @@
                 "a": 1.0
             },
             "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
+                "x": 1.0,
+                "y": 1.0
             },
             "nodeInfo": {
-                "mainText": "변화구 피해 +15%",
-                "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
-                "description": "변화구 타격마다 기본 피해량의 15%를 추가로 입힌다.",
-                "statName": "추가 피해",
-                "valueText": "+15%"
+                "mainText": "기본 공격력 +25",
+                "fontGuid": "",
+                "description": "기본 공격력이 25 증가한다.",
+                "statName": "기본 공격력",
+                "valueText": "+25"
             },
-            "dnaCost": 12500,
+            "dnaCost": 0,
             "effects": [
                 {
-                    "effectType": 2,
+                    "effectType": 0,
                     "stat": 0,
-                    "ability": 4,
-                    "abilityProperty": 9,
+                    "ability": 0,
+                    "abilityProperty": 0,
                     "otherAbility": 0,
                     "otherUpgradeProperty": 0,
                     "operation": 0,
-                    "value": 15.0,
+                    "value": 25.0,
                     "secondaryValue": 0.0
                 }
             ],
             "position": {
-                "x": 200.0,
-                "y": -1070.053955078125
+                "x": -302.1000061035156,
+                "y": 201.3000030517578
             },
             "size": {
                 "x": 100.0,
@@ -4539,16 +4463,16 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -50.0,
-                    "y": 0.0
+                    "x": -56.392948150634769,
+                    "y": 10.550003051757813
                 },
                 {
-                    "x": -115.19999694824219,
-                    "y": 0.0
+                    "x": -115.19993591308594,
+                    "y": 10.550003051757813
                 },
                 {
-                    "x": -115.19999694824219,
-                    "y": -100.83476257324219
+                    "x": -115.19993591308594,
+                    "y": -100.60001373291016
                 }
             ]
         },
@@ -4571,16 +4495,16 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.19999694824219,
-                    "y": -200.8347625732422
+                    "x": -115.19993591308594,
+                    "y": -200.60000610351563
                 },
                 {
-                    "x": -115.19999694824219,
-                    "y": -234.30377197265626
+                    "x": -115.19993591308594,
+                    "y": -234.18638610839845
                 },
                 {
                     "x": -115.12490844726563,
-                    "y": -234.30377197265626
+                    "y": -234.18638610839845
                 },
                 {
                     "x": -115.12490844726563,
@@ -4663,12 +4587,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12478637695313,
+                    "x": -115.12481689453125,
                     "y": -677.00341796875
                 },
                 {
-                    "x": -115.12478637695313,
-                    "y": -760.50244140625
+                    "x": -115.12481689453125,
+                    "y": -751.7000122070313
                 }
             ]
         },
@@ -4691,20 +4615,20 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12478637695313,
-                    "y": -910.50244140625
+                    "x": -115.12481689453125,
+                    "y": -901.7000122070313
                 },
                 {
-                    "x": -115.12478637695313,
-                    "y": -967.7511596679688
+                    "x": -115.12481689453125,
+                    "y": -962.767333984375
                 },
                 {
-                    "x": -275.0,
-                    "y": -967.7511596679688
+                    "x": -325.1247863769531,
+                    "y": -962.767333984375
                 },
                 {
-                    "x": -275.0,
-                    "y": -1024.9998779296875
+                    "x": -325.1247863769531,
+                    "y": -1023.8345947265625
                 }
             ]
         },
@@ -4727,11 +4651,11 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12478637695313,
-                    "y": -910.50244140625
+                    "x": -115.12481689453125,
+                    "y": -901.7000122070313
                 },
                 {
-                    "x": -115.12478637695313,
+                    "x": -115.12481689453125,
                     "y": -1023.834716796875
                 }
             ]
@@ -4755,20 +4679,20 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12478637695313,
-                    "y": -910.50244140625
+                    "x": -115.12481689453125,
+                    "y": -901.7000122070313
                 },
                 {
-                    "x": -115.12478637695313,
-                    "y": -967.751220703125
+                    "x": -115.12481689453125,
+                    "y": -961.2802734375
                 },
                 {
-                    "x": 50.0,
-                    "y": -967.751220703125
+                    "x": 88.87522888183594,
+                    "y": -961.2802734375
                 },
                 {
-                    "x": 50.0,
-                    "y": -1025.0
+                    "x": 88.87522888183594,
+                    "y": -1020.8604736328125
                 }
             ]
         },
@@ -4791,12 +4715,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12480163574219,
+                    "x": -115.12477111816406,
                     "y": -1123.834716796875
                 },
                 {
-                    "x": -115.12480163574219,
-                    "y": -1199.9998779296875
+                    "x": -115.12477111816406,
+                    "y": -1208.8345947265625
                 }
             ]
         },
@@ -4819,12 +4743,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -115.12480163574219,
-                    "y": -1300.0
+                    "x": -115.12477111816406,
+                    "y": -1308.834716796875
                 },
                 {
-                    "x": -115.12480163574219,
-                    "y": -1375.0
+                    "x": -115.12477111816406,
+                    "y": -1398.834716796875
                 }
             ]
         },
@@ -4847,12 +4771,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -275.0,
-                    "y": -1125.0
+                    "x": -325.1247863769531,
+                    "y": -1123.834716796875
                 },
                 {
-                    "x": -275.0,
-                    "y": -1200.0
+                    "x": -325.1247863769531,
+                    "y": -1209.3739013671875
                 }
             ]
         },
@@ -4875,12 +4799,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -275.0,
-                    "y": -1300.0001220703125
+                    "x": -325.1247863769531,
+                    "y": -1309.3740234375
                 },
                 {
-                    "x": -275.0,
-                    "y": -1375.0
+                    "x": -325.1247863769531,
+                    "y": -1398.834716796875
                 }
             ]
         },
@@ -4903,12 +4827,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 50.0,
-                    "y": -1125.0001220703125
+                    "x": 88.87522888183594,
+                    "y": -1120.860595703125
                 },
                 {
-                    "x": 50.0,
-                    "y": -1200.0
+                    "x": 88.87522888183594,
+                    "y": -1206.2484130859375
                 }
             ]
         },
@@ -4931,12 +4855,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 50.0,
-                    "y": -1300.0
+                    "x": 88.87522888183594,
+                    "y": -1306.2484130859375
                 },
                 {
-                    "x": 50.0,
-                    "y": -1375.0
+                    "x": 88.87522888183594,
+                    "y": -1396.2484130859375
                 }
             ]
         },
@@ -4959,80 +4883,16 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -50.0,
-                    "y": 0.0
+                    "x": -56.392948150634769,
+                    "y": 10.550003051757813
                 },
                 {
                     "x": -115.19998931884766,
-                    "y": 0.0
+                    "y": 10.550003051757813
                 },
                 {
                     "x": -115.19998931884766,
                     "y": 151.19996643066407
-                }
-            ]
-        },
-        {
-            "color": {
-                "r": 0.6800000071525574,
-                "g": 0.7200000286102295,
-                "b": 0.7799999713897705,
-                "a": 1.0
-            },
-            "spriteGuid": "",
-            "spriteLocalId": 0,
-            "repeatSprite": false,
-            "parentNodeGuid": "e1c41daee1de40218acdb10f24d297f4",
-            "childNodeGuid": "893ba43498184b6ba039f7ad4bada2bf",
-            "startAnchor": 3,
-            "endAnchor": 1,
-            "routingMode": 0,
-            "bendPointCount": 2,
-            "hasCustomBendPointCount": false,
-            "pathPoints": [
-                {
-                    "x": -165.19998168945313,
-                    "y": 201.1999969482422
-                },
-                {
-                    "x": -208.6056365966797,
-                    "y": 201.1999969482422
-                },
-                {
-                    "x": -208.6056365966797,
-                    "y": 201.33334350585938
-                },
-                {
-                    "x": -252.01129150390626,
-                    "y": 201.33334350585938
-                }
-            ]
-        },
-        {
-            "color": {
-                "r": 0.6800000071525574,
-                "g": 0.7200000286102295,
-                "b": 0.7799999713897705,
-                "a": 1.0
-            },
-            "spriteGuid": "",
-            "spriteLocalId": 0,
-            "repeatSprite": false,
-            "parentNodeGuid": "893ba43498184b6ba039f7ad4bada2bf",
-            "childNodeGuid": "c541185e712e4a2a8651207960736b3d",
-            "startAnchor": 3,
-            "endAnchor": 1,
-            "routingMode": 0,
-            "bendPointCount": 0,
-            "hasCustomBendPointCount": false,
-            "pathPoints": [
-                {
-                    "x": -352.01123046875,
-                    "y": 201.33334350585938
-                },
-                {
-                    "x": -442.01123046875,
-                    "y": 201.33334350585938
                 }
             ]
         },
@@ -5074,57 +4934,17 @@
             "spriteGuid": "",
             "spriteLocalId": 0,
             "repeatSprite": false,
-            "parentNodeGuid": "893ba43498184b6ba039f7ad4bada2bf",
-            "childNodeGuid": "d3ece6847dd242aba3fbfb3bb47d4c03",
-            "startAnchor": 2,
-            "endAnchor": 0,
-            "routingMode": 0,
-            "bendPointCount": 1,
-            "hasCustomBendPointCount": false,
-            "pathPoints": [
-                {
-                    "x": -302.0112609863281,
-                    "y": 251.3333282470703
-                },
-                {
-                    "x": -302.0,
-                    "y": 251.3333282470703
-                },
-                {
-                    "x": -302.0,
-                    "y": 339.03155517578127
-                }
-            ]
-        },
-        {
-            "color": {
-                "r": 0.6800000071525574,
-                "g": 0.7200000286102295,
-                "b": 0.7799999713897705,
-                "a": 1.0
-            },
-            "spriteGuid": "",
-            "spriteLocalId": 0,
-            "repeatSprite": false,
             "parentNodeGuid": "789a410543d0444b90af6734b5a54ee2",
             "childNodeGuid": "3a6f70480d7441878106b88c5d5229ab",
             "startAnchor": 2,
             "endAnchor": 0,
             "routingMode": 0,
-            "bendPointCount": 2,
+            "bendPointCount": 0,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -300.8612976074219,
-                    "y": 619.3333740234375
-                },
-                {
-                    "x": -300.8612976074219,
-                    "y": 659.3333740234375
-                },
-                {
                     "x": -302.0112609863281,
-                    "y": 659.3333740234375
+                    "y": 619.3333129882813
                 },
                 {
                     "x": -302.0112609863281,
@@ -5212,15 +5032,15 @@
                 },
                 {
                     "x": -115.19998931884766,
-                    "y": 334.4333190917969
+                    "y": 335.70001220703127
                 },
                 {
                     "x": -115.1557846069336,
-                    "y": 334.4333190917969
+                    "y": 335.70001220703127
                 },
                 {
                     "x": -115.1557846069336,
-                    "y": 417.6666259765625
+                    "y": 420.1999816894531
                 }
             ]
         },
@@ -5244,7 +5064,7 @@
             "pathPoints": [
                 {
                     "x": -115.1557846069336,
-                    "y": 567.6666870117188
+                    "y": 570.2000732421875
                 },
                 {
                     "x": -115.1557846069336,
@@ -5379,16 +5199,24 @@
             "startAnchor": 1,
             "endAnchor": 3,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
                     "x": -40.15580749511719,
-                    "y": 492.6666564941406
+                    "y": 495.20001220703127
+                },
+                {
+                    "x": 7.812038421630859,
+                    "y": 495.20001220703127
+                },
+                {
+                    "x": 7.812038421630859,
+                    "y": 495.06951904296877
                 },
                 {
                     "x": 55.779884338378909,
-                    "y": 492.6666564941406
+                    "y": 495.06951904296877
                 }
             ]
         },
@@ -5411,12 +5239,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 155.77987670898438,
-                    "y": 492.66668701171877
+                    "x": 155.7798614501953,
+                    "y": 495.06951904296877
                 },
                 {
                     "x": 260.7799072265625,
-                    "y": 492.66668701171877
+                    "y": 495.06951904296877
                 }
             ]
         },
@@ -5440,11 +5268,11 @@
             "pathPoints": [
                 {
                     "x": 360.7798767089844,
-                    "y": 492.66668701171877
+                    "y": 495.06951904296877
                 },
                 {
-                    "x": 470.6798095703125,
-                    "y": 492.66668701171877
+                    "x": 470.6797790527344,
+                    "y": 495.06951904296877
                 }
             ]
         },
@@ -5468,7 +5296,7 @@
             "pathPoints": [
                 {
                     "x": 105.77987670898438,
-                    "y": 542.6666259765625
+                    "y": 545.0694580078125
                 },
                 {
                     "x": 105.77987670898438,
@@ -5782,57 +5610,29 @@
             "spriteGuid": "",
             "spriteLocalId": 0,
             "repeatSprite": false,
-            "parentNodeGuid": "84ff8ad5d3284b408d56f1c9de0f7be5",
-            "childNodeGuid": "893ba43498184b6ba039f7ad4bada2bf",
-            "startAnchor": 2,
-            "endAnchor": 0,
-            "routingMode": 0,
-            "bendPointCount": 2,
-            "hasCustomBendPointCount": false,
-            "pathPoints": [
-                {
-                    "x": -370.79498291015627,
-                    "y": -75.834716796875
-                },
-                {
-                    "x": -370.79498291015627,
-                    "y": 37.74932861328125
-                },
-                {
-                    "x": -302.0112609863281,
-                    "y": 37.74932861328125
-                },
-                {
-                    "x": -302.0112609863281,
-                    "y": 151.3333740234375
-                }
-            ]
-        },
-        {
-            "color": {
-                "r": 0.6800000071525574,
-                "g": 0.7200000286102295,
-                "b": 0.7799999713897705,
-                "a": 1.0
-            },
-            "spriteGuid": "",
-            "spriteLocalId": 0,
-            "repeatSprite": false,
             "parentNodeGuid": "e911361aab51463782167a8ce211f63d",
             "childNodeGuid": "84ff8ad5d3284b408d56f1c9de0f7be5",
             "startAnchor": 3,
             "endAnchor": 1,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -165.1999969482422,
-                    "y": -150.8347625732422
+                    "x": -165.199951171875,
+                    "y": -150.60000610351563
+                },
+                {
+                    "x": -230.49746704101563,
+                    "y": -150.60000610351563
+                },
+                {
+                    "x": -230.49746704101563,
+                    "y": -150.834716796875
                 },
                 {
                     "x": -295.79498291015627,
-                    "y": -150.8347625732422
+                    "y": -150.834716796875
                 }
             ]
         },
@@ -5879,16 +5679,24 @@
             "startAnchor": 3,
             "endAnchor": 1,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
                     "x": -675.124755859375,
-                    "y": -150.8347930908203
+                    "y": -150.8347625732422
+                },
+                {
+                    "x": -718.57470703125,
+                    "y": -150.8347625732422
+                },
+                {
+                    "x": -718.57470703125,
+                    "y": -151.0
                 },
                 {
                     "x": -762.0245971679688,
-                    "y": -150.8347930908203
+                    "y": -151.0
                 }
             ]
         },
@@ -5907,16 +5715,24 @@
             "startAnchor": 3,
             "endAnchor": 1,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
                     "x": -862.024658203125,
-                    "y": -150.8347930908203
+                    "y": -151.0
+                },
+                {
+                    "x": -908.624755859375,
+                    "y": -151.0
+                },
+                {
+                    "x": -908.624755859375,
+                    "y": -150.8347625732422
                 },
                 {
                     "x": -955.224853515625,
-                    "y": -150.8347930908203
+                    "y": -150.8347625732422
                 }
             ]
         },
@@ -6199,16 +6015,16 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 50.0,
-                    "y": 0.0
+                    "x": 93.6070556640625,
+                    "y": 10.550003051757813
                 },
                 {
-                    "x": 145.163330078125,
-                    "y": 0.0
+                    "x": 145.16329956054688,
+                    "y": 10.550003051757813
                 },
                 {
-                    "x": 145.163330078125,
-                    "y": 140.666748046875
+                    "x": 145.16329956054688,
+                    "y": 150.2000274658203
                 }
             ]
         },
@@ -6231,15 +6047,15 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 195.16334533691407,
-                    "y": 190.66671752929688
+                    "x": 195.16326904296876,
+                    "y": 200.1999969482422
                 },
                 {
-                    "x": 238.5726318359375,
-                    "y": 190.66671752929688
+                    "x": 238.57260131835938,
+                    "y": 200.1999969482422
                 },
                 {
-                    "x": 238.5726318359375,
+                    "x": 238.57260131835938,
                     "y": 291.7475891113281
                 },
                 {
@@ -6424,15 +6240,15 @@
                 },
                 {
                     "x": 511.9932861328125,
-                    "y": 15.736076354980469
+                    "y": 16.473712921142579
                 },
                 {
                     "x": 511.83331298828127,
-                    "y": 15.736076354980469
+                    "y": 16.473712921142579
                 },
                 {
                     "x": 511.83331298828127,
-                    "y": -14.075332641601563
+                    "y": -12.600059509277344
                 }
             ]
         },
@@ -6492,11 +6308,11 @@
             "pathPoints": [
                 {
                     "x": 561.833251953125,
-                    "y": -64.07527160644531
+                    "y": -62.599998474121097
                 },
                 {
                     "x": 597.0132446289063,
-                    "y": -64.07527160644531
+                    "y": -62.599998474121097
                 },
                 {
                     "x": 597.0132446289063,
@@ -6591,12 +6407,12 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 50.0,
-                    "y": 0.0
+                    "x": 93.6070556640625,
+                    "y": 10.550003051757813
                 },
                 {
                     "x": 145.0,
-                    "y": 0.0
+                    "y": 10.550003051757813
                 },
                 {
                     "x": 145.0,
@@ -6627,15 +6443,15 @@
                     "y": -464.2086486816406
                 },
                 {
-                    "x": 29.93761444091797,
+                    "x": 10.954277038574219,
                     "y": -464.2086486816406
                 },
                 {
-                    "x": 29.93761444091797,
+                    "x": 10.954277038574219,
                     "y": -464.0999755859375
                 },
                 {
-                    "x": 125.0,
+                    "x": 87.0333251953125,
                     "y": -464.0999755859375
                 }
             ]
@@ -6787,7 +6603,7 @@
                     "y": -464.0999755859375
                 },
                 {
-                    "x": 275.0,
+                    "x": 237.0333251953125,
                     "y": -464.0999755859375
                 }
             ]
@@ -6980,15 +6796,15 @@
                 },
                 {
                     "x": 762.0,
-                    "y": -541.0999755859375
+                    "y": -540.5999755859375
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -541.0999755859375
+                    "y": -540.5999755859375
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -590.7999877929688
+                    "y": -589.7999877929688
                 }
             ]
         },
@@ -7044,15 +6860,15 @@
                 },
                 {
                     "x": 966.5999755859375,
-                    "y": -543.078369140625
+                    "y": -542.578369140625
                 },
                 {
                     "x": 966.9000244140625,
-                    "y": -543.078369140625
+                    "y": -542.578369140625
                 },
                 {
                     "x": 966.9000244140625,
-                    "y": -598.65673828125
+                    "y": -597.65673828125
                 }
             ]
         },
@@ -7076,15 +6892,15 @@
             "pathPoints": [
                 {
                     "x": 761.5999755859375,
-                    "y": -690.7999877929688
+                    "y": -689.7999877929688
                 },
                 {
                     "x": 761.5999755859375,
-                    "y": -742.7848510742188
+                    "y": -742.2848510742188
                 },
                 {
                     "x": 761.2999877929688,
-                    "y": -742.7848510742188
+                    "y": -742.2848510742188
                 },
                 {
                     "x": 761.2999877929688,
@@ -7107,15 +6923,23 @@
             "startAnchor": 0,
             "endAnchor": 2,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 200.0,
+                    "x": 162.0333251953125,
                     "y": -539.0999755859375
                 },
                 {
-                    "x": 200.0,
+                    "x": 162.0333251953125,
+                    "y": -580.4833374023438
+                },
+                {
+                    "x": 162.2657470703125,
+                    "y": -580.4833374023438
+                },
+                {
+                    "x": 162.2657470703125,
                     "y": -621.86669921875
                 }
             ]
@@ -7135,15 +6959,23 @@
             "startAnchor": 0,
             "endAnchor": 2,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 200.0,
+                    "x": 162.2657470703125,
                     "y": -721.86669921875
                 },
                 {
-                    "x": 200.0,
+                    "x": 162.2657470703125,
+                    "y": -770.32421875
+                },
+                {
+                    "x": 162.433349609375,
+                    "y": -770.32421875
+                },
+                {
+                    "x": 162.433349609375,
                     "y": -818.78173828125
                 }
             ]
@@ -7167,19 +6999,19 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 250.0,
+                    "x": 212.2657470703125,
                     "y": -671.86669921875
                 },
                 {
-                    "x": 290.0,
+                    "x": 256.68536376953127,
                     "y": -671.86669921875
                 },
                 {
-                    "x": 290.0,
+                    "x": 256.68536376953127,
                     "y": -672.232177734375
                 },
                 {
-                    "x": 330.0,
+                    "x": 301.10498046875,
                     "y": -672.232177734375
                 }
             ]
@@ -7199,16 +7031,24 @@
             "startAnchor": 0,
             "endAnchor": 2,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 380.0,
+                    "x": 351.10498046875,
                     "y": -722.232177734375
                 },
                 {
-                    "x": 380.0,
-                    "y": -818.7816772460938
+                    "x": 351.10498046875,
+                    "y": -775.8614501953125
+                },
+                {
+                    "x": 350.638671875,
+                    "y": -775.8614501953125
+                },
+                {
+                    "x": 350.638671875,
+                    "y": -829.49072265625
                 }
             ]
         },
@@ -7227,16 +7067,24 @@
             "startAnchor": 0,
             "endAnchor": 2,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 380.0,
-                    "y": -918.7816772460938
+                    "x": 350.638671875,
+                    "y": -929.49072265625
                 },
                 {
-                    "x": 380.0,
-                    "y": -1020.053955078125
+                    "x": 350.638671875,
+                    "y": -974.7721557617188
+                },
+                {
+                    "x": 350.5,
+                    "y": -974.7721557617188
+                },
+                {
+                    "x": 350.5,
+                    "y": -1020.0535888671875
                 }
             ]
         },
@@ -7259,20 +7107,20 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": -302.0112609863281,
+                    "x": -301.70001220703127,
                     "y": 439.0316162109375
                 },
                 {
+                    "x": -301.70001220703127,
+                    "y": 479.1824951171875
+                },
+                {
                     "x": -302.0112609863281,
-                    "y": 479.1825256347656
+                    "y": 479.1824951171875
                 },
                 {
-                    "x": -300.8612976074219,
-                    "y": 479.1825256347656
-                },
-                {
-                    "x": -300.8612976074219,
-                    "y": 519.3334350585938
+                    "x": -302.0112609863281,
+                    "y": 519.3333740234375
                 }
             ]
         },
@@ -7286,21 +7134,137 @@
             "spriteGuid": "",
             "spriteLocalId": 0,
             "repeatSprite": false,
-            "parentNodeGuid": "758e8199cb4243e7b17fe28f95a73852",
-            "childNodeGuid": "034db13bd6b44df3b5974ac6a8c507d8",
-            "startAnchor": 0,
-            "endAnchor": 2,
+            "parentNodeGuid": "e1c41daee1de40218acdb10f24d297f4",
+            "childNodeGuid": "6340a75fb3934947b8bdeb45c9a81a4b",
+            "startAnchor": 3,
+            "endAnchor": 1,
             "routingMode": 0,
-            "bendPointCount": 0,
+            "bendPointCount": 2,
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-                    "x": 200.0,
-                    "y": -918.78173828125
+                    "x": -165.19998168945313,
+                    "y": 201.1999969482422
                 },
                 {
-                    "x": 200.0,
-                    "y": -1020.053955078125
+                    "x": -208.64999389648438,
+                    "y": 201.1999969482422
+                },
+                {
+                    "x": -208.64999389648438,
+                    "y": 201.3000030517578
+                },
+                {
+                    "x": -252.10000610351563,
+                    "y": 201.3000030517578
+                }
+            ]
+        },
+        {
+            "color": {
+                "r": 0.6800000071525574,
+                "g": 0.7200000286102295,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "spriteGuid": "",
+            "spriteLocalId": 0,
+            "repeatSprite": false,
+            "parentNodeGuid": "6340a75fb3934947b8bdeb45c9a81a4b",
+            "childNodeGuid": "c541185e712e4a2a8651207960736b3d",
+            "startAnchor": 3,
+            "endAnchor": 1,
+            "routingMode": 0,
+            "bendPointCount": 2,
+            "hasCustomBendPointCount": false,
+            "pathPoints": [
+                {
+                    "x": -352.1000061035156,
+                    "y": 201.3000030517578
+                },
+                {
+                    "x": -397.05560302734377,
+                    "y": 201.3000030517578
+                },
+                {
+                    "x": -397.05560302734377,
+                    "y": 201.33334350585938
+                },
+                {
+                    "x": -442.01123046875,
+                    "y": 201.33334350585938
+                }
+            ]
+        },
+        {
+            "color": {
+                "r": 0.6800000071525574,
+                "g": 0.7200000286102295,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "spriteGuid": "",
+            "spriteLocalId": 0,
+            "repeatSprite": false,
+            "parentNodeGuid": "6340a75fb3934947b8bdeb45c9a81a4b",
+            "childNodeGuid": "84ff8ad5d3284b408d56f1c9de0f7be5",
+            "startAnchor": 0,
+            "endAnchor": 2,
+            "routingMode": 0,
+            "bendPointCount": 2,
+            "hasCustomBendPointCount": false,
+            "pathPoints": [
+                {
+                    "x": -302.1000061035156,
+                    "y": 151.3000030517578
+                },
+                {
+                    "x": -302.1000061035156,
+                    "y": 37.732643127441409
+                },
+                {
+                    "x": -370.79498291015627,
+                    "y": 37.732643127441409
+                },
+                {
+                    "x": -370.79498291015627,
+                    "y": -75.834716796875
+                }
+            ]
+        },
+        {
+            "color": {
+                "r": 0.6800000071525574,
+                "g": 0.7200000286102295,
+                "b": 0.7799999713897705,
+                "a": 1.0
+            },
+            "spriteGuid": "",
+            "spriteLocalId": 0,
+            "repeatSprite": false,
+            "parentNodeGuid": "6340a75fb3934947b8bdeb45c9a81a4b",
+            "childNodeGuid": "d3ece6847dd242aba3fbfb3bb47d4c03",
+            "startAnchor": 2,
+            "endAnchor": 0,
+            "routingMode": 0,
+            "bendPointCount": 2,
+            "hasCustomBendPointCount": false,
+            "pathPoints": [
+                {
+                    "x": -302.1000061035156,
+                    "y": 251.3000030517578
+                },
+                {
+                    "x": -302.1000061035156,
+                    "y": 295.165771484375
+                },
+                {
+                    "x": -302.0112609863281,
+                    "y": 295.165771484375
+                },
+                {
+                    "x": -302.0112609863281,
+                    "y": 339.03155517578127
                 }
             ]
         }
