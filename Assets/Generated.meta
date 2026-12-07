@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Generated.meta
 guid: 86a07ae32b81602448557bcd23d732f9
+========
+guid: cf077f2d5f7965f43bb0ba255e24388c
+>>>>>>>> main:Assets/Model.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

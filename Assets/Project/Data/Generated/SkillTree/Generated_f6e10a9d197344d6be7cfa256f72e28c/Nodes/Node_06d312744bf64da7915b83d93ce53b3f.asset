@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03be6d237e506414ab78d28a616d2552, type: 3}
+  m_Name: Node_06d312744bf64da7915b83d93ce53b3f
+  m_EditorClassIdentifier: Assembly-CSharp::SkillNodeData
+  guid: 06d312744bf64da7915b83d93ce53b3f
+  nodeSprite: {fileID: 0}
+  nodeColor: {r: 1, g: 1, b: 1, a: 1}
+  skillSprite: {fileID: 21300000, guid: b8e69388ce6153b4abab18c08ccd929e, type: 3}
+  skillColor: {r: 1, g: 1, b: 1, a: 1}
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/Nodes/Node_06d312744bf64da7915b83d93ce53b3f.asset
+  skillSpriteSizeRatio: {x: 1, y: 1}
+  nodeInfo: {fileID: 11400000, guid: f7f9c8c942f50cb4db4c856e596e941d, type: 2}
+========
+  skillSpriteSizeRatio: {x: 0.74, y: 0.74}
+  nodeInfo: {fileID: 11400000, guid: 2102a20be4ca60649aa880825c73a822, type: 2}
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/Nodes/Node_06d312744bf64da7915b83d93ce53b3f.asset
+  dnaCost: 1600
+  effects:
+  - effectType: 2
+    stat: 0
+    ability: 1
+    abilityProperty: 0
+    otherAbility: 0
+    otherUpgradeProperty: 0
+    operation: 1
+    value: 5
+    secondaryValue: 0
+  position: {x: -812.02466, y: -151}
+  size: {x: 100.00006, y: 100}

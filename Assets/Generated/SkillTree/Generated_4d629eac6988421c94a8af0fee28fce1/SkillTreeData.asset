@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SkillTreeData
   baseSize: {x: 4000, y: 4000}
   nodes:
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/SkillTreeData.asset
   - {fileID: 11400000, guid: c124861613f8e9b4fa894cc555ad85b3, type: 2}
   - {fileID: 11400000, guid: 9b6428ce05528b54f8c1ca5d57552204, type: 2}
   - {fileID: 11400000, guid: 58bfe020c0b6cf448aae861b8a383f89, type: 2}
@@ -100,6 +101,95 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d57337782cfb91f408a1ca93e2c11cbf, type: 2}
   - {fileID: 11400000, guid: 164a93e33ddcd1a4ab99a74fde09e889, type: 2}
   - {fileID: 11400000, guid: 9ba79d57f87de604e83ffd666fb41abc, type: 2}
+========
+  - {fileID: 11400000, guid: 3fc41b0a30643844a9c43ee4bd6c7511, type: 2}
+  - {fileID: 11400000, guid: 750997771c1ada044a55921c4c3fa71a, type: 2}
+  - {fileID: 11400000, guid: 297103cbd02aded40b2eb3513c489081, type: 2}
+  - {fileID: 11400000, guid: 2119173f049c0ce43adeeb7c07aeca49, type: 2}
+  - {fileID: 11400000, guid: 2d4effb319310cd4caf26c5ac07266a8, type: 2}
+  - {fileID: 11400000, guid: b72e9c246cd64ff4ea68f07b8c2edb6c, type: 2}
+  - {fileID: 11400000, guid: 6a399c0327ab4fb4696697f28b486316, type: 2}
+  - {fileID: 11400000, guid: 8c85bbf7e77d0cf40bbc499a8199ada8, type: 2}
+  - {fileID: 11400000, guid: d5eb4c18f3aeb7e4e96e1ea831e6cf3f, type: 2}
+  - {fileID: 11400000, guid: f76634f3944b61a4a84f6be313700439, type: 2}
+  - {fileID: 11400000, guid: 1342f775e7d80084b9a8ae0e6f641436, type: 2}
+  - {fileID: 11400000, guid: 7d55b205f835f29438b7d8724c6d76f7, type: 2}
+  - {fileID: 11400000, guid: b41c6836197e7c4409f93c4d4097b283, type: 2}
+  - {fileID: 11400000, guid: cb74d5a0f347f2f47a6a9aba55ec36ca, type: 2}
+  - {fileID: 11400000, guid: 1dfe1a9b5b3a1174996527f2e0f2edac, type: 2}
+  - {fileID: 11400000, guid: 30922cb93452b0b4b97cef46099066f5, type: 2}
+  - {fileID: 11400000, guid: 45fda7c4b55140b48affd1a53b52a957, type: 2}
+  - {fileID: 11400000, guid: bee3c475027268947aec3a17e2cfc132, type: 2}
+  - {fileID: 11400000, guid: 01c3d62c88ae0be4cbb97cc1c804a37a, type: 2}
+  - {fileID: 11400000, guid: 46d0e5df5f5f0bd468001a74ea33142f, type: 2}
+  - {fileID: 11400000, guid: 4c9aa5160e8214142a1516bbd8f88a5f, type: 2}
+  - {fileID: 11400000, guid: 9e9ac1351fe3c9847a6b57966b5b1e50, type: 2}
+  - {fileID: 11400000, guid: b8a35de8c0ab4a94e9f0b88a3ccb0b54, type: 2}
+  - {fileID: 11400000, guid: d25047da09932474aacf90e7270b5744, type: 2}
+  - {fileID: 11400000, guid: 24b641a2419b6b846832609267bec1f2, type: 2}
+  - {fileID: 11400000, guid: a47d45383fb2e834b82e59b24608c353, type: 2}
+  - {fileID: 11400000, guid: 5b278c041792a18428e8c9fb4eb65805, type: 2}
+  - {fileID: 11400000, guid: 4258231df6b95b545a3294a91f3cf6b5, type: 2}
+  - {fileID: 11400000, guid: d73d967dd43400e4a98f25d8f3627337, type: 2}
+  - {fileID: 11400000, guid: bfff81a31a9310346b09241b77f980de, type: 2}
+  - {fileID: 11400000, guid: 20954cb00ef7e85418c8d30db1b4e9c2, type: 2}
+  - {fileID: 11400000, guid: 85d29b600b6122740a03d581f629043c, type: 2}
+  - {fileID: 11400000, guid: 7b3ba7fb224608c4585c39feaec38029, type: 2}
+  - {fileID: 11400000, guid: f839bb56cd67d104ba40c5d6bee5aaeb, type: 2}
+  - {fileID: 11400000, guid: a9403e1b6095eea4da2997d481e7622b, type: 2}
+  - {fileID: 11400000, guid: 2f126da0fd1156b4e8423a67d51a5815, type: 2}
+  - {fileID: 11400000, guid: 178605b983297e44da29256332f364bb, type: 2}
+  - {fileID: 11400000, guid: bdd666358e1b3484984b75fc7edd71be, type: 2}
+  - {fileID: 11400000, guid: c2bb032d178d513409f9a5a6a40a5dc0, type: 2}
+  - {fileID: 11400000, guid: c62dc4bcc72e92b468f16f26dfc23072, type: 2}
+  - {fileID: 11400000, guid: 236349eeeda231c40a78c1d3855c3a94, type: 2}
+  - {fileID: 11400000, guid: 616c79b05633ab344b0da4f53be111d2, type: 2}
+  - {fileID: 11400000, guid: 5ec07b97e0269954a9957375d73a4165, type: 2}
+  - {fileID: 11400000, guid: 83508144f5bd4a44a982ef76ec841394, type: 2}
+  - {fileID: 11400000, guid: 8a4cfc3ffd632094099b8acef8dcb3ce, type: 2}
+  - {fileID: 11400000, guid: d2b4b0fbeb837654e87e49aa1fbfb881, type: 2}
+  - {fileID: 11400000, guid: cde6857773933aa4b896218822a6e2b7, type: 2}
+  - {fileID: 11400000, guid: 5cff0c8a89e6bcb478d01a36e734d7c4, type: 2}
+  - {fileID: 11400000, guid: 89b5a7991ac1f3b428f679bbfe0f266e, type: 2}
+  - {fileID: 11400000, guid: 9fd35d84d86daf04e88dda043df99d4f, type: 2}
+  - {fileID: 11400000, guid: 78fb4c6e89fa59e409b25c9ebfdb6a11, type: 2}
+  - {fileID: 11400000, guid: d5277cbfe05f33545ba1bc9eb5516442, type: 2}
+  - {fileID: 11400000, guid: 4e4821fb1a0ea174a9e5918ab5828000, type: 2}
+  - {fileID: 11400000, guid: 29a562294a877ce42b962250b8fdca09, type: 2}
+  - {fileID: 11400000, guid: f2302b4cc457a614d9db0256618ff9d4, type: 2}
+  - {fileID: 11400000, guid: 6250aab274c9c1849a73d7223c35a832, type: 2}
+  - {fileID: 11400000, guid: 8c9443bbd3f731043b33e5143b05b724, type: 2}
+  - {fileID: 11400000, guid: ad710282cff83434aa5b190434fc31d4, type: 2}
+  - {fileID: 11400000, guid: 0e983325e48d5e84da849d17762e2698, type: 2}
+  - {fileID: 11400000, guid: 28d9989bea055154c92a59db012698c9, type: 2}
+  - {fileID: 11400000, guid: 373ee0444334a4141ae48cb1ba2738e1, type: 2}
+  - {fileID: 11400000, guid: 6b19064d22e0ce0478dea24fd44bdaf6, type: 2}
+  - {fileID: 11400000, guid: af4041add097ac941bf668e69b793ca1, type: 2}
+  - {fileID: 11400000, guid: 9280b049cca2555409201901ea001b43, type: 2}
+  - {fileID: 11400000, guid: fe552c3513dcdfc44a7dfa45d503ee02, type: 2}
+  - {fileID: 11400000, guid: 6d8621f2272cfd5479baf70391e9f4bc, type: 2}
+  - {fileID: 11400000, guid: d4152a67e13b218469f6a5a08ce003f4, type: 2}
+  - {fileID: 11400000, guid: a2f144d4f4fd72749a71d0cd5f4940cf, type: 2}
+  - {fileID: 11400000, guid: f935f21e01f841c4e9df1f6015ebbb3a, type: 2}
+  - {fileID: 11400000, guid: 967dadafa4d8e524cabc5d8a401a2de5, type: 2}
+  - {fileID: 11400000, guid: d7b54b6f8490b2b408c2904bd2213f95, type: 2}
+  - {fileID: 11400000, guid: 0e00eb5e71b0f3b4d94cb0e54f3f3c72, type: 2}
+  - {fileID: 11400000, guid: 9ed41f64594c6f14687c23dec9101710, type: 2}
+  - {fileID: 11400000, guid: f2f0629b6fbe9b14f86027d215ed3409, type: 2}
+  - {fileID: 11400000, guid: c9399bedebda31d41ba6c2b2ead63570, type: 2}
+  - {fileID: 11400000, guid: 8a36dac19235078428e2f77c6658d122, type: 2}
+  - {fileID: 11400000, guid: 7944d19b37b94ad4d94c482cffdee3e3, type: 2}
+  - {fileID: 11400000, guid: 80d944148a4dced47bd8bc2ebabf6ad7, type: 2}
+  - {fileID: 11400000, guid: dacaf509d072cc142ab78de00ef8b3e4, type: 2}
+  - {fileID: 11400000, guid: 9f7fed568ffc5b8458d71efde0a0130d, type: 2}
+  - {fileID: 11400000, guid: 2658c021ac4b7b44ea425734b507b778, type: 2}
+  - {fileID: 11400000, guid: 99d3c6f266dd92e45bc97dde77b1d0f6, type: 2}
+  - {fileID: 11400000, guid: b436002f30c83c348a8b354d9ddaa943, type: 2}
+  - {fileID: 11400000, guid: c72565f9e38572b40ba5736f2046948f, type: 2}
+  - {fileID: 11400000, guid: 4018f25e29dcbde45ab6de043148f603, type: 2}
+  - {fileID: 11400000, guid: 7be92eae5a9c1c44c993ac866cb3667a, type: 2}
+  - {fileID: 11400000, guid: 16e2a0387d0e00d439b6cf9e74603639, type: 2}
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/SkillTreeData.asset
   connections:
   - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
     sprite: {fileID: 0}
@@ -840,9 +930,9 @@ MonoBehaviour:
     routingMode: 0
     pathPoints:
     - {x: 782.19324, y: -62.625122}
-    - {x: 825.3314, y: -62.625122}
-    - {x: 825.3314, y: -62.72516}
-    - {x: 868.4696, y: -62.72516}
+    - {x: 826.93134, y: -62.625122}
+    - {x: 826.93134, y: -62.72516}
+    - {x: 871.66943, y: -62.72516}
   - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
     sprite: {fileID: 0}
     repeatSprite: 0
@@ -936,7 +1026,9 @@ MonoBehaviour:
     routingMode: 0
     pathPoints:
     - {x: 812.4, y: -230}
-    - {x: 916.6, y: -230}
+    - {x: 864.49994, y: -230}
+    - {x: 864.49994, y: -231.60907}
+    - {x: 916.59985, y: -231.60907}
   - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
     sprite: {fileID: 0}
     repeatSprite: 0
@@ -946,8 +1038,8 @@ MonoBehaviour:
     endAnchor: 2
     routingMode: 0
     pathPoints:
-    - {x: 966.6, y: -280}
-    - {x: 966.6, y: -387.5}
+    - {x: 966.59985, y: -281.60907}
+    - {x: 966.59985, y: -387.5}
   - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
     sprite: {fileID: 0}
     repeatSprite: 0
@@ -1009,7 +1101,9 @@ MonoBehaviour:
     endAnchor: 3
     routingMode: 0
     pathPoints:
-    - {x: 1016.6, y: -230}
+    - {x: 1016.59985, y: -231.60907}
+    - {x: 1077.3711, y: -231.60907}
+    - {x: 1077.3711, y: -230}
     - {x: 1138.1423, y: -230}
   - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
     sprite: {fileID: 0}

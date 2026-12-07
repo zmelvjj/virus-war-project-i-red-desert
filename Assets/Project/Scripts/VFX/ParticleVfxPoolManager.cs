@@ -45,16 +45,31 @@ public sealed class ParticleVfxPoolManager : MonoBehaviour
         Transform followTarget = null,
         float duration = 0f)
     {
-        var pool = GetOrCreatePool(prefab);
-        var instance = pool.Count > 0
-            ? pool.Dequeue()
-            : CreateInstance(prefab);
-        instance.Play(
+        Rent(prefab).Play(
             position,
             rotation,
             scaleMultiplier,
             followTarget,
             duration);
+    }
+
+    internal PooledParticleVfx PlayPersistent(GameObject prefab, Transform followTarget)
+    {
+        var instance = Rent(prefab);
+        instance.Play(
+            followTarget.position,
+            prefab.transform.rotation,
+            1f,
+            followTarget,
+            0f,
+            holdUntilReleased: true);
+        return instance;
+    }
+
+    PooledParticleVfx Rent(GameObject prefab)
+    {
+        var pool = GetOrCreatePool(prefab);
+        return pool.Count > 0 ? pool.Dequeue() : CreateInstance(prefab);
     }
 
     internal void Return(PooledParticleVfx instance)

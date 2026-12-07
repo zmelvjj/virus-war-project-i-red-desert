@@ -12,6 +12,7 @@ public class MonsterEntity : MonoBehaviour
     public int CurrentHp { get; private set; }
     public MonsterMovementType MovementType { get; private set; }
     public bool IsDead => m_IsDead;
+    public bool IsShining { get; private set; }
     public Vector3 DamagePopupPosition => damagePopupPoint != null
         ? damagePopupPoint.position
         : transform.position + Vector3.up * fallbackDamagePopupHeight;
@@ -27,8 +28,12 @@ public class MonsterEntity : MonoBehaviour
     bool m_WaitingForSplitAnimation;
     bool m_PromotedSplitChild;
     float m_RewardMultiplier;
+    (float Flat, float Multiplier) m_ConditionalDNAReward;
+    GameObject m_ShiningVfx;
     float m_CriticalMarkUntil;
     float m_CriticalMarkBonus;
+    PooledParticleVfx m_CriticalMarkVfx;
+    Coroutine m_CriticalMarkVfxRoutine;
     float m_InfectionMarkUntil;
     float m_InfectionMarkBonus;
     readonly List<IMonsterDeathHandler> m_DeathHandlers = new();
@@ -36,8 +41,30 @@ public class MonsterEntity : MonoBehaviour
     readonly List<IMonsterDamageTakenHandler> m_DamageTakenHandlers = new();
 
     public bool HasInfectionMark => GameFlowManager.CombatTime < m_InfectionMarkUntil;
+    bool HasCriticalMark => GameFlowManager.CombatTime < m_CriticalMarkUntil;
     internal bool CanPromoteSplitChildren => !m_IsDead || m_WaitingForSplitAnimation;
     internal float RewardMultiplier => m_RewardMultiplier;
+
+    internal void ApplyShining(GameObject vfxPrefab)
+    {
+        if (IsShining)
+            return;
+
+        IsShining = true;
+        if (vfxPrefab != null)
+            m_ShiningVfx = Instantiate(vfxPrefab, transform, false);
+    }
+
+    void ClearShining()
+    {
+        IsShining = false;
+        if (m_ShiningVfx != null)
+        {
+            m_ShiningVfx.SetActive(false);
+            Destroy(m_ShiningVfx);
+            m_ShiningVfx = null;
+        }
+    }
 
     public void ApplyInfectionMark(float bonusRatio, float duration)
     {
@@ -52,10 +79,40 @@ public class MonsterEntity : MonoBehaviour
         m_InfectionMarkBonus = 0f;
     }
 
-    public void ApplyCriticalMark(float bonusRatio, float duration)
+    public void ApplyCriticalMark(float bonusRatio, float duration, GameObject vfxPrefab = null)
     {
         m_CriticalMarkBonus = bonusRatio;
         m_CriticalMarkUntil = GameFlowManager.CombatTime + duration;
+
+        if (HasCriticalMark && vfxPrefab != null && m_CriticalMarkVfx == null
+            && ParticleVfxPoolManager.HasInstance)
+        {
+            m_CriticalMarkVfx = ParticleVfxPoolManager.Instance.PlayPersistent(vfxPrefab, transform);
+            m_CriticalMarkVfxRoutine = StartCoroutine(WaitForCriticalMarkEnd());
+        }
+    }
+
+    IEnumerator WaitForCriticalMarkEnd()
+    {
+        while (HasCriticalMark)
+            yield return null;
+
+        m_CriticalMarkVfxRoutine = null;
+        ClearCriticalMarkVfx();
+    }
+
+    void ClearCriticalMarkVfx()
+    {
+        if (m_CriticalMarkVfxRoutine != null)
+        {
+            StopCoroutine(m_CriticalMarkVfxRoutine);
+            m_CriticalMarkVfxRoutine = null;
+        }
+
+        if (m_CriticalMarkVfx != null)
+            m_CriticalMarkVfx.Release();
+
+        m_CriticalMarkVfx = null;
     }
 
     void ClearDamageMarks()
@@ -63,6 +120,7 @@ public class MonsterEntity : MonoBehaviour
         ClearInfectionMark();
         m_CriticalMarkUntil = 0f;
         m_CriticalMarkBonus = 0f;
+        ClearCriticalMarkVfx();
     }
 
     public void Initialize(
@@ -79,6 +137,7 @@ public class MonsterEntity : MonoBehaviour
         m_WaitingForSplitAnimation = false;
         m_PromotedSplitChild = promotedSplitChild;
         ClearDamageMarks();
+        ClearShining();
         MovementType = movementType;
         m_RewardMultiplier = rewardMultiplier;
         CacheMaterials();
@@ -146,6 +205,7 @@ public class MonsterEntity : MonoBehaviour
             m_HitFlash = null;
         }
         ClearDamageMarks();
+        ClearShining();
     }
 
     public int TakeDamage(int damage)
@@ -167,7 +227,7 @@ public class MonsterEntity : MonoBehaviour
             return 0;
 
         var receivedBonus = (HasInfectionMark ? m_InfectionMarkBonus : 0f)
-            + (GameFlowManager.CombatTime < m_CriticalMarkUntil ? m_CriticalMarkBonus : 0f);
+            + (HasCriticalMark ? m_CriticalMarkBonus : 0f);
         if (receivedBonus > 0f)
             damage = Mathf.RoundToInt(damage * (1f + receivedBonus));
 
@@ -212,9 +272,16 @@ public class MonsterEntity : MonoBehaviour
         var wasKilled = cause == MonsterDeathCause.Damage;
         if (wasKilled)
         {
+            m_ConditionalDNAReward = SkillEffectSystem.HasInstance
+                ? SkillEffectSystem.Instance.CaptureConditionalDNAReward()
+                : (0f, 1f);
+            if (IsShining && AbilityManager.HasInstance)
+                m_ConditionalDNAReward.Multiplier *= AbilityManager.Instance.ResolveShiningKill(this);
+
             if (MonsterManager.HasInstance)
                 MonsterManager.Instance.NotifyMonsterKilled(this);
         }
+        ClearShining();
 
         foreach (var handler in m_DeathHandlers)
             handler.OnMonsterDied(cause);
@@ -238,7 +305,8 @@ public class MonsterEntity : MonoBehaviour
                 Definition.MinimumRewardDNA,
                 Definition.MaximumRewardDNA + 1);
             rewardDNA = Mathf.FloorToInt(rewardDNA * m_RewardMultiplier);
-            DNADropSystem.Instance.Drop(rewardDNA, transform.position);
+            DNADropSystem.Instance.Drop(
+                rewardDNA, transform.position, m_ConditionalDNAReward.Flat, m_ConditionalDNAReward.Multiplier);
         }
 
         if (MonsterManager.HasInstance)
@@ -292,7 +360,11 @@ public class MonsterEntity : MonoBehaviour
         }
     }
 
-    void OnDisable() => ClearDamageMarks();
+    void OnDisable()
+    {
+        ClearDamageMarks();
+        ClearShining();
+    }
 
     void OnDestroy()
     {

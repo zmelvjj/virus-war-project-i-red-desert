@@ -107,6 +107,18 @@ public static class SkillTreeDraftStore
         {
             node.nodeInfo ??= new SkillNodeInfoDraftData();
             node.effects ??= new List<SkillEffectDraftData>();
+            foreach (var effect in node.effects)
+            {
+                if (effect.effectType == SkillEffectType.OtherAbilityUnlock
+                    && effect.otherAbility == OtherAbilityType.IgniteStacking)
+                {
+                    effect.effectType = SkillEffectType.AbilityModifier;
+                    effect.ability = AbilityType.Ignite;
+                    effect.abilityProperty = AbilityProperty.IgniteExtraStacks;
+                    effect.otherAbility = default;
+                    effect.operation = SkillModifierOperation.Flat;
+                }
+            }
         }
         foreach (var connection in draft.connections)
             connection.pathPoints ??= new List<Vector2>();

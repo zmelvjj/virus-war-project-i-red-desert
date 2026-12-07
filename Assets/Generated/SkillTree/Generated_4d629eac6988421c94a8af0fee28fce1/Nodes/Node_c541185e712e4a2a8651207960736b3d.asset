@@ -17,8 +17,13 @@ MonoBehaviour:
   nodeColor: {r: 1, g: 1, b: 1, a: 1}
   skillSprite: {fileID: 21300000, guid: adb9a4440c2f6154b9f752bd1ad64a5c, type: 3}
   skillColor: {r: 1, g: 1, b: 1, a: 1}
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/Nodes/Node_c541185e712e4a2a8651207960736b3d.asset
   skillSpriteSizeRatio: {x: 1, y: 1}
   nodeInfo: {fileID: 11400000, guid: f63c49c155debe544b074cd1abff9bd9, type: 2}
+========
+  skillSpriteSizeRatio: {x: 0.74, y: 0.74}
+  nodeInfo: {fileID: 11400000, guid: b917b835c011f3b429ec2cd5f97a2701, type: 2}
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/Nodes/Node_c541185e712e4a2a8651207960736b3d.asset
   dnaCost: 380
   effects:
   - effectType: 0

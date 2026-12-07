@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03be6d237e506414ab78d28a616d2552, type: 3}
+  m_Name: Node_c11cac7a337f4126a0d416f47434de55
+  m_EditorClassIdentifier: Assembly-CSharp::SkillNodeData
+  guid: c11cac7a337f4126a0d416f47434de55
+  nodeSprite: {fileID: 0}
+  nodeColor: {r: 1, g: 1, b: 1, a: 1}
+  skillSprite: {fileID: 21300000, guid: adb9a4440c2f6154b9f752bd1ad64a5c, type: 3}
+  skillColor: {r: 1, g: 1, b: 1, a: 1}
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/Nodes/Node_c11cac7a337f4126a0d416f47434de55.asset
+  skillSpriteSizeRatio: {x: 1, y: 1}
+  nodeInfo: {fileID: 11400000, guid: 19820b6d2094d9a49bb85d947ba475cf, type: 2}
+========
+  skillSpriteSizeRatio: {x: 0.74, y: 0.74}
+  nodeInfo: {fileID: 11400000, guid: 61af37349510b704caf2006d7be3881b, type: 2}
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/Nodes/Node_c11cac7a337f4126a0d416f47434de55.asset
+  dnaCost: 380
+  effects:
+  - effectType: 3
+    stat: 2
+    ability: 0
+    abilityProperty: 0
+    otherAbility: 0
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/Nodes/Node_c11cac7a337f4126a0d416f47434de55.asset
+    otherUpgradeProperty: 0
+    operation: 0
+    value: 30
+    secondaryValue: 0
+  position: {x: 105.77988, y: 495.06952}
+========
+    otherUpgradeProperty: 5
+    operation: 1
+    value: 10
+    secondaryValue: 0
+  - effectType: 4
+    stat: 0
+    ability: 1
+    abilityProperty: 0
+    otherAbility: 0
+    otherUpgradeProperty: 0
+    operation: 0
+    value: 0
+    secondaryValue: 0
+  position: {x: 105.77988, y: 492.6667}
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/Nodes/Node_c11cac7a337f4126a0d416f47434de55.asset
+  size: {x: 99.999985, y: 99.99994}

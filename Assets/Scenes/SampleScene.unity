@@ -483,6 +483,7 @@ MonoBehaviour:
   criticalDefinition: {fileID: 11400000, guid: 2f4f95154b35b5c4a8081f5f045b4b1a, type: 2}
   shockwaveDefinition: {fileID: 11400000, guid: 531316d337b4b8f4abc50d194252c85b, type: 2}
   comboDefinition: {fileID: 11400000, guid: 5af8747c9a3e9b349a8280ffc934ab08, type: 2}
+  shiningVaccineVfxPrefab: {fileID: 0}
 --- !u!4 &22231465
 Transform:
   m_ObjectHideFlags: 0
@@ -12970,7 +12971,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ScrollRect
   m_Content: {fileID: 297260536}
-  m_Horizontal: 1
+  m_Horizontal: 0
   m_Vertical: 1
   m_MovementType: 1
   m_Elasticity: 0.1
@@ -20121,7 +20122,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &890982232
 RectTransform:
   m_ObjectHideFlags: 0

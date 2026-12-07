@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/NodeInfos/NodeInfo_8addae7da02c4d1f90fb5de648b81ba6.asset.meta
 guid: 38359bb5af42fe647a31b784fcef0082
+========
+guid: 1dae014ca6291674d9da5c4d5eb84cbe
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/NodeInfos/NodeInfo_8addae7da02c4d1f90fb5de648b81ba6.asset.meta
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 11400000

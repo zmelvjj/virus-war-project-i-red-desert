@@ -33,7 +33,28 @@ public static class GameSceneManager
         if (SaveManager.HasInstance)
             SaveManager.Instance.Save();
 
+#if UNITY_EDITOR
+        ClearOutgoingSceneSelection();
+#endif
         s_SceneLoad = SceneManager.LoadSceneAsync(scene, LoadSceneMode.Single);
         s_SceneLoad.completed += _ => Time.timeScale = 1f;
     }
+
+#if UNITY_EDITOR
+    static void ClearOutgoingSceneSelection()
+    {
+        // Release Inspector previews before the scene unload destroys their targets.
+        var outgoingScene = SceneManager.GetActiveScene();
+        var selection = UnityEditor.Selection.objects;
+        var remaining = System.Array.FindAll(selection, item => item switch
+        {
+            GameObject gameObject => gameObject.scene != outgoingScene,
+            Component component => component.gameObject.scene != outgoingScene,
+            _ => true
+        });
+
+        if (remaining.Length != selection.Length)
+            UnityEditor.Selection.objects = remaining;
+    }
+#endif
 }

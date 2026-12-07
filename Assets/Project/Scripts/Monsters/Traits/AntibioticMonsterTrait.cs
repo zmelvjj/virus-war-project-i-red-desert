@@ -4,7 +4,7 @@ using UnityEngine;
 
 public sealed class AntibioticMonsterTrait : MonoBehaviour, IMonsterTrait
 {
-    const float k_ExplosionDelay = 3f;
+    const float k_ExplosionDelay = 2f;
     const float k_MaxStaminaPenalty = 5f;
 
     MonsterEntity m_Entity;

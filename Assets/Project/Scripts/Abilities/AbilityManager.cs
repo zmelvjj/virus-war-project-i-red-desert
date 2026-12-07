@@ -8,12 +8,14 @@ public sealed class AbilityManager : MonoBehaviour
     [SerializeField] CriticalAbilityDefinition criticalDefinition;
     [SerializeField] ShockwaveAbilityDefinition shockwaveDefinition;
     [SerializeField] ComboAbilityDefinition comboDefinition;
+    [SerializeField] GameObject shiningVaccineVfxPrefab;
 
     LightningAbility m_Lightning;
     IgniteAbility m_Ignite;
     CriticalAbility m_Critical;
     ShockwaveAbility m_Shockwave;
     ComboAbility m_Combo;
+    ShiningVaccineAbility m_ShiningVaccine;
 
     public static AbilityManager Instance { get; private set; }
     public static bool HasInstance => Instance != null;
@@ -31,6 +33,7 @@ public sealed class AbilityManager : MonoBehaviour
         shockwaveDefinition,
         PlayerStats.Instance);
     public ComboAbility Combo => m_Combo ??= new ComboAbility(comboDefinition);
+    ShiningVaccineAbility ShiningVaccine => m_ShiningVaccine ??= new ShiningVaccineAbility(shiningVaccineVfxPrefab);
 
     void Awake()
     {
@@ -66,6 +69,7 @@ public sealed class AbilityManager : MonoBehaviour
         m_Critical = null;
         m_Shockwave = null;
         m_Combo = null;
+        m_ShiningVaccine = null;
     }
 
     public void Unlock(AbilityType ability)
@@ -86,6 +90,9 @@ public sealed class AbilityManager : MonoBehaviour
                 break;
             case AbilityType.Combo:
                 Combo.Unlock();
+                break;
+            case AbilityType.ShiningVaccine:
+                _ = ShiningVaccine;
                 break;
         }
     }
@@ -111,8 +118,14 @@ public sealed class AbilityManager : MonoBehaviour
             case AbilityType.Combo:
                 Combo.AddModifier(modifier);
                 break;
+            case AbilityType.ShiningVaccine:
+                ShiningVaccine.AddModifier(modifier);
+                break;
         }
     }
+
+    internal void TryShineOnSpawn(MonsterEntity monster) => m_ShiningVaccine?.TryShineOnSpawn(monster);
+    internal float ResolveShiningKill(MonsterEntity monster) => ShiningVaccine.ResolveKill(monster);
 
     public float ResolveBasicAttackBaseDamage(
         float baseDamage,

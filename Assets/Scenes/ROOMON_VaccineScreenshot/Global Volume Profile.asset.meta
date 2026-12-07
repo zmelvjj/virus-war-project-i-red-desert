@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scenes/ROOMON_VaccineScreenshot/Global Volume Profile.asset.meta
 guid: b2d2bb1b5a62b484481bbdc2f7b20d9e
+========
+guid: bee3c475027268947aec3a17e2cfc132
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/Nodes/Node_893ba43498184b6ba039f7ad4bada2bf.asset.meta
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 11400000

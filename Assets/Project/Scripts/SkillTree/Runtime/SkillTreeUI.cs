@@ -20,6 +20,7 @@ public sealed class SkillTreeUI : MonoBehaviour,
 
     RectTransform m_RectTransform;
     RectTransform m_Viewport;
+    Material m_GrayscaleMaterial;
     Vector2 m_LastPointerPosition;
     bool m_IsDragging;
     bool m_Initialized;
@@ -31,6 +32,7 @@ public sealed class SkillTreeUI : MonoBehaviour,
     {
         m_RectTransform = (RectTransform)transform;
         m_Viewport = m_RectTransform.parent as RectTransform;
+        m_GrayscaleMaterial = Resources.Load<Material>("SkillTree/Grayscale");
     }
 
     void Start()
@@ -164,22 +166,34 @@ public sealed class SkillTreeUI : MonoBehaviour,
     void RefreshStates()
     {
         if (m_HasStarted && m_Initialized)
-            ApplyStates(SkillTreeManager.Instance.NodeStates);
+            SkillTreeManager.Instance.RefreshPresentation();
     }
 
-    public void ApplyStates(IReadOnlyDictionary<string, SkillNodeState> states)
+    internal void ApplyStates(SkillTreeManager manager)
     {
         if (!m_HasStarted || !isActiveAndEnabled)
             return;
 
         foreach (var pair in m_NodeUis)
-            pair.Value.ApplyState(states[pair.Key]);
+            pair.Value.ApplyState(manager.GetState(pair.Key), manager.IsVisible(pair.Key), m_GrayscaleMaterial);
 
         foreach (var connectionUi in m_ConnectionUis)
         {
-            var parentState = states[connectionUi.ParentNodeGuid];
-            connectionUi.SetVisible(parentState == SkillNodeState.Unlocked);
+            var visible = manager.IsVisible(connectionUi.ParentNodeGuid)
+                && manager.IsVisible(connectionUi.ChildNodeGuid);
+            var material = manager.GetState(connectionUi.ParentNodeGuid) == SkillNodeState.Unlocked
+                ? null : m_GrayscaleMaterial;
+            connectionUi.ApplyPresentation(visible, material);
         }
+    }
+
+    internal void ApplyPurchaseAvailability(SkillTreeManager manager)
+    {
+        if (!m_HasStarted || !isActiveAndEnabled)
+            return;
+
+        foreach (var pair in m_NodeUis)
+            pair.Value.SetPurchasable(manager.CanPurchase(pair.Key));
     }
 
     bool CacheNodeData(SkillTreeData treeData)

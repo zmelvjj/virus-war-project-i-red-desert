@@ -12,8 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46c4df587318ce240b67a6ddf53750b5, type: 3}
   m_Name: NodeInfo_e1c41daee1de40218acdb10f24d297f4
   m_EditorClassIdentifier: Assembly-CSharp::NodeInfo
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/NodeInfos/NodeInfo_e1c41daee1de40218acdb10f24d297f4.asset
   mainText: "\uACF5\uACA9\uB825 +20%"
   font: {fileID: 11400000, guid: 100eadabe4a777f42b43c01cfef7c3ed, type: 2}
   description: "\uACF5\uACA9\uB825\uC774 20% \uC99D\uAC00\uD55C\uB2E4."
+========
+  mainText: "\uACF5\uACA9\uB825 +10%"
+  font: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
+  description: "\uACF5\uACA9\uB825\uC774 10% \uC99D\uAC00\uD55C\uB2E4."
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/NodeInfos/NodeInfo_e1c41daee1de40218acdb10f24d297f4.asset
   statName: "\uACF5\uACA9\uB825"
   valueText: +20%

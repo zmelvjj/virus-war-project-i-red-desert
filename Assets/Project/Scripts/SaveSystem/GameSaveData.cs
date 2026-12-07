@@ -4,7 +4,8 @@ using System.Collections.Generic;
 [Serializable]
 public sealed class GameSaveData
 {
-    public int version = 1;
+    public int version = 2;
+    public bool hasStartedGame;
     public int currentDNA;
     public PlayerSaveData player = new();
     public SkillTreeSaveData skillTree = new();

@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/AddressableAssetsData/ProfileDataSourceSettings.asset.meta
 guid: 83bc1279a9b8ab747be0ed1df6705e3e
+========
+guid: b746ffb13ee9b8e40918d7488d695a93
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/NodeInfos/NodeInfo_893ba43498184b6ba039f7ad4bada2bf.asset.meta
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 11400000

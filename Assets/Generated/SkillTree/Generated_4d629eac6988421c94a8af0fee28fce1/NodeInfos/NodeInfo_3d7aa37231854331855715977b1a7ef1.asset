@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NodeInfo_3d7aa37231854331855715977b1a7ef1
   m_EditorClassIdentifier: Assembly-CSharp::NodeInfo
   mainText: "\uCD5C\uB300 \uC2A4\uD0DC\uBBF8\uB098 +10"
-  font: {fileID: 11400000, guid: 100eadabe4a777f42b43c01cfef7c3ed, type: 2}
+  font: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
   description: "\uCD5C\uB300 \uC2A4\uD0DC\uBBF8\uB098\uAC00 10 \uC99D\uAC00\uD55C\uB2E4."
   statName: "\uCD5C\uB300 \uC2A4\uD0DC\uBBF8\uB098"
   valueText: +10

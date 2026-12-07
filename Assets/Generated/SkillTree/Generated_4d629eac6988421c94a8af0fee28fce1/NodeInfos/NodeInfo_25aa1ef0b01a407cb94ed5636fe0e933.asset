@@ -13,8 +13,13 @@ MonoBehaviour:
   m_Name: NodeInfo_25aa1ef0b01a407cb94ed5636fe0e933
   m_EditorClassIdentifier: Assembly-CSharp::NodeInfo
   mainText: "\uCDA9\uACA9\uD30C"
+<<<<<<<< HEAD:Assets/Generated/SkillTree/Generated_4d629eac6988421c94a8af0fee28fce1/NodeInfos/NodeInfo_25aa1ef0b01a407cb94ed5636fe0e933.asset
   font: {fileID: 11400000, guid: 100eadabe4a777f42b43c01cfef7c3ed, type: 2}
   description: "\uD0C0\uACA9 \uC2DC 10% \uD655\uB960\uB85C \uCDA9\uACA9\uD30C\uB97C
+========
+  font: {fileID: 11400000, guid: a25016d683d640c46a771c5ef23dbef3, type: 2}
+  description: "\uD0C0\uACA9 \uC2DC 5% \uD655\uB960\uB85C \uCDA9\uACA9\uD30C\uB97C
+>>>>>>>> main:Assets/Project/Data/Generated/SkillTree/Generated_f6e10a9d197344d6be7cfa256f72e28c/NodeInfos/NodeInfo_25aa1ef0b01a407cb94ed5636fe0e933.asset
     \uB0B4\uBCF4\uB0B4 \uBAA8\uB4E0 \uBC31\uC2E0\uC5D0 \uAE30\uBCF8 \uD53C\uD574\uB7C9\uC758
     25%\uB97C \uC785\uD78C\uB2E4."
   statName: "\uCDA9\uACA9\uD30C"

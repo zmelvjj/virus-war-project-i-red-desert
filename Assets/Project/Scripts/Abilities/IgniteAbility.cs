@@ -75,6 +75,15 @@ public sealed class IgniteAbility
 
     public void AddModifier(AbilityModifier modifier)
     {
+        if (modifier.Property == AbilityProperty.IgniteExtraStacks)
+        {
+            modifier = new AbilityModifier(
+                modifier.SourceNodeGuid,
+                modifier.Property,
+                SkillModifierOperation.Flat,
+                Mathf.Max(0, Mathf.RoundToInt(modifier.Value)));
+        }
+
         m_Modifiers.Add(modifier);
     }
 
@@ -143,9 +152,15 @@ public sealed class IgniteAbility
         if (target == null || target.CurrentHp <= 0 || duration <= 0f)
             return;
 
+        var maxStacks = canSpread
+            ? 1 + (int)m_Modifiers.Sum(AbilityProperty.IgniteExtraStacks, SkillModifierOperation.Flat)
+            : 1;
+        var stackCount = 0;
         foreach (var activeIgnite in m_ActiveIgnites)
         {
-            if (activeIgnite.Target == target)
+            if (activeIgnite.Target == target
+                && activeIgnite.RemainingDuration > 0f
+                && ++stackCount >= maxStacks)
             {
                 if (canSpread)
                     TrySpread(target);

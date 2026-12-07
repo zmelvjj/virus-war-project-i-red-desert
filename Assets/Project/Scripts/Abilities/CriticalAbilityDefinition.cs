@@ -12,6 +12,7 @@ public sealed class CriticalAbilityDefinition : ScriptableObject
     [SerializeField, Range(0f, 1f)] float baseMark;
     [SerializeField, Min(0f)] float markDamageBonusRatio = 0.15f;
     [SerializeField, Min(0.1f)] float markDuration = 6f;
+    [SerializeField] GameObject markVfxPrefab;
 
     public float BaseChance => baseChance;
     public float BaseDamageMultiplier => baseDamageMultiplier;
@@ -20,4 +21,5 @@ public sealed class CriticalAbilityDefinition : ScriptableObject
     public float BaseMark => baseMark;
     public float MarkDamageBonusRatio => markDamageBonusRatio;
     public float MarkDuration => markDuration;
+    public GameObject MarkVfxPrefab => markVfxPrefab;
 }

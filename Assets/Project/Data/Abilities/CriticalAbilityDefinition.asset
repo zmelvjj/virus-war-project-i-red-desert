@@ -17,3 +17,6 @@ MonoBehaviour:
   baseBonusAttack: 0
   baseBonusAttackDuration: 0
   baseMark: 0
+  markDamageBonusRatio: 0.15
+  markDuration: 6
+  markVfxPrefab: {fileID: 6366143024752599269, guid: 15fef2c13418598439a72441d187ced8, type: 3}
