@@ -85,7 +85,10 @@ public sealed class CriticalAbility
         if (!HasMark || target.IsDead)
             return;
 
-        target.ApplyCriticalMark(m_Definition.MarkDamageBonusRatio, m_Definition.MarkDuration);
+        target.ApplyCriticalMark(
+            m_Definition.MarkDamageBonusRatio,
+            m_Definition.MarkDuration,
+            m_Definition.MarkVfxPrefab);
         MarkTriggered?.Invoke(target);
     }
 

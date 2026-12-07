@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 [DisallowMultipleComponent]
 public sealed class SaveManager : MonoBehaviour
 {
-    const int k_CurrentVersion = 1;
+    const int k_CurrentVersion = 2;
     const string k_SaveFileName = "game_save.json";
 
     GameSaveData m_CurrentData;
@@ -25,6 +25,7 @@ public sealed class SaveManager : MonoBehaviour
     public static SaveManager Instance { get; private set; }
     public static bool HasInstance => Instance != null;
     public bool IsLoaded => m_HasLoaded;
+    public bool HasSavedGame => m_HasLoaded && m_CurrentData.hasStartedGame;
     public StageProgressSaveData StageProgress => m_CurrentData.stageProgress;
     public SpecialStageProgressSaveData SpecialStageProgress =>
         m_CurrentData.specialStageProgress;
@@ -112,6 +113,20 @@ public sealed class SaveManager : MonoBehaviour
             WriteData(m_CurrentData);
     }
 
+    public bool TryResetProgress()
+    {
+        if (!m_HasLoaded || m_IsApplyingData)
+            return false;
+
+        var data = CreateDefaultSave();
+        data.settings = m_CurrentData.settings;
+        if (!WriteData(data))
+            return false;
+
+        m_CurrentData = data;
+        return true;
+    }
+
     static GameSaveData CreateDefaultSave()
     {
         return new GameSaveData
@@ -132,6 +147,7 @@ public sealed class SaveManager : MonoBehaviour
     GameSaveData CollectRuntimeData()
     {
         var data = CreateDefaultSave();
+        data.hasStartedGame = m_CurrentData.hasStartedGame || GameFlowManager.IsMainGameState;
         data.currentDNA = DNAWallet.HasInstance
             ? DNAWallet.Instance.CurrentDNA
             : m_CurrentData.currentDNA;
@@ -450,7 +466,6 @@ public sealed class SaveManager : MonoBehaviour
 
     static void Normalize(GameSaveData data)
     {
-        data.version = data.version <= 0 ? k_CurrentVersion : data.version;
         data.player ??= new PlayerSaveData();
         data.player.persistentModifiers ??= new List<PersistentStatModifierSaveData>();
         data.skillTree ??= new SkillTreeSaveData();
@@ -460,5 +475,18 @@ public sealed class SaveManager : MonoBehaviour
         data.specialStageProgress.resolvedSpecialStageIds ??= new List<string>();
         data.augments ??= new AugmentSaveData();
         data.augments.MigrateLegacyAugments();
+
+        if (data.version < k_CurrentVersion)
+        {
+            data.hasStartedGame = data.currentDNA > 0
+                || data.player.persistentModifiers.Count > 0
+                || data.skillTree.unlockedNodeGuids.Count > 0
+                || data.stageProgress.stageIndex > 0
+                || data.stageProgress.killCount > 0
+                || data.specialStageProgress.resolvedSpecialStageIds.Count > 0
+                || !string.IsNullOrEmpty(data.specialStageProgress.pendingSpecialStageId)
+                || data.augments.levels.Count > 0;
+            data.version = k_CurrentVersion;
+        }
     }
 }

@@ -32,6 +32,8 @@ public class MonsterEntity : MonoBehaviour
     GameObject m_ShiningVfx;
     float m_CriticalMarkUntil;
     float m_CriticalMarkBonus;
+    PooledParticleVfx m_CriticalMarkVfx;
+    Coroutine m_CriticalMarkVfxRoutine;
     float m_InfectionMarkUntil;
     float m_InfectionMarkBonus;
     readonly List<IMonsterDeathHandler> m_DeathHandlers = new();
@@ -39,6 +41,7 @@ public class MonsterEntity : MonoBehaviour
     readonly List<IMonsterDamageTakenHandler> m_DamageTakenHandlers = new();
 
     public bool HasInfectionMark => GameFlowManager.CombatTime < m_InfectionMarkUntil;
+    bool HasCriticalMark => GameFlowManager.CombatTime < m_CriticalMarkUntil;
     internal bool CanPromoteSplitChildren => !m_IsDead || m_WaitingForSplitAnimation;
     internal float RewardMultiplier => m_RewardMultiplier;
 
@@ -76,10 +79,40 @@ public class MonsterEntity : MonoBehaviour
         m_InfectionMarkBonus = 0f;
     }
 
-    public void ApplyCriticalMark(float bonusRatio, float duration)
+    public void ApplyCriticalMark(float bonusRatio, float duration, GameObject vfxPrefab = null)
     {
         m_CriticalMarkBonus = bonusRatio;
         m_CriticalMarkUntil = GameFlowManager.CombatTime + duration;
+
+        if (HasCriticalMark && vfxPrefab != null && m_CriticalMarkVfx == null
+            && ParticleVfxPoolManager.HasInstance)
+        {
+            m_CriticalMarkVfx = ParticleVfxPoolManager.Instance.PlayPersistent(vfxPrefab, transform);
+            m_CriticalMarkVfxRoutine = StartCoroutine(WaitForCriticalMarkEnd());
+        }
+    }
+
+    IEnumerator WaitForCriticalMarkEnd()
+    {
+        while (HasCriticalMark)
+            yield return null;
+
+        m_CriticalMarkVfxRoutine = null;
+        ClearCriticalMarkVfx();
+    }
+
+    void ClearCriticalMarkVfx()
+    {
+        if (m_CriticalMarkVfxRoutine != null)
+        {
+            StopCoroutine(m_CriticalMarkVfxRoutine);
+            m_CriticalMarkVfxRoutine = null;
+        }
+
+        if (m_CriticalMarkVfx != null)
+            m_CriticalMarkVfx.Release();
+
+        m_CriticalMarkVfx = null;
     }
 
     void ClearDamageMarks()
@@ -87,6 +120,7 @@ public class MonsterEntity : MonoBehaviour
         ClearInfectionMark();
         m_CriticalMarkUntil = 0f;
         m_CriticalMarkBonus = 0f;
+        ClearCriticalMarkVfx();
     }
 
     public void Initialize(
@@ -193,7 +227,7 @@ public class MonsterEntity : MonoBehaviour
             return 0;
 
         var receivedBonus = (HasInfectionMark ? m_InfectionMarkBonus : 0f)
-            + (GameFlowManager.CombatTime < m_CriticalMarkUntil ? m_CriticalMarkBonus : 0f);
+            + (HasCriticalMark ? m_CriticalMarkBonus : 0f);
         if (receivedBonus > 0f)
             damage = Mathf.RoundToInt(damage * (1f + receivedBonus));
 

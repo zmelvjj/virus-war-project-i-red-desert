@@ -27,7 +27,8 @@ public sealed class PooledParticleVfx : MonoBehaviour
         Quaternion rotation,
         float scaleMultiplier,
         Transform followTarget,
-        float duration)
+        float duration,
+        bool holdUntilReleased = false)
     {
         StopReturnRoutine();
         transform.SetPositionAndRotation(position, rotation);
@@ -46,9 +47,18 @@ public sealed class PooledParticleVfx : MonoBehaviour
         }
 
         m_IsPlaying = true;
+        if (holdUntilReleased)
+            return;
+
         m_ReturnRoutine = duration > 0f
             ? StartCoroutine(ReturnAfterDuration(duration))
             : StartCoroutine(ReturnWhenAllParticlesStopped());
+    }
+
+    internal void Release()
+    {
+        if (m_IsPlaying && m_Owner != null)
+            m_Owner.Return(this);
     }
 
     public void PrepareForPool()

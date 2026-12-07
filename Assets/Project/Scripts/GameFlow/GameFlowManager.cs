@@ -57,6 +57,9 @@ public sealed class GameFlowManager : MonoBehaviour
         ChangeState(GameFlowState.MainGame);
         if (RunManager.HasInstance)
             RunManager.Instance.BeginPreparedRun();
+
+        if (SaveManager.HasInstance && !SaveManager.Instance.HasSavedGame)
+            SaveManager.Instance.Save();
     }
 
     void OnDisable()

@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 
 [DisallowMultipleComponent]
@@ -6,6 +7,8 @@ using UnityEngine;
 public sealed class AugmentCardUI : MonoBehaviour
 {
     [SerializeField] UnityEngine.UI.Image artwork;
+    [SerializeField] TMP_Text nameText;
+    [SerializeField] TMP_Text descriptionText;
 
     UnityEngine.UI.Button m_Button;
 
@@ -14,6 +17,9 @@ public sealed class AugmentCardUI : MonoBehaviour
         var sprite = definition.GetCardImage(offeredLevel);
         if (sprite != null && artwork != null)
             artwork.sprite = sprite;
+
+        nameText.text = definition.AugmentName;
+        descriptionText.text = definition.GetDescription(offeredLevel);
 
         m_Button = GetComponent<UnityEngine.UI.Button>();
         m_Button.onClick.AddListener(() => onSelected(definition));

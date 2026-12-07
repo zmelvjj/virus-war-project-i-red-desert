@@ -13,7 +13,23 @@ MonoBehaviour:
   m_Name: MouthPattern
   m_EditorClassIdentifier: Assembly-CSharp::AugmentDefinition
   augmentType: 1
+  augmentName: "\uD328\uD134\uBE0C\uB808\uC774\uD06C"
   cardUIPrefab: {fileID: 8723962344579479661, guid: ca3fbee060336744097a6cefa6f4703d, type: 3}
-  level1CardImage: {fileID: 21300000, guid: 08df340ef6878a445bcebcf49551b0f5, type: 3}
-  level2CardImage: {fileID: 21300000, guid: df385c1f38ef5c040af9ed8e613c18ff, type: 3}
-  level3CardImage: {fileID: 21300000, guid: ecf9e61b9f534534ebe8c77ead7af71a, type: 3}
+  level1CardImage: {fileID: 21300000, guid: 5ea88e97cfe726644875d2d42c443dd8, type: 3}
+  level2CardImage: {fileID: 21300000, guid: 100b135e47910fc4d9cb533b49a8538d, type: 3}
+  level3CardImage: {fileID: 21300000, guid: 488ea7e2f1239fe4c8fcacc73fe481cf, type: 3}
+  level1Description: "9\uCD08\uB9C8\uB2E4 \uC785 \uBC8C\uB9BC 3\uB2E8\uACC4 \xB7
+    \uC5F0\uC18D \uC911\uBCF5 \uC5C6\uC74C\n\uC18C .15~.35 / \uC911 .45~.65 / \uB300
+    .75~1\n\uACBD\uACC4 \uC644\uCDA9 0.10 \xB7 \uB2E8\uACC4\uB2F9 0.15\uCD08 \uC720\uC9C0\n3.6\uCD08
+    \uB0B4 \uC131\uACF5 \u2192 8\uCD08\uAC04 \uACF5\uACA9\uB825 +70%\n\uCD08\uB85D
+    \uC2A4\uD0AC\uD2B8\uB9AC \uACF5\uACA9\uB825 %\uC5D0 \uD569\uC0B0"
+  level2Description: "9\uCD08\uB9C8\uB2E4 \uC785 \uBC8C\uB9BC 4\uB2E8\uACC4 \xB7
+    \uC5F0\uC18D \uC911\uBCF5 \uC5C6\uC74C\n\uC18C .15~.35 / \uC911 .45~.65 / \uB300
+    .75~1\n\uACBD\uACC4 \uC644\uCDA9 0.10 \xB7 \uB2E8\uACC4\uB2F9 0.15\uCD08 \uC720\uC9C0\n4.8\uCD08
+    \uB0B4 \uC131\uACF5 \u2192 8\uCD08\uAC04 \uACF5\uACA9\uB825 +110%\n\uCD08\uB85D
+    \uC2A4\uD0AC\uD2B8\uB9AC \uACF5\uACA9\uB825 %\uC5D0 \uD569\uC0B0"
+  level3Description: "9\uCD08\uB9C8\uB2E4 \uC785 \uBC8C\uB9BC 5\uB2E8\uACC4 \xB7
+    \uC5F0\uC18D \uC911\uBCF5 \uC5C6\uC74C\n\uC18C .15~.35 / \uC911 .45~.65 / \uB300
+    .75~1\n\uACBD\uACC4 \uC644\uCDA9 0.10 \xB7 \uB2E8\uACC4\uB2F9 0.15\uCD08 \uC720\uC9C0\n6.0\uCD08
+    \uB0B4 \uC131\uACF5 \u2192 8\uCD08\uAC04 \uACF5\uACA9\uB825 +160%\n\uCD08\uB85D
+    \uC2A4\uD0AC\uD2B8\uB9AC \uACF5\uACA9\uB825 %\uC5D0 \uD569\uC0B0"
