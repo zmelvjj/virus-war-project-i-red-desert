@@ -1,11 +1,11 @@
 {
     "version": 8,
     "baseSize": {
-        "x": 1920.0,
-        "y": 1080.0
+        "x": 3500.0,
+        "y": 3500.0
     },
     "assetOutputPath": "Assets/Project/Data/Generated/SkillTree",
-    "uguiParentGlobalObjectId": "",
+    "uguiParentGlobalObjectId": "GlobalObjectId_V1-2-99c9720ab356a0642a771bea13969a05-2122757247-0",
     "nodes": [
         {
             "guid": "dce22fa58f1c4486827a30fc6d5c8f1e",
@@ -30,15 +30,9 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "기본 공격력 +50",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "기본 공격력이 50 증가한다.",
-=======
-                "mainText": "기본 공격력 +1",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "기본 공격력이 1 증가한다.",
->>>>>>> main
                 "statName": "기본 공격력",
                 "valueText": "+50"
             },
@@ -57,13 +51,8 @@
                 }
             ],
             "position": {
-<<<<<<< HEAD
                 "x": 18.607051849365236,
                 "y": 10.550003051757813
-=======
-                "x": -0.79998779296875,
-                "y": 0.0
->>>>>>> main
             },
             "size": {
                 "x": 150.0,
@@ -859,15 +848,9 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "공격력 +20%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "공격력이 20% 증가한다.",
-=======
-                "mainText": "공격력 +10%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "공격력이 10% 증가한다.",
->>>>>>> main
                 "statName": "공격력",
                 "valueText": "+20%"
             },
@@ -895,61 +878,6 @@
             }
         },
         {
-<<<<<<< HEAD
-=======
-            "guid": "893ba43498184b6ba039f7ad4bada2bf",
-            "nodeSpriteGuid": "a858ff08b2b389042b862e6481616882",
-            "nodeSpriteLocalId": 21300000,
-            "nodeColor": {
-                "r": 1.0,
-                "g": 1.0,
-                "b": 1.0,
-                "a": 1.0
-            },
-            "skillSpriteGuid": "022f68e24165a2f448ddbc24d3333fcb",
-            "skillSpriteLocalId": 21300000,
-            "skillColor": {
-                "r": 1.0,
-                "g": 1.0,
-                "b": 1.0,
-                "a": 1.0
-            },
-            "skillSpriteSizeRatio": {
-                "x": 0.7400000095367432,
-                "y": 0.7400000095367432
-            },
-            "nodeInfo": {
-                "mainText": "공격력 +10%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "공격력이 10% 증가한다.",
-                "statName": "공격력",
-                "valueText": "+10%"
-            },
-            "dnaCost": 220,
-            "effects": [
-                {
-                    "effectType": 0,
-                    "stat": 0,
-                    "ability": 0,
-                    "abilityProperty": 0,
-                    "otherAbility": 0,
-                    "otherUpgradeProperty": 0,
-                    "operation": 1,
-                    "value": 10.0,
-                    "secondaryValue": 0.0
-                }
-            ],
-            "position": {
-                "x": -302.0112609863281,
-                "y": 201.33334350585938
-            },
-            "size": {
-                "x": 99.99993896484375,
-                "y": 99.99995422363281
-            }
-        },
-        {
->>>>>>> main
             "guid": "c541185e712e4a2a8651207960736b3d",
             "nodeSpriteGuid": "a858ff08b2b389042b862e6481616882",
             "nodeSpriteLocalId": 21300000,
@@ -972,15 +900,9 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "공격력 +25%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "공격력이 25% 증가한다.",
-=======
-                "mainText": "공격력 +10%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "공격력이 10% 증가한다.",
->>>>>>> main
                 "statName": "공격력",
                 "valueText": "+25%"
             },
@@ -1030,15 +952,9 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "공격력 +30%",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "공격력이 30% 증가한다.",
-=======
-                "mainText": "공격력 +15%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "공격력이 15% 증가한다.",
->>>>>>> main
                 "statName": "공격력",
                 "valueText": "+30%"
             },
@@ -1337,13 +1253,8 @@
             },
             "nodeInfo": {
                 "mainText": "충격파",
-<<<<<<< HEAD
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "타격 시 10% 확률로 충격파를 내보내 모든 백신에 기본 피해량의 25%를 입힌다.",
-=======
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "타격 시 5% 확률로 충격파를 내보내 모든 백신에 기본 피해량의 25%를 입힌다.",
->>>>>>> main
                 "statName": "충격파",
                 "valueText": "10% / 25%"
             },
@@ -1384,13 +1295,8 @@
                 }
             ],
             "position": {
-<<<<<<< HEAD
                 "x": -115.1557846069336,
                 "y": 495.20001220703127
-=======
-                "x": -117.00617218017578,
-                "y": 488.9657897949219
->>>>>>> main
             },
             "size": {
                 "x": 149.9999542236328,
@@ -1680,19 +1586,11 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "기본 공격력 +30",
                 "fontGuid": "100eadabe4a777f42b43c01cfef7c3ed",
                 "description": "기본 공격력이 30 증가한다.",
                 "statName": "기본 공격력",
                 "valueText": "30"
-=======
-                "mainText": "공격력 +10%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "공격력이 10% 증가한다.",
-                "statName": "공격력",
-                "valueText": "+10%"
->>>>>>> main
             },
             "dnaCost": 380,
             "effects": [
@@ -1702,15 +1600,9 @@
                     "ability": 0,
                     "abilityProperty": 0,
                     "otherAbility": 0,
-<<<<<<< HEAD
                     "otherUpgradeProperty": 0,
                     "operation": 0,
                     "value": 30.0,
-=======
-                    "otherUpgradeProperty": 5,
-                    "operation": 1,
-                    "value": 10.0,
->>>>>>> main
                     "secondaryValue": 0.0
                 },
                 {
@@ -4567,19 +4459,11 @@
                 "y": 1.0
             },
             "nodeInfo": {
-<<<<<<< HEAD
                 "mainText": "기본 공격력 +25",
                 "fontGuid": "",
                 "description": "기본 공격력이 25 증가한다.",
                 "statName": "기본 공격력",
                 "valueText": "+25"
-=======
-                "mainText": "변화구 피해 +15%",
-                "fontGuid": "a25016d683d640c46a771c5ef23dbef3",
-                "description": "변화구 타격마다 기본 피해량의 15%를 추가로 입힌다.",
-                "statName": "추가 피해",
-                "valueText": "+15%"
->>>>>>> main
             },
             "dnaCost": 0,
             "effects": [
@@ -4625,13 +4509,8 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": -56.392948150634769,
                     "y": 10.550003051757813
-=======
-                    "x": -50.79998779296875,
-                    "y": 0.0
->>>>>>> main
                 },
                 {
                     "x": -115.19993591308594,
@@ -5050,13 +4929,8 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": -56.392948150634769,
                     "y": 10.550003051757813
-=======
-                    "x": -50.79998779296875,
-                    "y": 0.0
->>>>>>> main
                 },
                 {
                     "x": -115.19998931884766,
@@ -5204,7 +5078,6 @@
                 },
                 {
                     "x": -115.19998931884766,
-<<<<<<< HEAD
                     "y": 335.70001220703127
                 },
                 {
@@ -5214,17 +5087,6 @@
                 {
                     "x": -115.1557846069336,
                     "y": 420.1999816894531
-=======
-                    "y": 332.5828857421875
-                },
-                {
-                    "x": -117.00617218017578,
-                    "y": 332.5828857421875
-                },
-                {
-                    "x": -117.00617218017578,
-                    "y": 413.96575927734377
->>>>>>> main
                 }
             ]
         },
@@ -5247,13 +5109,8 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": -115.1557846069336,
                     "y": 570.2000732421875
-=======
-                    "x": -117.00617218017578,
-                    "y": 563.9658203125
->>>>>>> main
                 },
                 {
                     "x": -117.00617218017578,
@@ -5400,7 +5257,6 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": -40.15580749511719,
                     "y": 495.20001220703127
                 },
@@ -5415,22 +5271,6 @@
                 {
                     "x": 55.779884338378909,
                     "y": 495.06951904296877
-=======
-                    "x": -42.006195068359378,
-                    "y": 488.9657897949219
-                },
-                {
-                    "x": 6.886844635009766,
-                    "y": 488.9657897949219
-                },
-                {
-                    "x": 6.886844635009766,
-                    "y": 492.66668701171877
-                },
-                {
-                    "x": 55.779884338378909,
-                    "y": 492.66668701171877
->>>>>>> main
                 }
             ]
         },
@@ -6229,13 +6069,8 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": 93.6070556640625,
                     "y": 10.550003051757813
-=======
-                    "x": 49.20001220703125,
-                    "y": 0.0
->>>>>>> main
                 },
                 {
                     "x": 145.16329956054688,
@@ -6626,13 +6461,8 @@
             "hasCustomBendPointCount": false,
             "pathPoints": [
                 {
-<<<<<<< HEAD
                     "x": 93.6070556640625,
                     "y": 10.550003051757813
-=======
-                    "x": 49.20001220703125,
-                    "y": 0.0
->>>>>>> main
                 },
                 {
                     "x": 145.0,

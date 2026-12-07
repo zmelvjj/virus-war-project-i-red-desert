@@ -1,0 +1,1175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 207597a39f17530419d9a651a63b07b2, type: 3}
+  m_Name: SkillTreeData
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTreeData
+  baseSize: {x: 3500, y: 3500}
+  nodes:
+  - {fileID: 11400000, guid: 13a1a4c12e34fd64c897a3c862ebe494, type: 2}
+  - {fileID: 11400000, guid: 8837101319e563c48954ad01f266e45f, type: 2}
+  - {fileID: 11400000, guid: 6423092c98bcf4340b7bb6e4d919acf5, type: 2}
+  - {fileID: 11400000, guid: 2d3e4acdb0fc26a458a058b1993dddb2, type: 2}
+  - {fileID: 11400000, guid: d6054a5354f8e5645a88402a023c66ee, type: 2}
+  - {fileID: 11400000, guid: c4f34f1bae921124394c46b576d73022, type: 2}
+  - {fileID: 11400000, guid: ad67537b5ec3f9f4094b89f8edf3b72d, type: 2}
+  - {fileID: 11400000, guid: 57748f72c3be58c4c8d1ec2cdafe7ac6, type: 2}
+  - {fileID: 11400000, guid: bf85b68ab9a1f834d9a77021baafeb98, type: 2}
+  - {fileID: 11400000, guid: 651fb9fb5c05bd34a827b6af3a691f3f, type: 2}
+  - {fileID: 11400000, guid: 9ba47fe0f7c46f0498919dd45d41315e, type: 2}
+  - {fileID: 11400000, guid: 46a5843db01f04546bfa283d9b511216, type: 2}
+  - {fileID: 11400000, guid: f119571f41368bd4b84e42250f861760, type: 2}
+  - {fileID: 11400000, guid: ce11eb6d1de899d4890338c22c8d124c, type: 2}
+  - {fileID: 11400000, guid: df3f222031574bd4885b1ead26789a35, type: 2}
+  - {fileID: 11400000, guid: ca3abf67dd5288d4e9b9deaf534dbee8, type: 2}
+  - {fileID: 11400000, guid: f444ba2c7e6f7f54ca336355dd59a8bb, type: 2}
+  - {fileID: 11400000, guid: 781b2b5949cf3c44194a735b5ec55fc2, type: 2}
+  - {fileID: 11400000, guid: 04a77a9ea8e6eb341909ba25c1d254c8, type: 2}
+  - {fileID: 11400000, guid: 669bd83c2a0ab3141a8fdcf4d8bdf18f, type: 2}
+  - {fileID: 11400000, guid: 9b140d9a1b0e1764fbc0a1e0de8cb21a, type: 2}
+  - {fileID: 11400000, guid: b4fbcb5c97a9f3a44a621a657a65fffc, type: 2}
+  - {fileID: 11400000, guid: 961e2650af9372d4893f5b996bb43408, type: 2}
+  - {fileID: 11400000, guid: fe18feee08908c64c91632889a095bc2, type: 2}
+  - {fileID: 11400000, guid: 80355e47e18d44e4d97ddde8bb9b4a5c, type: 2}
+  - {fileID: 11400000, guid: 19cf5c88c6d1ce6468e93d00252d85b4, type: 2}
+  - {fileID: 11400000, guid: e01f5062cb49906479cca2fe2f15683b, type: 2}
+  - {fileID: 11400000, guid: 407c8c3135ae2f743a1dc4e557ee6c2c, type: 2}
+  - {fileID: 11400000, guid: 2d5b77b9fb2b9314a89400718035d114, type: 2}
+  - {fileID: 11400000, guid: 4aedbe07359567546b304573ce3464f2, type: 2}
+  - {fileID: 11400000, guid: 3ee05a6d2f593ea43b28ed97f7cdbf4a, type: 2}
+  - {fileID: 11400000, guid: cc14ef37140808146adc428ee683290f, type: 2}
+  - {fileID: 11400000, guid: 392a1320c0b96694089569744207690e, type: 2}
+  - {fileID: 11400000, guid: 6ae81ca4d3de36a45af02bc8cbd67987, type: 2}
+  - {fileID: 11400000, guid: 9a421d5a3a9f38a4db71b4e511c3d046, type: 2}
+  - {fileID: 11400000, guid: becdc2eb82d43b14aa3b123a9481dde1, type: 2}
+  - {fileID: 11400000, guid: 32003b30759566d4bbb4c0e1d4aeea0c, type: 2}
+  - {fileID: 11400000, guid: 91105ee35d7edd54ca3c23450eece951, type: 2}
+  - {fileID: 11400000, guid: cb8cf2666f8565d41b9b9c2bfdb81f95, type: 2}
+  - {fileID: 11400000, guid: 5e5d6b1ea18f7774fb1b3baf415dcd98, type: 2}
+  - {fileID: 11400000, guid: c19a57d332dcb2548b7507f83d891752, type: 2}
+  - {fileID: 11400000, guid: cb00e8d040981ef4e836545b9ac10e06, type: 2}
+  - {fileID: 11400000, guid: b97a74bfd1b1fe64eb1266f97f53827f, type: 2}
+  - {fileID: 11400000, guid: a4b0adc2554df75418f4926d340ced3a, type: 2}
+  - {fileID: 11400000, guid: 12dc11367e7d2c3418656cfb59a23048, type: 2}
+  - {fileID: 11400000, guid: 01e99dc3279d45a4ca3101d0f27c38e2, type: 2}
+  - {fileID: 11400000, guid: 0fa64854c2592c34cb0ed94a4520ee48, type: 2}
+  - {fileID: 11400000, guid: 68c67119cf4fa9148a65224a175c5d05, type: 2}
+  - {fileID: 11400000, guid: 4ce8d613f1c08464d961a69f6ed58748, type: 2}
+  - {fileID: 11400000, guid: 72b3ea8fee4f425438f5715fb91bf0fd, type: 2}
+  - {fileID: 11400000, guid: bc2a43709a067d342af8090a63ff4416, type: 2}
+  - {fileID: 11400000, guid: 6a00810a1e84a504bb3e3e75db005ee1, type: 2}
+  - {fileID: 11400000, guid: abe3afaaec766ea4c8e268a50ac3793a, type: 2}
+  - {fileID: 11400000, guid: 759b4cf796fb6304ebdbdddd343d1814, type: 2}
+  - {fileID: 11400000, guid: 4e4d4b4a27414764cb444b1e1228501e, type: 2}
+  - {fileID: 11400000, guid: 63b8629ab50ca4b4db691a23e5a6faf4, type: 2}
+  - {fileID: 11400000, guid: b0c4a80693f7c684b9ba12f056bf82b2, type: 2}
+  - {fileID: 11400000, guid: 43975c3dfcbba894eb1678d0fc4e7a01, type: 2}
+  - {fileID: 11400000, guid: 734d36ac713f2474691db359d9accee9, type: 2}
+  - {fileID: 11400000, guid: e8df07b39d0f4c8408fc184178bc7747, type: 2}
+  - {fileID: 11400000, guid: 082fbe016a675f04588c8df62216c601, type: 2}
+  - {fileID: 11400000, guid: 8862436ccbd717847b08156d9b0d858e, type: 2}
+  - {fileID: 11400000, guid: a252020a40f8b2f46a91e974cc1367fc, type: 2}
+  - {fileID: 11400000, guid: ee838270690f1ed45a37e6c7acc2c655, type: 2}
+  - {fileID: 11400000, guid: b1b31d891486f5f45b60069a94c5b8f1, type: 2}
+  - {fileID: 11400000, guid: b50c052821e5e3a418f7186a8b52bf6f, type: 2}
+  - {fileID: 11400000, guid: 8e78717a897193b4b9a5808256a6ddfc, type: 2}
+  - {fileID: 11400000, guid: 90df9561a9e9828478f26db2d085e92f, type: 2}
+  - {fileID: 11400000, guid: 4957d0d7634cd8947ba4cc49208ea131, type: 2}
+  - {fileID: 11400000, guid: b835bc90708c97640ac049ce507da967, type: 2}
+  - {fileID: 11400000, guid: 6ba57277c0e8d894eb29c2fd1655e453, type: 2}
+  - {fileID: 11400000, guid: 065c57617272a0145a5caa934e816be1, type: 2}
+  - {fileID: 11400000, guid: eb22addaf1d2e6a44a840c42de135c22, type: 2}
+  - {fileID: 11400000, guid: 4ec3b110e06dcab4f92cc59359ebb088, type: 2}
+  - {fileID: 11400000, guid: 006d1e3f7e6f6c948aef5b0fe24f2a38, type: 2}
+  - {fileID: 11400000, guid: e20eb0ebdf75b6a46a1c8de1a7c8f85d, type: 2}
+  - {fileID: 11400000, guid: 5abd17b9b1229174d8d622f44025a1e8, type: 2}
+  - {fileID: 11400000, guid: 279a96209bfec6343b6b8f109ac37ae8, type: 2}
+  - {fileID: 11400000, guid: 9235e16be3bfda242b7990bdc881a1e2, type: 2}
+  - {fileID: 11400000, guid: 7790455297f5fb64b8203ce321ea1c3d, type: 2}
+  - {fileID: 11400000, guid: 5d394833ca3202541a70f724fe5ba5ac, type: 2}
+  - {fileID: 11400000, guid: ba583e440b734384a92df3131be53949, type: 2}
+  - {fileID: 11400000, guid: 0267624110e26384ead6838738a5d479, type: 2}
+  - {fileID: 11400000, guid: ebd93164847a84e47be6e48a2cee4790, type: 2}
+  - {fileID: 11400000, guid: 053342d68c9c79b428cefe58fb334c98, type: 2}
+  - {fileID: 11400000, guid: 9dc8cefe0de008b45b645686a3f332fe, type: 2}
+  connections:
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: dce22fa58f1c4486827a30fc6d5c8f1e
+    childNodeGuid: e911361aab51463782167a8ce211f63d
+    startAnchor: 3
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -56.39295, y: 10.550003}
+    - {x: -115.199936, y: 10.550003}
+    - {x: -115.199936, y: -100.60001}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e911361aab51463782167a8ce211f63d
+    childNodeGuid: e816fcd51d5545178374b9ee75731387
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.199936, y: -200.6}
+    - {x: -115.199936, y: -234.18639}
+    - {x: -115.12491, y: -234.18639}
+    - {x: -115.12491, y: -267.77277}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e816fcd51d5545178374b9ee75731387
+    childNodeGuid: ea1492b714be4b0ea4fe4adeb2b4877b
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12491, y: -367.77264}
+    - {x: -115.12491, y: -414.20868}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: ea1492b714be4b0ea4fe4adeb2b4877b
+    childNodeGuid: 211dc08076ed410db023e60900e94b8d
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12477, y: -514.2086}
+    - {x: -115.12477, y: -577.0034}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 211dc08076ed410db023e60900e94b8d
+    childNodeGuid: 71a57497e4024bdea848cce3b3ae45f1
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12482, y: -677.0034}
+    - {x: -115.12482, y: -751.7}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 71a57497e4024bdea848cce3b3ae45f1
+    childNodeGuid: 50569769863b484a854ff2eba549000f
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12482, y: -901.7}
+    - {x: -115.12482, y: -962.76733}
+    - {x: -325.1248, y: -962.76733}
+    - {x: -325.1248, y: -1023.8346}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 71a57497e4024bdea848cce3b3ae45f1
+    childNodeGuid: c9495c35479540a5bed02f03ae87e0c9
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12482, y: -901.7}
+    - {x: -115.12482, y: -1023.8347}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 71a57497e4024bdea848cce3b3ae45f1
+    childNodeGuid: 2e60f8a417ba4f459731491e8c8f0532
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12482, y: -901.7}
+    - {x: -115.12482, y: -961.2803}
+    - {x: 88.87523, y: -961.2803}
+    - {x: 88.87523, y: -1020.8605}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c9495c35479540a5bed02f03ae87e0c9
+    childNodeGuid: 7dc2ec2e1733462cbb3a0381ef404da0
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12477, y: -1123.8347}
+    - {x: -115.12477, y: -1208.8346}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 7dc2ec2e1733462cbb3a0381ef404da0
+    childNodeGuid: 0b6794cfe68344adb4f10cbdabda04f1
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -115.12477, y: -1308.8347}
+    - {x: -115.12477, y: -1398.8347}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 50569769863b484a854ff2eba549000f
+    childNodeGuid: 0d159235f63749c2ab59734b1b628039
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -325.1248, y: -1123.8347}
+    - {x: -325.1248, y: -1209.3739}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 0d159235f63749c2ab59734b1b628039
+    childNodeGuid: 7971e96052e3402981f4fdef9ea74a90
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -325.1248, y: -1309.374}
+    - {x: -325.1248, y: -1398.8347}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2e60f8a417ba4f459731491e8c8f0532
+    childNodeGuid: 4974e283163c4f1a99555a53f16ddcaa
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 88.87523, y: -1120.8606}
+    - {x: 88.87523, y: -1206.2484}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 4974e283163c4f1a99555a53f16ddcaa
+    childNodeGuid: 97f229d0e2674cd784816510a23686de
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 88.87523, y: -1306.2484}
+    - {x: 88.87523, y: -1396.2484}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: dce22fa58f1c4486827a30fc6d5c8f1e
+    childNodeGuid: e1c41daee1de40218acdb10f24d297f4
+    startAnchor: 3
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -56.39295, y: 10.550003}
+    - {x: -115.19999, y: 10.550003}
+    - {x: -115.19999, y: 151.19997}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c541185e712e4a2a8651207960736b3d
+    childNodeGuid: fba8710174ef40208d18e6110f1d9633
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -542.0113, y: 201.33334}
+    - {x: -632.0111, y: 201.33334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 789a410543d0444b90af6734b5a54ee2
+    childNodeGuid: 3a6f70480d7441878106b88c5d5229ab
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -302.01126, y: 619.3333}
+    - {x: -302.01126, y: 699.3334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c541185e712e4a2a8651207960736b3d
+    childNodeGuid: 9e43df3610f740afab5a3a1865b8aab9
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -492.01126, y: 251.33333}
+    - {x: -492.01126, y: 329.33325}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 9e43df3610f740afab5a3a1865b8aab9
+    childNodeGuid: c35b372feb034fafa22dedefdb7a2e32
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -492.01126, y: 429.3333}
+    - {x: -492.01126, y: 519.3334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e1c41daee1de40218acdb10f24d297f4
+    childNodeGuid: 25aa1ef0b01a407cb94ed5636fe0e933
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.19999, y: 251.20003}
+    - {x: -115.19999, y: 335.7}
+    - {x: -115.155785, y: 335.7}
+    - {x: -115.155785, y: 420.19998}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 25aa1ef0b01a407cb94ed5636fe0e933
+    childNodeGuid: 8445933d16464b0bbeb69f5213a8d2d1
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.155785, y: 570.2001}
+    - {x: -117.00617, y: 599.6495}
+    - {x: -115.15574, y: 599.6495}
+    - {x: -115.15574, y: 635.3331}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 8445933d16464b0bbeb69f5213a8d2d1
+    childNodeGuid: 2d8e2b4a2889496390e0ff1f14af62fb
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.15574, y: 735.3328}
+    - {x: -115.15574, y: 815.3329}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2d8e2b4a2889496390e0ff1f14af62fb
+    childNodeGuid: dd506d55427a4909afc1017624281536
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.15574, y: 915.3328}
+    - {x: -115.15574, y: 995.8334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: dd506d55427a4909afc1017624281536
+    childNodeGuid: e2636b98a8c94b5fa58d05bb4762af33
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.15574, y: 1095.8329}
+    - {x: -115.15574, y: 1174.3326}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e2636b98a8c94b5fa58d05bb4762af33
+    childNodeGuid: 2a2bdee72477444dadb226b9e6d3fcf0
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -115.15574, y: 1274.3334}
+    - {x: -115.15574, y: 1361.68}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 25aa1ef0b01a407cb94ed5636fe0e933
+    childNodeGuid: c11cac7a337f4126a0d416f47434de55
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: -40.155807, y: 495.2}
+    - {x: 7.8120384, y: 495.2}
+    - {x: 7.8120384, y: 495.06952}
+    - {x: 55.779884, y: 495.06952}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c11cac7a337f4126a0d416f47434de55
+    childNodeGuid: 879c4d94d6ca47dd8d7cc6296c1664e0
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 155.77986, y: 495.06952}
+    - {x: 260.7799, y: 495.06952}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 879c4d94d6ca47dd8d7cc6296c1664e0
+    childNodeGuid: 7320282c9cb14f3fb77c96e1938f0a00
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 360.77988, y: 495.06952}
+    - {x: 470.67978, y: 495.06952}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c11cac7a337f4126a0d416f47434de55
+    childNodeGuid: 281feb8c0470473a898bf5f7faf1a532
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: 105.77988, y: 545.06946}
+    - {x: 105.77988, y: 790.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2d8e2b4a2889496390e0ff1f14af62fb
+    childNodeGuid: 281feb8c0470473a898bf5f7faf1a532
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: -65.15575, y: 865.3329}
+    - {x: -17.187925, y: 865.3329}
+    - {x: -17.187925, y: 865.0691}
+    - {x: 30.779896, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 281feb8c0470473a898bf5f7faf1a532
+    childNodeGuid: ea160a12b1b84ae590f10ac611d3360d
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 180.7799, y: 865.0691}
+    - {x: 268.7799, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: ea160a12b1b84ae590f10ac611d3360d
+    childNodeGuid: fdb941eac5ff45c6a4d2ec11bff4034f
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 368.77994, y: 865.0691}
+    - {x: 453.7799, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: fdb941eac5ff45c6a4d2ec11bff4034f
+    childNodeGuid: 751da26acea645a39f7b1015cd109ef6
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 553.77966, y: 865.0691}
+    - {x: 633.77985, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 751da26acea645a39f7b1015cd109ef6
+    childNodeGuid: 65fccd0f1934464f9901cfb3654ce1a0
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 683.7799, y: 815.0691}
+    - {x: 683.7799, y: 750.8697}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 751da26acea645a39f7b1015cd109ef6
+    childNodeGuid: 4b2254eb76604d04829df44d7fdc3f83
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 733.7799, y: 865.0691}
+    - {x: 816.97986, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 4b2254eb76604d04829df44d7fdc3f83
+    childNodeGuid: ec8fa4cf710e4185a438915cc4a0062a
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 916.97943, y: 865.0691}
+    - {x: 999.7795, y: 865.0691}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: ea160a12b1b84ae590f10ac611d3360d
+    childNodeGuid: f32a43a761f14cc89c25068b2aed5bc8
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 1
+    pathPoints:
+    - {x: 318.7799, y: 915.06903}
+    - {x: 318.7799, y: 968}
+    - {x: 503.77982, y: 968}
+    - {x: 503.77982, y: 1023.7002}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: fdb941eac5ff45c6a4d2ec11bff4034f
+    childNodeGuid: f32a43a761f14cc89c25068b2aed5bc8
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: 503.7798, y: 915.06903}
+    - {x: 503.7798, y: 1023.7002}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: ea160a12b1b84ae590f10ac611d3360d
+    childNodeGuid: 4eed6aa3ca69432ab5095ab2b6031dcd
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 318.7799, y: 815.0691}
+    - {x: 318.7799, y: 749.3692}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e911361aab51463782167a8ce211f63d
+    childNodeGuid: 84ff8ad5d3284b408d56f1c9de0f7be5
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -165.19995, y: -150.6}
+    - {x: -230.49747, y: -150.6}
+    - {x: -230.49747, y: -150.83472}
+    - {x: -295.79498, y: -150.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 84ff8ad5d3284b408d56f1c9de0f7be5
+    childNodeGuid: 73d05f72dfe44f04974b577cc16d9283
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -445.79498, y: -150.83476}
+    - {x: -575.12476, y: -150.83476}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 73d05f72dfe44f04974b577cc16d9283
+    childNodeGuid: 06d312744bf64da7915b83d93ce53b3f
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -675.12476, y: -150.83476}
+    - {x: -718.5747, y: -150.83476}
+    - {x: -718.5747, y: -151}
+    - {x: -762.0246, y: -151}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 06d312744bf64da7915b83d93ce53b3f
+    childNodeGuid: 7066694324184447955014caa2e938d8
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -862.02466, y: -151}
+    - {x: -908.62476, y: -151}
+    - {x: -908.62476, y: -150.83476}
+    - {x: -955.22485, y: -150.83476}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 7066694324184447955014caa2e938d8
+    childNodeGuid: fd6113756b4b4e6cb684451e8c037a1a
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -1055.2249, y: -150.83476}
+    - {x: -1155.1249, y: -150.83476}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 73d05f72dfe44f04974b577cc16d9283
+    childNodeGuid: 2b34cd331c7842c484dd658d22da571d
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -625.12476, y: -200.83476}
+    - {x: -625.12476, y: -278.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2b34cd331c7842c484dd658d22da571d
+    childNodeGuid: a28119e1d4d142629136794caeaaa427
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -625.12476, y: -378.83472}
+    - {x: -625.12476, y: -436.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: a28119e1d4d142629136794caeaaa427
+    childNodeGuid: f6966e9f4b8042a192024e0eb90f3ddf
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -625.12476, y: -536.8347}
+    - {x: -625.12476, y: -571.0347}
+    - {x: -624.97473, y: -571.0347}
+    - {x: -624.97473, y: -605.23474}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2b34cd331c7842c484dd658d22da571d
+    childNodeGuid: e20825f5f2a342749a3aacce2f11c21f
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -675.12476, y: -328.83472}
+    - {x: -760.1247, y: -328.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: a28119e1d4d142629136794caeaaa427
+    childNodeGuid: 3edae0ccaff740f18bc9f015d995fe5b
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -675.12476, y: -486.83472}
+    - {x: -760.12476, y: -486.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 3edae0ccaff740f18bc9f015d995fe5b
+    childNodeGuid: 73e343442a12491593951f019937ab5b
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -860.12476, y: -486.83472}
+    - {x: -945.5249, y: -486.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 73e343442a12491593951f019937ab5b
+    childNodeGuid: a1f0b38a21fb43ac9a7e013158a80943
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -1045.5248, y: -486.83472}
+    - {x: -1141.8253, y: -486.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: fd6113756b4b4e6cb684451e8c037a1a
+    childNodeGuid: 5adf0dc2926441b8ab67b3cedf00649a
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -1205.1249, y: -100.83476}
+    - {x: -1205.1249, y: 6.6652536}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: dce22fa58f1c4486827a30fc6d5c8f1e
+    childNodeGuid: aff2cba5e9eb4bcf81c17d40cb855248
+    startAnchor: 1
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: 93.607056, y: 10.550003}
+    - {x: 145.1633, y: 10.550003}
+    - {x: 145.1633, y: 150.20003}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: aff2cba5e9eb4bcf81c17d40cb855248
+    childNodeGuid: b32aeb74867540c7af13cf5ca58432aa
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 195.16327, y: 200.2}
+    - {x: 238.5726, y: 200.2}
+    - {x: 238.5726, y: 291.7476}
+    - {x: 281.98193, y: 291.7476}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: b32aeb74867540c7af13cf5ca58432aa
+    childNodeGuid: 4ef48ed01dd549c79f7e1d6c10bba6cf
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 381.9818, y: 291.74747}
+    - {x: 462.0819, y: 291.74747}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 4ef48ed01dd549c79f7e1d6c10bba6cf
+    childNodeGuid: 8addae7da02c4d1f90fb5de648b81ba6
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 562.0819, y: 291.74747}
+    - {x: 645.68176, y: 291.74747}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 8addae7da02c4d1f90fb5de648b81ba6
+    childNodeGuid: 9fc3ec2751c844fd9cc83df320080f77
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 745.68195, y: 291.74747}
+    - {x: 828.78186, y: 291.74747}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: b32aeb74867540c7af13cf5ca58432aa
+    childNodeGuid: a6aa3ec3c4414ce59d48111c41835be6
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 331.98187, y: 241.74768}
+    - {x: 331.99323, y: 241.74768}
+    - {x: 331.99323, y: 172.84753}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 4ef48ed01dd549c79f7e1d6c10bba6cf
+    childNodeGuid: 832f716464f640958c46a43699094b0c
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 512.0819, y: 241.74744}
+    - {x: 512.0819, y: 218.64746}
+    - {x: 511.9933, y: 218.64746}
+    - {x: 511.9933, y: 195.54749}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 832f716464f640958c46a43699094b0c
+    childNodeGuid: 6cce0c7757df409b85bafc96edae4c16
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 511.9933, y: 45.547485}
+    - {x: 511.9933, y: 16.473713}
+    - {x: 511.8333, y: 16.473713}
+    - {x: 511.8333, y: -12.6000595}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 832f716464f640958c46a43699094b0c
+    childNodeGuid: bacd4a007f3641a58c19a1011665aa5b
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 586.9933, y: 120.547485}
+    - {x: 622.09326, y: 120.547485}
+    - {x: 622.09326, y: 120.44751}
+    - {x: 657.19324, y: 120.44751}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6cce0c7757df409b85bafc96edae4c16
+    childNodeGuid: cd5ab0a2a9fa431dbe4719675189ef62
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 561.83325, y: -62.6}
+    - {x: 597.01324, y: -62.6}
+    - {x: 597.01324, y: -62.625122}
+    - {x: 632.19324, y: -62.625122}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: bacd4a007f3641a58c19a1011665aa5b
+    childNodeGuid: cd5ab0a2a9fa431dbe4719675189ef62
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 707.1932, y: 70.44751}
+    - {x: 707.1932, y: 12.374878}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: cd5ab0a2a9fa431dbe4719675189ef62
+    childNodeGuid: 10aafcbdfc1a4e43b6027a6a8ff8f9a9
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 782.19324, y: -62.625122}
+    - {x: 826.93134, y: -62.625122}
+    - {x: 826.93134, y: -62.72516}
+    - {x: 871.66943, y: -62.72516}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: dce22fa58f1c4486827a30fc6d5c8f1e
+    childNodeGuid: 4febf10794c045e08b7151571fac9493
+    startAnchor: 1
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 93.607056, y: 10.550003}
+    - {x: 145, y: 10.550003}
+    - {x: 145, y: -180.00021}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: ea1492b714be4b0ea4fe4adeb2b4877b
+    childNodeGuid: 57b8a6232ef84c7caad7916d9b95e612
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: -65.12477, y: -464.20865}
+    - {x: 10.954277, y: -464.20865}
+    - {x: 10.954277, y: -464.09998}
+    - {x: 87.033325, y: -464.09998}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 4febf10794c045e08b7151571fac9493
+    childNodeGuid: edd7c29815b84555a9078b49c6904375
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 195, y: -230.00009}
+    - {x: 302.99997, y: -230.00009}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: edd7c29815b84555a9078b49c6904375
+    childNodeGuid: 12e9ba7d8d2546bb9a8390732d886e1b
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 403, y: -230}
+    - {x: 501.7, y: -230}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 12e9ba7d8d2546bb9a8390732d886e1b
+    childNodeGuid: 6fb2656e5de24cefbfa633a6e02ef63d
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 601.7, y: -230}
+    - {x: 712.4, y: -230}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 12e9ba7d8d2546bb9a8390732d886e1b
+    childNodeGuid: 3d7aa37231854331855715977b1a7ef1
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 551.7, y: -280}
+    - {x: 551.7, y: -332.95587}
+    - {x: 551.6, y: -332.95587}
+    - {x: 551.6, y: -385.91177}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: edd7c29815b84555a9078b49c6904375
+    childNodeGuid: 57b8a6232ef84c7caad7916d9b95e612
+    startAnchor: 0
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: 353, y: -279.99997}
+    - {x: 353, y: -464.09998}
+    - {x: 237.03333, y: -464.09998}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6fb2656e5de24cefbfa633a6e02ef63d
+    childNodeGuid: b608763b2257428a92a0765cb7979c61
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 812.4, y: -230}
+    - {x: 864.49994, y: -230}
+    - {x: 864.49994, y: -231.60907}
+    - {x: 916.59985, y: -231.60907}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: b608763b2257428a92a0765cb7979c61
+    childNodeGuid: 82030977bb0e45aca72186407dfc245d
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 966.59985, y: -281.60907}
+    - {x: 966.59985, y: -387.5}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6fb2656e5de24cefbfa633a6e02ef63d
+    childNodeGuid: c889ffffdd5b493ea84c34134216d5bb
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 762.4, y: -280}
+    - {x: 762.4, y: -335.7}
+    - {x: 762, y: -335.7}
+    - {x: 762, y: -391.4}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 3d7aa37231854331855715977b1a7ef1
+    childNodeGuid: 0e401b9707b349a79cb36717d559cdc5
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 551.6, y: -485.91177}
+    - {x: 551.6, y: -538.7944}
+    - {x: 551.2, y: -538.7944}
+    - {x: 551.2, y: -591.67694}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 0e401b9707b349a79cb36717d559cdc5
+    childNodeGuid: 3e4f3a901746401b98661d4ad75430de
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 551.2, y: -691.67694}
+    - {x: 551.2, y: -739.73846}
+    - {x: 551.4, y: -739.73846}
+    - {x: 551.4, y: -787.8}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: c889ffffdd5b493ea84c34134216d5bb
+    childNodeGuid: 2763f5ef8a6149798702bc5d4de663fb
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 762, y: -491.4}
+    - {x: 762, y: -540.6}
+    - {x: 761.6, y: -540.6}
+    - {x: 761.6, y: -589.8}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: b608763b2257428a92a0765cb7979c61
+    childNodeGuid: f0ae6cb977504ac99711c880408d42d5
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 1016.59985, y: -231.60907}
+    - {x: 1077.3711, y: -231.60907}
+    - {x: 1077.3711, y: -230}
+    - {x: 1138.1423, y: -230}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 82030977bb0e45aca72186407dfc245d
+    childNodeGuid: 0542defacdda4dd7a9a04cb10619702b
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 966.6, y: -487.5}
+    - {x: 966.6, y: -542.57837}
+    - {x: 966.9, y: -542.57837}
+    - {x: 966.9, y: -597.65674}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 2763f5ef8a6149798702bc5d4de663fb
+    childNodeGuid: fca0cd6df08343dea80e6c974ccc4b4f
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 761.6, y: -689.8}
+    - {x: 761.6, y: -742.28485}
+    - {x: 761.3, y: -742.28485}
+    - {x: 761.3, y: -794.7697}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 57b8a6232ef84c7caad7916d9b95e612
+    childNodeGuid: 14e26837305143da8d7d085a835118d8
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 162.03333, y: -539.1}
+    - {x: 162.03333, y: -580.48334}
+    - {x: 162.26575, y: -580.48334}
+    - {x: 162.26575, y: -621.8667}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 14e26837305143da8d7d085a835118d8
+    childNodeGuid: 758e8199cb4243e7b17fe28f95a73852
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 162.26575, y: -721.8667}
+    - {x: 162.26575, y: -770.3242}
+    - {x: 162.43335, y: -770.3242}
+    - {x: 162.43335, y: -818.78174}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 14e26837305143da8d7d085a835118d8
+    childNodeGuid: 70689af682434fd595e42a4ff3f80c5d
+    startAnchor: 1
+    endAnchor: 3
+    routingMode: 0
+    pathPoints:
+    - {x: 212.26575, y: -671.8667}
+    - {x: 256.68536, y: -671.8667}
+    - {x: 256.68536, y: -672.2322}
+    - {x: 301.10498, y: -672.2322}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 70689af682434fd595e42a4ff3f80c5d
+    childNodeGuid: d04a381d7dad49d08461993d74a939ca
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 351.10498, y: -722.2322}
+    - {x: 351.10498, y: -775.86145}
+    - {x: 350.63867, y: -775.86145}
+    - {x: 350.63867, y: -829.4907}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: d04a381d7dad49d08461993d74a939ca
+    childNodeGuid: 684ed277e06b435499f401c0af8d4672
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: 350.63867, y: -929.4907}
+    - {x: 350.63867, y: -974.77216}
+    - {x: 350.5, y: -974.77216}
+    - {x: 350.5, y: -1020.0536}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: d3ece6847dd242aba3fbfb3bb47d4c03
+    childNodeGuid: 789a410543d0444b90af6734b5a54ee2
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -301.7, y: 439.03162}
+    - {x: -301.7, y: 479.1825}
+    - {x: -302.01126, y: 479.1825}
+    - {x: -302.01126, y: 519.3334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: e1c41daee1de40218acdb10f24d297f4
+    childNodeGuid: 6340a75fb3934947b8bdeb45c9a81a4b
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -165.19998, y: 201.2}
+    - {x: -208.65, y: 201.2}
+    - {x: -208.65, y: 201.3}
+    - {x: -252.1, y: 201.3}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6340a75fb3934947b8bdeb45c9a81a4b
+    childNodeGuid: c541185e712e4a2a8651207960736b3d
+    startAnchor: 3
+    endAnchor: 1
+    routingMode: 0
+    pathPoints:
+    - {x: -352.1, y: 201.3}
+    - {x: -397.0556, y: 201.3}
+    - {x: -397.0556, y: 201.33334}
+    - {x: -442.01123, y: 201.33334}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6340a75fb3934947b8bdeb45c9a81a4b
+    childNodeGuid: 84ff8ad5d3284b408d56f1c9de0f7be5
+    startAnchor: 0
+    endAnchor: 2
+    routingMode: 0
+    pathPoints:
+    - {x: -302.1, y: 151.3}
+    - {x: -302.1, y: 37.732643}
+    - {x: -370.79498, y: 37.732643}
+    - {x: -370.79498, y: -75.83472}
+  - color: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    sprite: {fileID: 0}
+    repeatSprite: 0
+    parentNodeGuid: 6340a75fb3934947b8bdeb45c9a81a4b
+    childNodeGuid: d3ece6847dd242aba3fbfb3bb47d4c03
+    startAnchor: 2
+    endAnchor: 0
+    routingMode: 0
+    pathPoints:
+    - {x: -302.1, y: 251.3}
+    - {x: -302.1, y: 295.16577}
+    - {x: -302.01126, y: 295.16577}
+    - {x: -302.01126, y: 339.03156}
