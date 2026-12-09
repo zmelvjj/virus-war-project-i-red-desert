@@ -12,11 +12,9 @@ public class MonsterSpawner : MonoBehaviour
 
     IEnumerator Start()
     {
-        var wait = new WaitForSeconds(spawnInterval);
-
         while (true)
         {
-            yield return wait;
+            yield return GameFlowManager.WaitForUnpausedSeconds(spawnInterval);
 
             if (!GameFlowManager.IsMainGame || !RunManager.IsNormalRun)
                 continue;

@@ -1,7 +1,8 @@
 public enum DamagePopupStyle
 {
     Normal,
-    Ignite
+    Ignite,
+    Combo
 }
 
 public readonly struct DamageResult

@@ -126,7 +126,7 @@ public sealed class SpecialStageManager : MonoBehaviour
                 rewardCollectLockDuration);
         }
 
-        yield return new WaitForSeconds(
+        yield return GameFlowManager.WaitForUnpausedSeconds(
             rewardCollectLockDuration + rewardCollectionDuration);
 
         if (m_RewardBatchId != 0 && DNADropSystem.HasInstance)

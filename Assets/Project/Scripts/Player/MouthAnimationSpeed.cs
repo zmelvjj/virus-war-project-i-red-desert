@@ -9,6 +9,9 @@ public class MouthAnimationSpeed : MonoBehaviour
 
     void Update()
     {
+        if (GameFlowManager.IsPaused)
+            return;
+
         if(anime != null)
         {
             speed = stat.AttackSpeed;

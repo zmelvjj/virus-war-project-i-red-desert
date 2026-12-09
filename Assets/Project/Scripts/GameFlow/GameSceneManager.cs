@@ -1,4 +1,7 @@
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 public static class GameSceneManager
@@ -8,10 +11,77 @@ public static class GameSceneManager
     const string EncyclopediaScene = "Assets/Scenes/GuideScene.unity";
 
     static AsyncOperation s_SceneLoad;
+    static GuideVisit s_GuideVisit;
+
+    public static bool IsEncyclopediaOpenFromGame => s_GuideVisit != null;
 
     public static void LoadTitle() => Load(TitleScene);
     public static void LoadMainGame() => Load(MainGameScene);
     public static void LoadEncyclopedia() => Load(EncyclopediaScene);
+
+    public static void LoadEncyclopediaFromPauseMenu()
+    {
+        if (!GameFlowManager.IsPaused || s_GuideVisit != null
+            || s_SceneLoad is { isDone: false })
+            return;
+
+        var gameScene = SceneManager.GetActiveScene();
+        s_SceneLoad = SceneManager.LoadSceneAsync(EncyclopediaScene, LoadSceneMode.Additive);
+        if (s_SceneLoad == null)
+            return;
+
+        s_GuideVisit = new GuideVisit(gameScene);
+        SceneManager.sceneUnloaded += HandleGuideVisitSceneUnloaded;
+        s_SceneLoad.completed += _ =>
+        {
+            SceneManager.SetActiveScene(SceneManager.GetSceneByPath(EncyclopediaScene));
+            Time.timeScale = 1f;
+        };
+    }
+
+    public static void ExitEncyclopedia()
+    {
+        if (s_GuideVisit == null)
+        {
+            LoadTitle();
+            return;
+        }
+
+        if (s_SceneLoad is { isDone: false })
+            return;
+
+#if UNITY_EDITOR
+        ClearOutgoingSceneSelection();
+#endif
+        Time.timeScale = 0f;
+        SceneManager.SetActiveScene(s_GuideVisit.GameScene);
+        s_SceneLoad = SceneManager.UnloadSceneAsync(EncyclopediaScene);
+    }
+
+    static void HandleGuideVisitSceneUnloaded(Scene scene)
+    {
+        if (scene.path != EncyclopediaScene && scene != s_GuideVisit.GameScene)
+            return;
+
+        if (s_GuideVisit.GameScene.isLoaded && GameFlowManager.IsPaused)
+            Time.timeScale = 0f;
+
+        EndGuideVisit();
+    }
+
+    static void EndGuideVisit()
+    {
+        SceneManager.sceneUnloaded -= HandleGuideVisitSceneUnloaded;
+        s_GuideVisit?.RestoreGamePresentation();
+        s_GuideVisit = null;
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetSceneTransition()
+    {
+        EndGuideVisit();
+        s_SceneLoad = null;
+    }
 
     public static void Quit()
     {
@@ -27,7 +97,7 @@ public static class GameSceneManager
 
     static void Load(string scene)
     {
-        if (s_SceneLoad != null && !s_SceneLoad.isDone)
+        if (s_GuideVisit != null || s_SceneLoad is { isDone: false })
             return;
 
         if (SaveManager.HasInstance)
@@ -38,6 +108,90 @@ public static class GameSceneManager
 #endif
         s_SceneLoad = SceneManager.LoadSceneAsync(scene, LoadSceneMode.Single);
         s_SceneLoad.completed += _ => Time.timeScale = 1f;
+    }
+
+    sealed class GuideVisit
+    {
+        readonly List<Behaviour> m_DisabledPresentation = new();
+        readonly List<Renderer> m_HiddenRenderers = new();
+        readonly List<(Animator animator, float speed)> m_PausedAnimators = new();
+        readonly List<ParticleSystem> m_PausedParticles = new();
+        readonly List<AudioSource> m_PausedAudio = new();
+        readonly SimulationMode m_PhysicsMode = Physics.simulationMode;
+
+        public Scene GameScene { get; }
+
+        public GuideVisit(Scene gameScene)
+        {
+            GameScene = gameScene;
+            Physics.simulationMode = SimulationMode.Script;
+
+            foreach (var root in gameScene.GetRootGameObjects())
+            {
+                if (!root.activeInHierarchy)
+                    continue;
+
+                foreach (var behaviour in root.GetComponentsInChildren<Behaviour>())
+                {
+                    if (!behaviour.isActiveAndEnabled)
+                        continue;
+
+                    switch (behaviour)
+                    {
+                        case Camera or Canvas or BaseRaycaster or EventSystem or Light or AudioListener or Volume:
+                            behaviour.enabled = false;
+                            m_DisabledPresentation.Add(behaviour);
+                            break;
+                        case Animator animator:
+                            m_PausedAnimators.Add((animator, animator.speed));
+                            animator.speed = 0f;
+                            break;
+                        case AudioSource source when source.isPlaying:
+                            source.Pause();
+                            m_PausedAudio.Add(source);
+                            break;
+                    }
+                }
+
+                foreach (var renderer in root.GetComponentsInChildren<Renderer>())
+                {
+                    if (renderer.forceRenderingOff)
+                        continue;
+
+                    renderer.forceRenderingOff = true;
+                    m_HiddenRenderers.Add(renderer);
+                }
+
+                foreach (var particles in root.GetComponentsInChildren<ParticleSystem>())
+                {
+                    if (!particles.isPlaying)
+                        continue;
+
+                    particles.Pause(false);
+                    m_PausedParticles.Add(particles);
+                }
+            }
+        }
+
+        public void RestoreGamePresentation()
+        {
+            Physics.simulationMode = m_PhysicsMode;
+            foreach (var behaviour in m_DisabledPresentation)
+                if (behaviour != null)
+                    behaviour.enabled = true;
+            foreach (var renderer in m_HiddenRenderers)
+                if (renderer != null)
+                    renderer.forceRenderingOff = false;
+            foreach (var (animator, speed) in m_PausedAnimators)
+                if (animator != null)
+                    animator.speed = speed;
+            foreach (var particles in m_PausedParticles)
+                if (particles != null)
+                    particles.Play(false);
+            foreach (var source in m_PausedAudio)
+                if (source != null)
+                    source.UnPause();
+        }
     }
 
 #if UNITY_EDITOR

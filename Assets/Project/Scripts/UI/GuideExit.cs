@@ -4,6 +4,6 @@ public class GuideExit : MonoBehaviour
 {
     public void Exit()
     {
-        GameSceneManager.LoadTitle();
+        GameSceneManager.ExitEncyclopedia();
     }
 }

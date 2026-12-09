@@ -16,5 +16,5 @@ MonoBehaviour:
   requiredReachedStage: 2
   spawnCount: 3
   monsterDefinition: {fileID: 11400000, guid: c1a0c413659685249855bb66534ce141, type: 2}
-  minimumRewardDNA: 80
-  maximumRewardDNA: 100
+  minimumRewardDNA: 170
+  maximumRewardDNA: 200

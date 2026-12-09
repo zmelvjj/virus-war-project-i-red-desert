@@ -94,7 +94,7 @@ public sealed class PooledParticleVfx : MonoBehaviour
 
     IEnumerator ReturnAfterDuration(float duration)
     {
-        yield return new WaitForSeconds(duration);
+        yield return GameFlowManager.WaitForUnpausedSeconds(duration);
 
         foreach (var particleSystem in m_ParticleSystems)
             particleSystem.Stop(false, ParticleSystemStopBehavior.StopEmitting);

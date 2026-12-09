@@ -65,7 +65,7 @@ public sealed class DamagePopup : MonoBehaviour
 
     void Update()
     {
-        if (!m_IsPlaying)
+        if (!m_IsPlaying || GameFlowManager.IsPaused)
             return;
 
         m_Elapsed += Time.deltaTime;

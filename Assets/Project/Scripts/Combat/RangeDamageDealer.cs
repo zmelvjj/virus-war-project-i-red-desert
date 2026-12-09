@@ -106,6 +106,7 @@ public class RangeDamageDealer : MonoBehaviour
             distance,
             projectileSpeed,
             baseDamage,
+            comboTriggered,
             mouthOpenDecrease,
             mouthOpenDifference));
         GameSoundPlayer.Request(GameSound.Attack);
@@ -222,7 +223,7 @@ public class RangeDamageDealer : MonoBehaviour
                 monster,
                 finalDamage,
                 damageResult.IsCritical,
-                damageResult.PopupStyle);
+                pulse.ComboTriggered ? DamagePopupStyle.Combo : damageResult.PopupStyle);
             DamagePopupManager.Instance.ShowDamage(damageResult);
             BasicAttackEvents.Raise(new BasicAttackHit(
                 monster,
@@ -269,6 +270,7 @@ public class RangeDamageDealer : MonoBehaviour
         public readonly float Distance;
         public readonly float Speed;
         public readonly float BaseDamage;
+        public readonly bool ComboTriggered;
         public readonly float MouthOpenDecrease;
         public readonly float MouthOpenDifference;
         public readonly HashSet<MonsterEntity> HitTargets = new();
@@ -284,6 +286,7 @@ public class RangeDamageDealer : MonoBehaviour
             float distance,
             float speed,
             float baseDamage,
+            bool comboTriggered,
             float mouthOpenDecrease,
             float mouthOpenDifference)
         {
@@ -295,6 +298,7 @@ public class RangeDamageDealer : MonoBehaviour
             Distance = distance;
             Speed = speed;
             BaseDamage = baseDamage;
+            ComboTriggered = comboTriggered;
             MouthOpenDecrease = mouthOpenDecrease;
             MouthOpenDifference = mouthOpenDifference;
         }

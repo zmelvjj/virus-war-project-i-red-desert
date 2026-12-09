@@ -106,6 +106,17 @@ public sealed class GameFlowManager : MonoBehaviour
         SetPaused(false);
     }
 
+    internal static IEnumerator WaitForUnpausedSeconds(float seconds)
+    {
+        do
+        {
+            yield return null;
+            if (!IsPaused)
+                seconds -= Time.deltaTime;
+        }
+        while (seconds > 0f || IsPaused);
+    }
+
     public void ChangeState(GameFlowState state)
     {
         if (state != GameFlowState.MainGame && m_IsPaused)

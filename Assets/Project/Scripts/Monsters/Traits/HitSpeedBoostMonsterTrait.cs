@@ -31,10 +31,10 @@ public sealed class HitSpeedBoostMonsterTrait : MonoBehaviour, IMonsterTrait, IM
     {
         m_ctr.AnimeOn();
 
-        yield return new WaitForSeconds(0.5f); //애니메이션 대기
+        yield return GameFlowManager.WaitForUnpausedSeconds(0.5f); //애니메이션 대기
         m_Movement.SetSpeedMultiplier(k_SpeedMultiplier);
 
-        yield return new WaitForSeconds(k_BoostDuration);
+        yield return GameFlowManager.WaitForUnpausedSeconds(k_BoostDuration);
         m_Movement.SetSpeedMultiplier(1f);
         m_BoostRoutine = null;
     }

@@ -15,6 +15,7 @@ public sealed class DamagePopupManager : MonoBehaviour
     [SerializeField] Color normalColor = Color.white;
     [SerializeField] Color criticalColor = Color.red;
     [SerializeField] Color igniteColor = new(1f, 0.45f, 0f);
+    [SerializeField] Color comboColor = Color.yellow;
     [SerializeField, Min(1f)] float normalFontSize = 32f;
     [SerializeField, Min(1f)] float criticalFontSize = 44f;
     [SerializeField, Min(1f)] float igniteFontSize = 38f;
@@ -63,11 +64,13 @@ public sealed class DamagePopupManager : MonoBehaviour
                 -horizontalRandomOffset,
                 horizontalRandomOffset);
 
-        var color = result.IsCritical
-            ? criticalColor
-            : result.PopupStyle == DamagePopupStyle.Ignite
-                ? igniteColor
-                : normalColor;
+        var color = result.PopupStyle switch
+        {
+            DamagePopupStyle.Combo => comboColor,
+            _ when result.IsCritical => criticalColor,
+            DamagePopupStyle.Ignite => igniteColor,
+            _ => normalColor
+        };
         var fontSize = result.IsCritical
             ? criticalFontSize
             : result.PopupStyle == DamagePopupStyle.Ignite

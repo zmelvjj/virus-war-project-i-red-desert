@@ -90,7 +90,7 @@ public sealed class DNAPickup : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (m_State == PickupState.Inactive || m_State == PickupState.Collected)
+        if (GameFlowManager.IsPaused || m_State == PickupState.Inactive || m_State == PickupState.Collected)
             return;
 
         m_StateElapsed += Time.fixedDeltaTime;

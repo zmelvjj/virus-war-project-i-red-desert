@@ -30,7 +30,8 @@ public sealed class PauseMenuController : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current == null
+        if (GameSceneManager.IsEncyclopediaOpenFromGame
+            || Keyboard.current == null
             || !Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             return;
@@ -89,6 +90,8 @@ public sealed class PauseMenuController : MonoBehaviour
     {
         ShowSettings();
     }
+
+    public void OpenEncyclopedia() => GameSceneManager.LoadEncyclopediaFromPauseMenu();
 
     public void ReturnToTitle() => GameSceneManager.LoadTitle();
 }
