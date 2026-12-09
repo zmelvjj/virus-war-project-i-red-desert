@@ -53,7 +53,7 @@ public class MouthOpenTracker : MonoBehaviour
 
     Worker m_FaceMeshWorker;
     Tensor<float> m_FaceMeshInput;
-    Awaitable m_TrackAwaitable;
+    Tensor<float>[] m_PendingReadbacks;
     Model m_Model;
     Vector2[] m_Landmarks = new Vector2[k_MaxLandmarks];
     bool m_HasFilteredValue;
@@ -81,6 +81,9 @@ public class MouthOpenTracker : MonoBehaviour
 
     async void Start()
     {
+        if (m_IsShuttingDown)
+            return;
+
         if (faceDetection == null)
             Debug.LogError("faceDetection null.");
         if (faceDetection == null || faceLandmarkModel == null)
@@ -103,25 +106,16 @@ public class MouthOpenTracker : MonoBehaviour
             m_Model = loadedModel;
         }
 
-        if (m_Model.inputs.Count > 0)
-            //Debug.Log($"[MouthOpenTracker] ModelInput={m_Model.inputs[0].name} {m_Model.inputs[0].shape}");
-        for (var i = 0; i < m_Model.outputs.Count; i++)
-            //Debug.Log($"[MouthOpenTracker] ModelOutput{i}={m_Model.outputs[i].name}");
-
         m_FaceMeshWorker = new Worker(m_Model, backendType);
         m_FaceMeshInput = new Tensor<float>(new TensorShape(1, k_FaceMeshInputSize, k_FaceMeshInputSize, 3));
 
-        while (!m_IsShuttingDown)
+        try
         {
-            try
-            {
-                m_TrackAwaitable = Track();
-                await m_TrackAwaitable;
-            }
-            catch (OperationCanceledException)
-            {
-                break;
-            }
+            while (!m_IsShuttingDown)
+                await Track();
+        }
+        catch (OperationCanceledException)
+        {
         }
     }
 
@@ -231,6 +225,7 @@ public class MouthOpenTracker : MonoBehaviour
     async Awaitable<FaceMeshOutputTensors> ReadFaceMeshOutputs()
     {
         var outputTensors = new Tensor<float>[m_Model.outputs.Count];
+        m_PendingReadbacks = outputTensors;
         for (var i = 0; i < outputTensors.Length; i++)
         {
             outputTensors[i] = m_FaceMeshWorker.PeekOutput(m_Model.outputs[i].name) as Tensor<float>;
@@ -258,6 +253,7 @@ public class MouthOpenTracker : MonoBehaviour
             }
         }
 
+        m_PendingReadbacks = null;
         Tensor<float> landmarks = null;
         Tensor<float> presence = null;
         var landmarkLength = -1;
@@ -419,16 +415,32 @@ public class MouthOpenTracker : MonoBehaviour
         Debug.Log($"[MouthOpenTracker] HasFace={HasFace}, FacePresence={FacePresence:F3}, RawMouthRatio={RawMouthRatio:F3}, MouthOpen={MouthOpen:F3}");
     }
 
-    void OnDestroy()
+    internal void Shutdown()
     {
-        m_IsShuttingDown = true;
-        m_TrackAwaitable?.Cancel();
-        m_FaceMeshInput?.Dispose();
-        m_FaceMeshInput = null;
-        m_FaceMeshWorker?.Dispose();
-        m_FaceMeshWorker = null;
+        if (m_IsShuttingDown)
+            return;
 
-        if (Instance == this)
-            Instance = null;
+        m_IsShuttingDown = true;
+        try
+        {
+            if (m_PendingReadbacks != null)
+            {
+                foreach (var output in m_PendingReadbacks)
+                    output?.CompleteAllPendingOperations();
+            }
+        }
+        finally
+        {
+            m_PendingReadbacks = null;
+            m_FaceMeshWorker?.Dispose();
+            m_FaceMeshWorker = null;
+            m_FaceMeshInput?.Dispose();
+            m_FaceMeshInput = null;
+            HasFace = false;
+            if (Instance == this)
+                Instance = null;
+        }
     }
+
+    void OnDestroy() => Shutdown();
 }
