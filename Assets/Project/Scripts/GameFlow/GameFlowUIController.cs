@@ -11,6 +11,7 @@ public sealed class GameFlowUIController : MonoBehaviour
     // TEMP: Upgrade 화면 전용 UI 정리가 끝날 때까지 UI/RawImage를 직접 숨긴다.
     [SerializeField] GameObject temporaryUpgradeHiddenRawImage;
     [SerializeField] UnityEngine.UI.Slider staminaBar;
+    [SerializeField] TMPro.TextMeshProUGUI staminaText;
     [SerializeField] UnityEngine.UI.Button restartButton;
     [SerializeField] UnityEngine.UI.Button upgradeButton;
     [SerializeField] UnityEngine.UI.Button upgradeRestartButton;
@@ -68,6 +69,7 @@ public sealed class GameFlowUIController : MonoBehaviour
     void HandleStaminaChanged(float current, float maximum)
     {
         staminaBar.value = current / maximum;
+        staminaText.text = $"{current:F1} / {maximum:0.#}";
     }
 
     void HandleRestartClicked()
