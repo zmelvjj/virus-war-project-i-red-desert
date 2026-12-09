@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: lv2
   m_EditorClassIdentifier: Assembly-CSharp::MonsterDefinition
   monsterName: lv2
-  baseHp: 120
+  baseHp: 130
   minimumRewardDNA: 15
   maximumRewardDNA: 18
   traits: 
+  antibioticExplosionDelay: 2
   modelPrefab: {fileID: 851518029814347627, guid: 6be75bdf82facc14c99119c0cae1a218, type: 3}
   scaleCorrection: {x: 1, y: 1, z: 1}
   rotationSpeed: 100

@@ -94,7 +94,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: barrier_chipped
+    path: barrier_chippedOutline
     classID: 1
     script: {fileID: 0}
     flags: 16
@@ -115,7 +115,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: barrier_damaged
+    path: barrier_damagedOutline
     classID: 1
     script: {fileID: 0}
     flags: 16
@@ -146,7 +146,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3609468610
+      path: 1700695764
       attribute: 2086281974
       script: {fileID: 0}
       typeID: 1
@@ -155,7 +155,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 834687563
+      path: 772445209
       attribute: 2086281974
       script: {fileID: 0}
       typeID: 1
@@ -262,7 +262,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: barrier_chipped
+    path: barrier_chippedOutline
     classID: 1
     script: {fileID: 0}
     flags: 16
@@ -283,7 +283,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: barrier_damaged
+    path: barrier_damagedOutline
     classID: 1
     script: {fileID: 0}
     flags: 16

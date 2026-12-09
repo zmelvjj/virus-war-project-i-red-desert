@@ -9267,6 +9267,7 @@ GameObject:
   - component: {fileID: 486367246}
   - component: {fileID: 486367247}
   - component: {fileID: 486367248}
+  - component: {fileID: 486367249}
   m_Layer: 0
   m_Name: StageSystem
   m_TagString: Untagged
@@ -9338,6 +9339,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RunManager
   specialStageManager: {fileID: 486367247}
+--- !u!114 &486367249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 486367244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca47f8e621ccfb24181ee63d74ceaa5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NextVaccineImage
+  vaccineImages:
+  - {fileID: 21300000, guid: a851b120793aa084596e61a3a03912f3, type: 3}
+  - {fileID: 21300000, guid: 1b572d5758e5fed4493383877bbc9a16, type: 3}
+  - {fileID: 21300000, guid: 31615971949e8e843a503b5371430609, type: 3}
+  - {fileID: 21300000, guid: 1b7bbd3d3b005dd4a8bee74770aab1a2, type: 3}
+  - {fileID: 21300000, guid: 4d80ca8ab28142a4ab1ad657ac94bda3, type: 3}
+  - {fileID: 21300000, guid: 21dce996a366a4f4f9e7fccc0bff2675, type: 3}
+  - {fileID: 21300000, guid: 90c16c2dea58b0149ac9ff0924833b5f, type: 3}
+  - {fileID: 21300000, guid: 1ed816cbbaf8a844d818bbf20a1aec9a, type: 3}
+  targetImage: {fileID: 157861553}
 --- !u!1 &487032446
 GameObject:
   m_ObjectHideFlags: 0
