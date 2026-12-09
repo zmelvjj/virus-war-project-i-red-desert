@@ -10,6 +10,7 @@ public class MonsterDefinitionEditor : Editor
     SerializedProperty m_MinimumRewardDNA;
     SerializedProperty m_MaximumRewardDNA;
     SerializedProperty m_Traits;
+    SerializedProperty m_AntibioticExplosionDelay;
     SerializedProperty m_ModelPrefab;
     SerializedProperty m_ScaleCorrection;
     SerializedProperty m_RotationSpeed;
@@ -35,6 +36,7 @@ public class MonsterDefinitionEditor : Editor
         m_MinimumRewardDNA = serializedObject.FindProperty("minimumRewardDNA");
         m_MaximumRewardDNA = serializedObject.FindProperty("maximumRewardDNA");
         m_Traits = serializedObject.FindProperty("traits");
+        m_AntibioticExplosionDelay = serializedObject.FindProperty("antibioticExplosionDelay");
         m_ModelPrefab = serializedObject.FindProperty("modelPrefab");
         m_ScaleCorrection = serializedObject.FindProperty("scaleCorrection");
         m_RotationSpeed = serializedObject.FindProperty("rotationSpeed");
@@ -69,6 +71,14 @@ public class MonsterDefinitionEditor : Editor
                 MessageType.Warning);
         }
         EditorGUILayout.PropertyField(m_Traits, new GUIContent("Traits"));
+        for (var i = 0; i < m_Traits.arraySize; i++)
+        {
+            if (m_Traits.GetArrayElementAtIndex(i).intValue != (int)MonsterTraitType.Antibiotic)
+                continue;
+
+            EditorGUILayout.PropertyField(m_AntibioticExplosionDelay, new GUIContent("폭발 대기 시간 (초)"));
+            break;
+        }
         EditorGUILayout.PropertyField(m_ModelPrefab);
         EditorGUILayout.PropertyField(m_ScaleCorrection);
         EditorGUILayout.PropertyField(m_MovementType);

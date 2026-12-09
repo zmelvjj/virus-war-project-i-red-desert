@@ -175,7 +175,7 @@ public sealed class SkillTreeUI : MonoBehaviour,
             return;
 
         foreach (var pair in m_NodeUis)
-            pair.Value.ApplyState(manager.GetState(pair.Key), manager.IsVisible(pair.Key), m_GrayscaleMaterial);
+            pair.Value.ApplyState(manager.IsVisible(pair.Key));
 
         foreach (var connectionUi in m_ConnectionUis)
         {

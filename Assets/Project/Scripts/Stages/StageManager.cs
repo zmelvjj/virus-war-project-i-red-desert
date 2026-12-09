@@ -93,7 +93,7 @@ public sealed class StageManager : MonoBehaviour
             return;
 
         var entries = CurrentStageData.MonsterSpawnEntries;
-        var requiredMonster = entries.Count > 0 ? entries[0]?.MonsterDefinition : null;
+        var requiredMonster = entries.Count > 0 ? entries[entries.Count - 1]?.MonsterDefinition : null;
         if (requiredMonster == null || monster.Definition != requiredMonster)
             return;
 

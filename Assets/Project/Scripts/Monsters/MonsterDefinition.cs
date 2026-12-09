@@ -18,6 +18,7 @@ public class MonsterDefinition : ScriptableObject
     [SerializeField] int minimumRewardDNA = 5;
     [SerializeField] int maximumRewardDNA = 5;
     [SerializeField] List<MonsterTraitType> traits = new();
+    [SerializeField, Min(0f)] float antibioticExplosionDelay = 2f;
     [SerializeField] GameObject modelPrefab;
     [SerializeField] Vector3 scaleCorrection = Vector3.one;
     [SerializeField] float rotationSpeed = 1f;
@@ -41,6 +42,7 @@ public class MonsterDefinition : ScriptableObject
     public int MinimumRewardDNA => minimumRewardDNA;
     public int MaximumRewardDNA => maximumRewardDNA;
     public IReadOnlyList<MonsterTraitType> Traits => traits;
+    public float AntibioticExplosionDelay => antibioticExplosionDelay;
     public GameObject ModelPrefab => modelPrefab;
     public Vector3 ScaleCorrection => scaleCorrection;
     public float RotationSpeed => rotationSpeed;

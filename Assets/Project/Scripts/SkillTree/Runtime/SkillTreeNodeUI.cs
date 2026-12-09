@@ -16,8 +16,6 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
 
     Color m_NodeColor;
     Color m_SkillColor;
-    Material m_NodeMaterial;
-    Material m_SkillMaterial;
     Button m_Button;
     Coroutine m_ColorTransition;
     bool m_IsPressed;
@@ -45,8 +43,6 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
     {
         m_NodeColor = nodeBackgroundImage.color;
         m_SkillColor = skillImage.color;
-        m_NodeMaterial = nodeBackgroundImage.material;
-        m_SkillMaterial = skillImage.material;
         TryGetComponent(out m_Button);
     }
 
@@ -58,15 +54,12 @@ public sealed class SkillTreeNodeUI : MonoBehaviour, IPointerEnterHandler,
             ClearHover();
     }
 
-    internal void ApplyState(SkillNodeState state, bool visible, Material grayscaleMaterial)
+    internal void ApplyState(bool visible)
     {
         gameObject.SetActive(visible);
         if (!visible)
             return;
 
-        var grayscale = state == SkillNodeState.Locked || state == SkillNodeState.Closed;
-        nodeBackgroundImage.material = grayscale ? grayscaleMaterial : m_NodeMaterial;
-        skillImage.material = grayscale ? grayscaleMaterial : m_SkillMaterial;
         SetColors(
             m_IsPressed ? Darken(m_NodeColor) : m_NodeColor,
             m_IsPressed ? Darken(m_SkillColor) : m_SkillColor);

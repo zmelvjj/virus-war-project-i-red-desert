@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -26,25 +27,27 @@ public static class SkillTreeUGuiGenerator
             parentSize.y / draft.baseSize.y);
         var uniformScale = Mathf.Min(positionScale.x, positionScale.y);
 
+        var nodeRects = new Dictionary<string, RectTransform>();
+        foreach (var node in draft.nodes)
+            nodeRects.Add(node.guid, CreateNode(
+                node,
+                nodeLayer.GetComponent<RectTransform>(),
+                positionScale,
+                uniformScale));
+
         for (var i = 0; i < draft.connections.Count; i++)
             CreateConnection(
                 draft.connections[i],
                 i,
                 connectionLayer.GetComponent<RectTransform>(),
                 positionScale,
-                uniformScale);
-
-        foreach (var node in draft.nodes)
-            CreateNode(
-                node,
-                nodeLayer.GetComponent<RectTransform>(),
-                positionScale,
-                uniformScale);
+                uniformScale,
+                nodeRects);
 
         return root;
     }
 
-    static void CreateNode(
+    static RectTransform CreateNode(
         SkillNodeDraftData draft,
         RectTransform parent,
         Vector2 positionScale,
@@ -82,6 +85,7 @@ public static class SkillTreeUGuiGenerator
 
         var nodeUi = nodeObject.AddComponent<SkillTreeNodeUI>();
         nodeUi.Initialize(draft.guid, nodeImage, skillImage);
+        return nodeRect;
     }
 
     static void CreateConnection(
@@ -89,7 +93,8 @@ public static class SkillTreeUGuiGenerator
         int connectionIndex,
         RectTransform parent,
         Vector2 positionScale,
-        float uniformScale)
+        float uniformScale,
+        Dictionary<string, RectTransform> nodeRects)
     {
         var connectionObject = CreateRectObject($"Connection_{connectionIndex}", parent);
         var connectionRect = connectionObject.GetComponent<RectTransform>();
@@ -104,20 +109,19 @@ public static class SkillTreeUGuiGenerator
             draft.spriteLocalId);
         for (var i = 0; i < draft.pathPoints.Count - 1; i++)
         {
-            var start = ScalePosition(draft.pathPoints[i], positionScale);
-            var end = ScalePosition(draft.pathPoints[i + 1], positionScale);
+            var start = i == 0
+                ? GetNodeAnchor(nodeRects[draft.parentNodeGuid], draft.startAnchor)
+                : ScalePosition(draft.pathPoints[i], positionScale);
+            var end = i + 1 == draft.pathPoints.Count - 1
+                ? GetNodeAnchor(nodeRects[draft.childNodeGuid], draft.endAnchor)
+                : ScalePosition(draft.pathPoints[i + 1], positionScale);
             var segmentObject = CreateImageObject(
                 $"Segment_{i}",
                 connectionRect,
                 out var image);
             var segmentRect = segmentObject.GetComponent<RectTransform>();
             Center(segmentRect);
-            segmentRect.anchoredPosition = (start + end) * 0.5f;
-            var horizontal = Mathf.Abs(start.x - end.x) >= Mathf.Abs(start.y - end.y);
-            var segmentLength = Vector2.Distance(start, end) + thickness;
-            segmentRect.sizeDelta = new Vector2(segmentLength, thickness);
-            segmentRect.localEulerAngles = horizontal
-                ? Vector3.zero : new Vector3(0f, 0f, 90f);
+            FitSegment(segmentRect, start, end, thickness);
             image.sprite = sprite;
             image.color = draft.color;
             image.type = sprite != null && draft.repeatSprite
@@ -130,6 +134,28 @@ public static class SkillTreeUGuiGenerator
             }
             image.raycastTarget = false;
         }
+    }
+
+    static Vector2 GetNodeAnchor(RectTransform node, SkillNodeAnchor anchor)
+    {
+        var halfSize = node.rect.size * 0.5f;
+        return node.anchoredPosition + (anchor switch
+        {
+            SkillNodeAnchor.Left => new Vector2(-halfSize.x, 0f),
+            SkillNodeAnchor.Right => new Vector2(halfSize.x, 0f),
+            SkillNodeAnchor.Top => new Vector2(0f, halfSize.y),
+            SkillNodeAnchor.Bottom => new Vector2(0f, -halfSize.y),
+            _ => Vector2.zero
+        });
+    }
+
+    static void FitSegment(RectTransform segment, Vector2 start, Vector2 end, float thickness)
+    {
+        var direction = end - start;
+        segment.anchoredPosition = (start + end) * 0.5f;
+        segment.sizeDelta = new Vector2(direction.magnitude + thickness, thickness);
+        var angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        segment.localEulerAngles = new Vector3(0f, 0f, Mathf.Repeat(angle, 180f));
     }
 
     static Vector2 ScalePosition(Vector2 position, Vector2 scale)
