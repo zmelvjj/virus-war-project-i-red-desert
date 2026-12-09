@@ -147,6 +147,12 @@ public static class BlazeUtils
         s_ImageTransformShader.Dispatch(s_ImageSample, IDivC(dstTensor.shape[2], 8), IDivC(dstTensor.shape[1], 8), 1);
     }
 
+    internal static void ClearImageSource()
+    {
+        if (s_ImageTransformShader != null && s_ImageSample >= 0)
+            s_ImageTransformShader.SetTexture(s_ImageSample, s_X_tex2D, Texture2D.blackTexture);
+    }
+
     public static float[,] LoadAnchors(string csv, int numAnchors)
     {
         var anchors = new float[numAnchors, 4];

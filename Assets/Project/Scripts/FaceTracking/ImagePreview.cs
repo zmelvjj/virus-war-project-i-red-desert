@@ -8,6 +8,9 @@ public class ImagePreview : MonoBehaviour
     public void SetTexture(Texture texture)
     {
         imageQuad.GetComponent<MeshRenderer>().material.mainTexture = texture;
+        if (texture == null)
+            return;
+
         var aspectRatio = texture.width / (float)texture.height;
         imageQuad.transform.localScale = new Vector3(aspectRatio, 1f, 1f);
     }

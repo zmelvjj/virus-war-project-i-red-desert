@@ -42,6 +42,7 @@ public class FaceDetection : MonoBehaviour
     Tensor<float> m_DetectorInput;
     readonly List<FaceDetectionResult> m_Results = new();
     bool m_IsShuttingDown;
+    bool m_HasPendingReadback;
     float m_NextFaceCountLogTime;
 
     float m_TextureWidth;
@@ -54,6 +55,9 @@ public class FaceDetection : MonoBehaviour
 
     public IEnumerator Start()
     {
+        if (m_IsShuttingDown)
+            yield break;
+
         if (faceDetector == null || anchorsCSV == null)
         {
             Debug.LogError("FaceDetection requires a BlazeFace model and anchors CSV.");
@@ -156,6 +160,7 @@ public class FaceDetection : MonoBehaviour
         var outputScoresTensor = m_FaceDetectorWorker.PeekOutput(1) as Tensor<float>;
         var outputBoxesTensor = m_FaceDetectorWorker.PeekOutput(2) as Tensor<float>;
 
+        m_HasPendingReadback = true;
         outputIndicesTensor.ReadbackRequest();
         outputScoresTensor.ReadbackRequest();
         outputBoxesTensor.ReadbackRequest();
@@ -169,6 +174,7 @@ public class FaceDetection : MonoBehaviour
                 yield break;
         }
 
+        m_HasPendingReadback = false;
         Tensor<int> outputIndices = null;
         Tensor<float> outputScores = null;
         Tensor<float> outputBoxes = null;
@@ -284,13 +290,34 @@ public class FaceDetection : MonoBehaviour
         return imageTexture;
     }
 
-    void OnDestroy()
+    internal void Shutdown()
     {
+        if (m_IsShuttingDown)
+            return;
+
         m_IsShuttingDown = true;
         StopAllCoroutines();
-        m_FaceDetectorWorker?.Dispose();
-        m_FaceDetectorWorker = null;
-        m_DetectorInput?.Dispose();
-        m_DetectorInput = null;
+        try
+        {
+            if (m_HasPendingReadback)
+            {
+                for (var i = 0; i < 3; i++)
+                    m_FaceDetectorWorker.PeekOutput(i).CompleteAllPendingOperations();
+            }
+        }
+        finally
+        {
+            m_HasPendingReadback = false;
+            m_FaceDetectorWorker?.Dispose();
+            m_FaceDetectorWorker = null;
+            m_DetectorInput?.Dispose();
+            m_DetectorInput = null;
+            CurrentTexture = null;
+            m_Results.Clear();
+            if (imagePreview != null)
+                imagePreview.SetTexture(null);
+        }
     }
+
+    void OnDestroy() => Shutdown();
 }

@@ -12,8 +12,10 @@ public static class GameSceneManager
 
     static AsyncOperation s_SceneLoad;
     static GuideVisit s_GuideVisit;
+    static bool s_IsPreparingSceneLoad;
 
     public static bool IsEncyclopediaOpenFromGame => s_GuideVisit != null;
+    static bool IsChangingScene => s_IsPreparingSceneLoad || s_SceneLoad is { isDone: false };
 
     public static void LoadTitle() => Load(TitleScene);
     public static void LoadMainGame() => Load(MainGameScene);
@@ -22,7 +24,7 @@ public static class GameSceneManager
     public static void LoadEncyclopediaFromPauseMenu()
     {
         if (!GameFlowManager.IsPaused || s_GuideVisit != null
-            || s_SceneLoad is { isDone: false })
+            || IsChangingScene)
             return;
 
         var gameScene = SceneManager.GetActiveScene();
@@ -47,7 +49,7 @@ public static class GameSceneManager
             return;
         }
 
-        if (s_SceneLoad is { isDone: false })
+        if (IsChangingScene)
             return;
 
 #if UNITY_EDITOR
@@ -81,11 +83,12 @@ public static class GameSceneManager
     {
         EndGuideVisit();
         s_SceneLoad = null;
+        s_IsPreparingSceneLoad = false;
     }
 
     public static void Quit()
     {
-        if (s_SceneLoad != null && !s_SceneLoad.isDone)
+        if (IsChangingScene)
             return;
 
 #if UNITY_EDITOR
@@ -95,19 +98,36 @@ public static class GameSceneManager
 #endif
     }
 
-    static void Load(string scene)
+    static async void Load(string scene)
     {
-        if (s_GuideVisit != null || s_SceneLoad is { isDone: false })
+        if (s_GuideVisit != null || IsChangingScene)
             return;
 
-        if (SaveManager.HasInstance)
-            SaveManager.Instance.Save();
+        s_IsPreparingSceneLoad = true;
+        var exitToken = Application.exitCancellationToken;
+        try
+        {
+            if (SaveManager.HasInstance)
+                SaveManager.Instance.Save();
 
+            var webcam = Object.FindAnyObjectByType<WebcamProvider>();
+            if (webcam != null && webcam.gameObject.scene == SceneManager.GetActiveScene())
+                await webcam.ShutdownBeforeSceneLoad(exitToken);
+
+            exitToken.ThrowIfCancellationRequested();
 #if UNITY_EDITOR
-        ClearOutgoingSceneSelection();
+            ClearOutgoingSceneSelection();
 #endif
-        s_SceneLoad = SceneManager.LoadSceneAsync(scene, LoadSceneMode.Single);
-        s_SceneLoad.completed += _ => Time.timeScale = 1f;
+            s_SceneLoad = SceneManager.LoadSceneAsync(scene, LoadSceneMode.Single);
+            s_SceneLoad.completed += _ => Time.timeScale = 1f;
+        }
+        catch (System.OperationCanceledException) when (exitToken.IsCancellationRequested)
+        {
+        }
+        finally
+        {
+            s_IsPreparingSceneLoad = false;
+        }
     }
 
     sealed class GuideVisit

@@ -1,3 +1,4 @@
+using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,9 +13,13 @@ public class WebcamProvider : MonoBehaviour
     public bool DidUpdateFrameThisUpdate { get; private set; }
 
     float m_NextLogTime;
+    bool m_IsShuttingDown;
 
     private void Start()
     {
+        if (m_IsShuttingDown)
+            return;
+
         WebCamDevice[] devices = WebCamTexture.devices;
 
         if (devices.Length == 0)
@@ -69,9 +74,46 @@ public class WebcamProvider : MonoBehaviour
         Debug.Log($"[WebcamProvider] UnityFrame={Time.frameCount}, IsPlaying={Webcam.isPlaying}, DidUpdateThisFrame={DidUpdateFrameThisUpdate}, UpdatedFrames={UpdatedFrameCount}, Size={Webcam.width}x{Webcam.height}, Rotation={Webcam.videoRotationAngle}, Mirrored={Webcam.videoVerticallyMirrored}");
     }
 
-    private void OnDestroy()
+    internal async Awaitable ShutdownBeforeSceneLoad(CancellationToken cancellationToken)
     {
-        if (Webcam != null && Webcam.isPlaying)
-            Webcam.Stop();
+        var hadCapture = Webcam != null;
+        Shutdown();
+        if (hadCapture)
+        {
+            // Let Unity destroy the stopped texture before starting the scene unload.
+            await Awaitable.NextFrameAsync(cancellationToken);
+        }
     }
+
+    void Shutdown()
+    {
+        if (m_IsShuttingDown)
+            return;
+
+        m_IsShuttingDown = true;
+        try
+        {
+            if (TryGetComponent<MouthOpenTracker>(out var tracker))
+                tracker.Shutdown();
+            if (TryGetComponent<FaceDetection>(out var detector))
+                detector.Shutdown();
+        }
+        finally
+        {
+            var capture = Webcam;
+            Webcam = null;
+            DidUpdateFrameThisUpdate = false;
+            if (capture != null)
+            {
+                if (preview != null && preview.texture == capture)
+                    preview.texture = null;
+
+                BlazeUtils.ClearImageSource();
+                capture.Stop();
+                Destroy(capture);
+            }
+        }
+    }
+
+    private void OnDestroy() => Shutdown();
 }
