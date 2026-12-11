@@ -127,6 +127,11 @@ public sealed class GameFlowManager : MonoBehaviour
 
         m_HasState = true;
         CurrentState = state;
+        if (state == GameFlowState.MainGame && DNAWallet.HasInstance)
+            DNAWallet.Instance.BeginRun();
+        else if (state == GameFlowState.GameOver && DNADropSystem.HasInstance)
+            DNADropSystem.Instance.CollectAllImmediately();
+
         uiController.ApplyState(state);
         OnGameFlowStateChanged?.Invoke(state);
 

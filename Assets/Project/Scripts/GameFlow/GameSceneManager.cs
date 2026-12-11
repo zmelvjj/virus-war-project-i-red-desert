@@ -9,17 +9,25 @@ public static class GameSceneManager
     const string TitleScene = "Assets/Scenes/TitleScene.unity";
     const string MainGameScene = "Assets/Scenes/SampleScene.unity";
     const string EncyclopediaScene = "Assets/Scenes/GuideScene.unity";
+    const string EndingScene = "";
 
     static AsyncOperation s_SceneLoad;
     static GuideVisit s_GuideVisit;
     static bool s_IsPreparingSceneLoad;
 
     public static bool IsEncyclopediaOpenFromGame => s_GuideVisit != null;
+    public static bool HasEndingScene => !string.IsNullOrWhiteSpace(EndingScene);
     static bool IsChangingScene => s_IsPreparingSceneLoad || s_SceneLoad is { isDone: false };
 
     public static void LoadTitle() => Load(TitleScene);
     public static void LoadMainGame() => Load(MainGameScene);
     public static void LoadEncyclopedia() => Load(EncyclopediaScene);
+
+    public static void LoadEnding()
+    {
+        if (HasEndingScene)
+            Load(EndingScene);
+    }
 
     public static void LoadEncyclopediaFromPauseMenu()
     {

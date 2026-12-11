@@ -6,6 +6,7 @@ public sealed class GameSaveData
 {
     public int version = 2;
     public bool hasStartedGame;
+    public bool endingUnlocked;
     public int currentDNA;
     public PlayerSaveData player = new();
     public SkillTreeSaveData skillTree = new();

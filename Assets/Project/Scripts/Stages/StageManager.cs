@@ -20,6 +20,8 @@ public sealed class StageManager : MonoBehaviour
         ? CurrentStageData.StageIndex
         : -1;
     public int CurrentKillCount { get; private set; }
+    public bool HasReachedFinalStage => m_IsInitialized
+        && m_CurrentStageListIndex == m_Stages.Count - 1;
     public StageData CurrentStageData => m_CurrentStageListIndex >= 0
         && m_CurrentStageListIndex < m_Stages.Count
             ? m_Stages[m_CurrentStageListIndex]
@@ -71,7 +73,7 @@ public sealed class StageManager : MonoBehaviour
             ? Mathf.Max(0, progress.killCount)
             : 0;
         m_IsInitialized = true;
-        OnStageChanged?.Invoke(CurrentStageData);
+        NotifyStageChanged();
         OnStageProgressChanged?.Invoke(CurrentKillCount, NextRequiredKillCount);
     }
 
@@ -104,12 +106,20 @@ public sealed class StageManager : MonoBehaviour
         {
             m_CurrentStageListIndex++;
             CurrentKillCount = 0;
-            OnStageChanged?.Invoke(CurrentStageData);
+            NotifyStageChanged();
         }
 
         OnStageProgressChanged?.Invoke(
             CurrentKillCount,
             NextRequiredKillCount);
+    }
+
+    void NotifyStageChanged()
+    {
+        if (HasReachedFinalStage && SaveManager.HasInstance && !SaveManager.Instance.EndingUnlocked)
+            SaveManager.Instance.Save();
+
+        OnStageChanged?.Invoke(CurrentStageData);
     }
 
     public bool TrySelectMonster(out MonsterDefinition definition)

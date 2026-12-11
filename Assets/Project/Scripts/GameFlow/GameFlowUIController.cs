@@ -15,6 +15,8 @@ public sealed class GameFlowUIController : MonoBehaviour
     [SerializeField] UnityEngine.UI.Button restartButton;
     [SerializeField] UnityEngine.UI.Button upgradeButton;
     [SerializeField] UnityEngine.UI.Button upgradeRestartButton;
+    [SerializeField] UnityEngine.UI.Button endingButton;
+    [SerializeField] GameOverDNAReceipt dnaReceipt;
     [SerializeField] AugmentSelectionUI augmentSelectionUI;
 
     CameraDisplayController m_CameraDisplay;
@@ -34,6 +36,7 @@ public sealed class GameFlowUIController : MonoBehaviour
 
     void Start()
     {
+        endingButton.interactable = GameSceneManager.HasEndingScene;
         HandleStaminaChanged(
             staminaController.CurrentStamina,
             staminaController.CurrentMaxStamina);
@@ -49,6 +52,16 @@ public sealed class GameFlowUIController : MonoBehaviour
 
     public void ApplyState(GameFlowState state)
     {
+        endingButton.gameObject.SetActive(state == GameFlowState.GameOver
+            && ((SaveManager.HasInstance && SaveManager.Instance.EndingUnlocked)
+                || (StageManager.HasInstance && StageManager.Instance.HasReachedFinalStage)));
+
+        if (state == GameFlowState.GameOver)
+        {
+            var wallet = DNAWallet.Instance;
+            dnaReceipt.SetAmounts(wallet.CurrentDNA, wallet.RunEarnedDNA);
+        }
+
         mainGameHud.SetActive(state != GameFlowState.Upgrade);
         gameOverPanel.SetActive(state == GameFlowState.GameOver);
         skillTreeRoot.SetActive(state == GameFlowState.Upgrade);
@@ -86,4 +99,6 @@ public sealed class GameFlowUIController : MonoBehaviour
     {
         GameFlowManager.Instance.RestartRun();
     }
+
+    public void OpenEnding() => GameSceneManager.LoadEnding();
 }

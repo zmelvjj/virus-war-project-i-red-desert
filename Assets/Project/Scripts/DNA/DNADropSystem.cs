@@ -46,7 +46,6 @@ public sealed class DNADropSystem : MonoBehaviour
     void Start()
     {
         m_GameFlowManager = GameFlowManager.Instance;
-        m_GameFlowManager.OnGameOver += CollectAllImmediately;
         m_GameFlowManager.OnRunRestarted += CollectAllImmediately;
     }
 
@@ -54,7 +53,6 @@ public sealed class DNADropSystem : MonoBehaviour
     {
         if (m_GameFlowManager != null)
         {
-            m_GameFlowManager.OnGameOver -= CollectAllImmediately;
             m_GameFlowManager.OnRunRestarted -= CollectAllImmediately;
         }
 
@@ -167,7 +165,7 @@ public sealed class DNADropSystem : MonoBehaviour
         m_Pool.Enqueue(pickup);
     }
 
-    void CollectAllImmediately()
+    internal void CollectAllImmediately()
     {
         while (m_ActivePickups.Count > 0)
             m_ActivePickups[m_ActivePickups.Count - 1].CollectImmediately();

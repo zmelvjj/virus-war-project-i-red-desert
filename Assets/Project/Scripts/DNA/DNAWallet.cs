@@ -10,6 +10,7 @@ public sealed class DNAWallet : MonoBehaviour
     public static bool HasInstance => Instance != null;
 
     public int CurrentDNA { get; private set; }
+    public int RunEarnedDNA { get; private set; }
 
     public event Action<int> OnDNAChanged;
 
@@ -31,8 +32,11 @@ public sealed class DNAWallet : MonoBehaviour
             return;
 
         CurrentDNA += amount;
+        RunEarnedDNA += amount;
         OnDNAChanged?.Invoke(CurrentDNA);
     }
+
+    internal void BeginRun() => RunEarnedDNA = 0;
 
     public void SetDNA(int amount)
     {

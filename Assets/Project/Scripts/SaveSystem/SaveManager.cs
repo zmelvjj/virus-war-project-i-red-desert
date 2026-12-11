@@ -26,6 +26,7 @@ public sealed class SaveManager : MonoBehaviour
     public static bool HasInstance => Instance != null;
     public bool IsLoaded => m_HasLoaded;
     public bool HasSavedGame => m_HasLoaded && m_CurrentData.hasStartedGame;
+    public bool EndingUnlocked => m_HasLoaded && m_CurrentData.endingUnlocked;
     public StageProgressSaveData StageProgress => m_CurrentData.stageProgress;
     public SpecialStageProgressSaveData SpecialStageProgress =>
         m_CurrentData.specialStageProgress;
@@ -148,6 +149,7 @@ public sealed class SaveManager : MonoBehaviour
     {
         var data = CreateDefaultSave();
         data.hasStartedGame = m_CurrentData.hasStartedGame || GameFlowManager.IsMainGameState;
+        data.endingUnlocked = m_CurrentData.endingUnlocked;
         data.currentDNA = DNAWallet.HasInstance
             ? DNAWallet.Instance.CurrentDNA
             : m_CurrentData.currentDNA;
@@ -211,6 +213,7 @@ public sealed class SaveManager : MonoBehaviour
         if (StageManager.HasInstance && StageManager.Instance.CurrentStageIndex >= 0)
         {
             var stageManager = StageManager.Instance;
+            data.endingUnlocked |= stageManager.HasReachedFinalStage;
             data.stageProgress = new StageProgressSaveData
             {
                 stageIndex = stageManager.CurrentStageIndex,
